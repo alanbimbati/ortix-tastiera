@@ -1,0 +1,12 @@
+[
+  {"nome": "CleverKeys (progetto di partenza)", "versione": "e67523cd7", "github": "tribixbite/CleverKeys", "licenza": "GPL-3.0-only"},
+  {"nome": "Unexpected Keyboard (origine di CleverKeys, layout e font dei simboli)", "versione": "non annotata da CleverKeys", "github": "Julow/Unexpected-Keyboard", "licenza": "GPL-3.0"},
+  {"nome": "Modello di swipe ctc_swipe_encoder.onnx", "versione": "e67523cd7", "github": "tribixbite/CleverKeys", "licenza": "GPL-3.0-only"},
+  {"nome": "Codice Moonshine per la voce, copiato e adattato", "versione": "234f60faa0eb388b01cdf7e60aca232af37aefda", "github": "moonshine-ai/moonshine", "licenza": "MIT"},
+  {"nome": "Dizionari, dati wordfreq", "versione": "non annotata da CleverKeys", "github": "rspeer/wordfreq", "licenza": "CC-BY-SA-4.0"},
+  {"nome": "Modelli linguistici, conteggi Leipzig Corpora Collection", "versione": "vedi NOTICE", "github": "", "licenza": "CC-BY-4.0"},
+  {"nome": "Modelli linguistici, frasi Tatoeba", "versione": "vedi NOTICE", "github": "", "licenza": "CC-BY-2.0-FR"},
+  {"nome": "Regole ClearURLs (gitlab.com/ClearURLs/rules)", "versione": "11086f40512774dcadef54079f1ba023bfacf940", "github": "", "licenza": "LGPL-3.0-only"},
+  {"nome": "Parole chiave delle emoji, emojibase-data", "versione": "non annotata, generate il 2026-01-17", "github": "milesj/emojibase", "licenza": "MIT"},
+  {"nome": "Unicode CLDR, annotazioni delle emoji", "versione": "non annotata", "github": "unicode-org/cldr", "licenza": "Unicode-3.0"}
+]

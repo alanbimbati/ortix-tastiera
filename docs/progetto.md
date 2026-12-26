@@ -170,10 +170,11 @@ la ricerca le trova comunque. Italiano e inglese sono attivi insieme.
 
 Le emoji usano il font del telefono: il componente che all'avvio poteva chiederne uno a Google Play Services è spento.
 
-Tema con chiaro e scuro automatici, angoli dei tasti senza sigle, scia semplice. I gesti sugli angoli funzionano ancora, e
+Tema «Ortix Tastiera» con i colori comuni della serie Ortix, chiaro e scuro automatici; gli altri stili restano a scelta. Angoli dei tasti senza sigle, scia semplice. I gesti sugli angoli funzionano ancora, e
 le scritte si riaccendono dalle impostazioni. Apprendimento spento all'inizio, come nell'originale.
 
-Layout italiano: QWERTY; tenendo premuta la vocale, o scorrendo in alto su di essa, esce la sua accentata più usata.
+Layout italiano: QWERTY. Un breve scorrimento in alto sulla vocale scrive la sua accentata più usata; tenendola premuta si
+vedono i segni disponibili e si sceglie scorrendo. L'assegnazione di nuovi segni dal riquadro è spenta all'inizio.
 
 ## Cose che l'app non fa
 
