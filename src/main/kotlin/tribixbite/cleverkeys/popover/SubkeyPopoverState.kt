@@ -37,7 +37,12 @@ class SubkeyPopoverState(
     val neutralHeightFraction: Float,
     /** Uptime (ms) the popover opened; drives the open animation. */
     val openedAt: Long,
+    /** The user wants to assign and edit shortcuts here; otherwise only what the key has is offered. */
+    val offersEditing: Boolean = true,
 ) {
+    /** Whether empty slots show a "+" and resting on a slot opens its edit screen. */
+    val assignable: Boolean get() = keyCode != null && offersEditing
+
     /** The selected slot's direction, or null while in the neutral zone. */
     var active: SwipeDirection? = null
         private set
@@ -72,7 +77,7 @@ class SubkeyPopoverState(
         if (!armed) armed = SubkeyPopoverGeometry.isArmed(restX, restY, x, y, cellWidth, cellHeight)
         val next = if (armed) SubkeyPopoverGeometry.slotAt(
             x - centreX, y - centreY, cellWidth, cellHeight, neutralWidthFraction, neutralHeightFraction
-        )?.takeIf(::isSelectable) else null
+        )?.let(::selectable) else null
         if (next == active) return false
         active = next
         activeSince = now
@@ -86,7 +91,21 @@ class SubkeyPopoverState(
      * neutral zone instead.
      */
     private fun isSelectable(direction: SwipeDirection): Boolean =
-        keyCode != null || slot(direction) !is PopoverSlot.Empty
+        assignable || slot(direction) !is PopoverSlot.Empty
+
+    /**
+     * [direction] if it can be selected. Otherwise, when assigning is off, the sign beside it (the
+     * upper one first): near the keyboard's edge the grid is not centred on the finger, so a
+     * straight upward move from "a" points between NW and N, and must still reach "à".
+     */
+    private fun selectable(direction: SwipeDirection): SwipeDirection? {
+        if (isSelectable(direction)) return direction
+        if (offersEditing) return null
+        val all = SwipeDirection.clockwiseFromNorth()
+        val i = all.indexOf(direction)
+        return listOf(all[(i + 1) % all.size], all[(i + all.size - 1) % all.size])
+            .filter(::isSelectable).minByOrNull { SubkeyPopoverGeometry.cellRow(it) }
+    }
 
     companion object {
         /**

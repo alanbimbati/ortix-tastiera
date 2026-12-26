@@ -30,7 +30,7 @@ import androidx.compose.runtime.staticCompositionLocalOf
 @Composable
 fun KeyboardTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    dynamicColor: Boolean = true,
+    dynamicColor: Boolean = false,
     content: @Composable () -> Unit
 ) = CleverKeysTheme(darkTheme = darkTheme, dynamicColor = dynamicColor, content = content)
 

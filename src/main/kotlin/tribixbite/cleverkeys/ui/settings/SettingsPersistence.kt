@@ -549,6 +549,7 @@ internal fun SettingsActivity.loadCurrentSettings() {
 
         // Subkey popover settings
         subkeyPopoverEnabled = prefs.getSafeBoolean("subkey_popover_enabled", Defaults.SUBKEY_POPOVER_ENABLED)
+        subkeyPopoverAssign = prefs.getSafeBoolean("subkey_popover_assign", Defaults.SUBKEY_POPOVER_ASSIGN)
         subkeyPopoverNeutralWidth = Config.safeGetIntIn(prefs, "subkey_popover_neutral_width", Defaults.SUBKEY_POPOVER_NEUTRAL_WIDTH,
             SettingsRanges.SUBKEY_POPOVER_NEUTRAL_PERCENT)
         subkeyPopoverNeutralHeight = Config.safeGetIntIn(prefs, "subkey_popover_neutral_height", Defaults.SUBKEY_POPOVER_NEUTRAL_HEIGHT,

@@ -60,12 +60,15 @@ class PointersSubkeyPopoverTest {
 
     private fun noMods(): Pointers.Modifiers = Pointers.Modifiers.ofArray(arrayOfNulls<KeyValue>(0), 0)
 
-    private fun snap(popover: Boolean = true, keyRepeat: Boolean = true, swipeTyping: Boolean = false): ConfigSnapshot =
+    private fun snap(
+        popover: Boolean = true, keyRepeat: Boolean = true, swipeTyping: Boolean = false, assign: Boolean = true,
+    ): ConfigSnapshot =
         testConfigSnapshot(
             keyrepeat_enabled = keyRepeat,
             short_gestures_enabled = true,
             swipe_typing_enabled = swipeTyping,
             subkey_popover_enabled = popover,
+            subkey_popover_assign = assign,
             subkey_popover_neutral_width = 60,
             subkey_popover_neutral_height = 60,
         )
@@ -283,6 +286,35 @@ class PointersSubkeyPopoverTest {
         assertEquals(SwipeDirection.SW, request.direction)
         assertFalse(request.hasDefault)
         assertTrue(handler.ups.isEmpty())
+    }
+
+    // Ortix: with assigning off (the default) only what the key has can be reached.
+
+    @Test
+    fun assigningOff_anEmptySlotFarFromASign_doesNothing() {
+        val state = hold(snap = snap(assign = false)).popover!!
+        moveTo(400f, 450f)  // SW, empty, and so are its neighbours
+        assertNull(state.active)
+        release()
+        assertTrue(handler.assignRequests.isEmpty())
+        assertTrue(handler.ups.isEmpty())
+    }
+
+    @Test
+    fun assigningOff_nearTheLeftEdge_aStraightUpwardMoveStillTypesTheAccent() {
+        hold(x = 40f, snap = snap(assign = false))
+        moveTo(40f, 150f)  // the clamped grid puts NW here
+        release()
+        assertTrue(typed("é"))
+        assertTrue(handler.assignRequests.isEmpty())
+    }
+
+    @Test
+    fun assigningOff_restingOnASign_neverOpensItsEditor() {
+        val ptr = hold(snap = snap(assign = false))
+        moveTo(500f, 150f)
+        assertEquals(SwipeDirection.N, ptr.popover!!.active)
+        assertEquals(-1, ptr.popover!!.dwellWhat)
     }
 
     @Test

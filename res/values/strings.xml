@@ -2200,9 +2200,9 @@
     <string name="calibration_legend_short_range">Min - Max</string>
     <string name="calibration_legend_long_range">&gt; Max</string>
     <string name="calibration_percent_value">%1$d%%</string>
-    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera Dark</string>
+    <string name="theme_builtin_cleverkeysdark_name">CleverKeys Dark</string>
     <string name="theme_builtin_cleverkeysdark_desc">Deep purple with silver accents</string>
-    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera Light</string>
+    <string name="theme_builtin_cleverkeyslight_name">CleverKeys Light</string>
     <string name="theme_builtin_cleverkeyslight_desc">Silver keys with purple accents</string>
     <string name="theme_builtin_dark_name">Dark</string>
     <string name="theme_builtin_dark_desc">Classic dark theme with blue accents</string>
@@ -2240,7 +2240,7 @@
     <string name="theme_looks_desc">Colours and key shapes of familiar phone keyboards; light or dark follows the system. Not affiliated with Apple, Google, Microsoft or Samsung.</string>
     <string name="theme_section_scenes">Scenes</string>
     <string name="theme_scenes_desc">Ortix Tastiera keys over a painted scene that shows through them. It moves gently; Appearance → Animated scenes turns that off.</string>
-    <string name="theme_look_aurora_name" translatable="false">Ortix Tastiera Aurora</string>
+    <string name="theme_look_aurora_name" translatable="false">Aurora</string>
     <string name="theme_look_aurora_desc">Aurora curtains and shimmering stars behind keys drawn by their outline</string>
     <string name="theme_look_meadow_name">Meadow</string>
     <string name="theme_look_meadow_desc">A sunlit meadow at golden hour: swaying grass, wildflowers and drifting pollen</string>

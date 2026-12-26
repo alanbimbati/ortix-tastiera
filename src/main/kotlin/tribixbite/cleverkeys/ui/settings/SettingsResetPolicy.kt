@@ -97,6 +97,7 @@ object SettingsResetPolicy {
 
         // Subkey popover
         put("subkey_popover_enabled", Defaults.SUBKEY_POPOVER_ENABLED)
+        put("subkey_popover_assign", Defaults.SUBKEY_POPOVER_ASSIGN)
         put("subkey_popover_neutral_width", Defaults.SUBKEY_POPOVER_NEUTRAL_WIDTH)
         put("subkey_popover_neutral_height", Defaults.SUBKEY_POPOVER_NEUTRAL_HEIGHT)
 

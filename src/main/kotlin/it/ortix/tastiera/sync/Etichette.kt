@@ -101,6 +101,7 @@ internal object Etichette {
         "slider_speed_smoothing" to R.string.gesture_speed_smoothing_title,
         "smart_punctuation" to R.string.input_smart_punctuation_title,
         "space_before_opening_punctuation" to R.string.input_space_before_opening_punctuation_title,
+        "subkey_popover_assign" to R.string.riquadro_assegna,
         "subkey_popover_enabled" to R.string.gesture_subkey_popover_title,
         "subkey_popover_neutral_height" to R.string.gesture_popover_neutral_height_title,
         "subkey_popover_neutral_width" to R.string.gesture_popover_neutral_width_title,

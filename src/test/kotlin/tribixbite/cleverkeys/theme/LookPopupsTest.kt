@@ -131,7 +131,7 @@ class LookPopupsTest {
     @Test
     fun gboardDrawsItsEmojiKeyAsALetterKey() {
         assertThat(KeyboardLooks.gboardLook.letterKeys).containsExactly(LookLetterKey.EMOJI)
-        for (look in KeyboardLooks.ALL - KeyboardLooks.gboardLook) assertThat(look.letterKeys).isEmpty()
+        for (look in KeyboardLooks.ALL - KeyboardLooks.gboardLook - KeyboardLooks.ortixLook) assertThat(look.letterKeys).isEmpty()
     }
 
     @Test

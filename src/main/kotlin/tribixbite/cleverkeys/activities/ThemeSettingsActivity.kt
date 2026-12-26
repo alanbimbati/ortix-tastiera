@@ -100,11 +100,11 @@ class ThemeSettingsActivity : ComponentActivity() {
         )
 
         /**
-         * The CleverKeys default look ([KeyboardLooks.cleverkeysLook], `Defaults.THEME`): the
+         * The Ortix default look ([KeyboardLooks.ortixLook], `Defaults.THEME`): the
          * first card of "Built-in Themes", ahead of the XML themes.
          */
         val DEFAULT_LOOK_THEME = LookTheme(
-            KeyboardLooks.CLEVERKEYS, R.string.theme_look_cleverkeys_name, R.string.theme_look_cleverkeys_desc,
+            KeyboardLooks.ORTIX, R.string.theme_look_cleverkeys_name, R.string.theme_look_cleverkeys_desc,
         )
 
         /**
@@ -170,7 +170,7 @@ class ThemeSettingsActivity : ComponentActivity() {
         @SuppressLint("ApplySharedPref")
         fun applyTheme(context: Context, themeId: String) {
             val themeProvider = ThemeProvider.getInstance(context)
-            var swipeTrailColor = 0xFF9B59B6.toInt() // Default purple
+            var swipeTrailColor = Defaults.SWIPE_TRAIL_COLOR
             // Built-in, custom and decorative themes carry their own trail colour.
             if (BUILTIN_THEMES.any { it.id == themeId } || themeProvider.isRuntimeTheme(themeId)) {
                 themeProvider.getColorScheme(themeId)?.let { swipeTrailColor = it.swipeTrail.toArgb() }
@@ -235,51 +235,7 @@ class ThemeSettingsActivity : ComponentActivity() {
 
 
         setContent {
-            // #35: Follow the system day/night setting. Dark keeps the original
-            // custom scheme verbatim; light derives from it (same purple/blue
-            // accent hues darkened for contrast on light surfaces, neutrals
-            // matching MaterialThemeManager's branded light scheme).
-            //
-            // WP8: this screen has a DELIBERATE purple identity that must NOT follow
-            // the app's branded-blue / dynamic scheme, so we pass its bespoke palette
-            // through CleverKeysTheme's colorSchemeOverride (colors preserved verbatim)
-            // rather than flattening it into the shared scheme. Typography/shapes and the
-            // keyboard color tokens are still shared for consistency.
-            val colorScheme = if (isSystemInDarkTheme()) {
-                // Custom dark color scheme with visible surfaces (unchanged)
-                darkColorScheme(
-                    primary = Color(0xFF9B59B6),       // Purple accent
-                    onPrimary = Color.White,
-                    primaryContainer = Color(0xFF4A235A),
-                    onPrimaryContainer = Color(0xFFE8DAEF),
-                    secondary = Color(0xFF64B5F6),     // Blue accent
-                    onSecondary = Color.Black,
-                    surface = Color(0xFF1E1E1E),       // Dark but visible surface
-                    onSurface = Color(0xFFE0E0E0),     // Light text
-                    background = Color(0xFF121212),    // Material dark background
-                    onBackground = Color(0xFFE0E0E0),
-                    surfaceVariant = Color(0xFF2C2C2C),
-                    onSurfaceVariant = Color(0xFFB0B0B0),
-                    outline = Color(0xFF555555)
-                )
-            } else {
-                lightColorScheme(
-                    primary = Color(0xFF7D3C98),       // Purple accent (darkened for light-surface contrast)
-                    onPrimary = Color.White,
-                    primaryContainer = Color(0xFFE8DAEF),
-                    onPrimaryContainer = Color(0xFF4A235A),
-                    secondary = Color(0xFF1976D2),     // Blue accent (Blue 700)
-                    onSecondary = Color.White,
-                    surface = Color.White,
-                    onSurface = Color(0xFF1A1C1E),
-                    background = Color(0xFFFAFAFA),    // Grey 50
-                    onBackground = Color(0xFF1A1C1E),
-                    surfaceVariant = Color(0xFFF5F5F5),
-                    onSurfaceVariant = Color(0xFF44474E),
-                    outline = Color(0xFFBDBDBD)
-                )
-            }
-            CleverKeysTheme(colorSchemeOverride = colorScheme) {
+            CleverKeysTheme {
                 Surface(
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background

@@ -1701,9 +1701,9 @@
     <string name="calibration_legend_short_range">最小 - 最大</string>
     <string name="calibration_legend_long_range">&gt; 最大</string>
     <string name="calibration_percent_value">%1$d%%</string>
-    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera 深色</string>
+    <string name="theme_builtin_cleverkeysdark_name">CleverKeys 深色</string>
     <string name="theme_builtin_cleverkeysdark_desc">深紫色配银色点缀</string>
-    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera 浅色</string>
+    <string name="theme_builtin_cleverkeyslight_name">CleverKeys 浅色</string>
     <string name="theme_builtin_cleverkeyslight_desc">银色按键配紫色点缀</string>
     <string name="theme_builtin_dark_name">深色</string>
     <string name="theme_builtin_dark_desc">经典深色主题，蓝色点缀</string>

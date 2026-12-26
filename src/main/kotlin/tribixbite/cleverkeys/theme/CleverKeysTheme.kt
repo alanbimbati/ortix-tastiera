@@ -30,18 +30,17 @@ import androidx.compose.ui.platform.LocalContext
  * - [KeyboardShapes] (12dp keys / 16dp dialogs shape scale).
  *
  * @param darkTheme Whether to use the dark scheme (defaults to the system day/night setting).
- * @param dynamicColor Whether Material You dynamic color may be used when available.
+ * @param dynamicColor Whether Material You dynamic color may be used (off: the shared Ortix colours).
  * @param colorSchemeOverride When non-null, this exact [ColorScheme] is applied instead of
  *   the one resolved from [MaterialThemeManager]. Used only by screens with a *deliberate*
- *   bespoke palette that must not follow the branded/dynamic scheme (e.g. the Theme picker's
- *   purple identity). Typography, shapes and the keyboard color tokens are still applied so
+ *   bespoke palette that must not follow the branded/dynamic scheme. Typography, shapes and the keyboard color tokens are still applied so
  *   those screens stay visually consistent with the rest of the app.
  * @param content Composable content to theme.
  */
 @Composable
 fun CleverKeysTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    dynamicColor: Boolean = true,
+    dynamicColor: Boolean = false,
     colorSchemeOverride: ColorScheme? = null,
     content: @Composable () -> Unit
 ) {

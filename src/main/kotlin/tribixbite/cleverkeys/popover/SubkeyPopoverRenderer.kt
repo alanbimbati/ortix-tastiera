@@ -103,7 +103,7 @@ class SubkeyPopoverRenderer {
         if (activeSlot != null) {
             val scale = 1f + (ACTIVE_SCALE - 1f) * selectInterp.getInterpolation(selectT)
             drawSlot(canvas, state, activeSlot, scale, true, open, theme, keyPaints)
-            if (SubkeyPopoverSlots.isEditable(activeSlot) && state.keyCode != null) {
+            if (SubkeyPopoverSlots.isEditable(activeSlot) && state.assignable) {
                 animating = drawDwellBorder(canvas, state, pad, panelRadius, now, theme) || animating
             }
         }
@@ -135,7 +135,7 @@ class SubkeyPopoverRenderer {
 
         if (label.text == null) {
             // Empty: an outline and a "+" when the slot can be assigned, nothing otherwise.
-            if (state.keyCode == null) return
+            if (!state.assignable) return
             strokePaint.strokeWidth = max(1f, min(w, h) * 0.025f)
             strokePaint.color = withAlpha(if (selected) theme.activatedColor else theme.subLabelColor,
                 if (selected) alpha else (alpha * 0.45f).toInt())

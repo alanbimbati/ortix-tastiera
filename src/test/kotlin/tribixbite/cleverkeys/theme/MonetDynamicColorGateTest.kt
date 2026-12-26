@@ -37,11 +37,11 @@ import org.junit.Test
 class MonetDynamicColorGateTest {
 
     private companion object {
-        /** `createCleverKeysLightColorScheme` — Blue 700. */
-        val BRANDED_LIGHT_PRIMARY = Color(0xFF1976D2)
+        /** `createCleverKeysLightColorScheme` (Ortix green). */
+        val BRANDED_LIGHT_PRIMARY = Color(0xFF2E7D23)
 
-        /** `createCleverKeysDarkColorScheme` — Blue 300. */
-        val BRANDED_DARK_PRIMARY = Color(0xFF64B5F6)
+        /** `createCleverKeysDarkColorScheme` (Ortix green). */
+        val BRANDED_DARK_PRIMARY = Color(0xFF8FD86E)
     }
 
     private var originalSdkInt = 0
@@ -122,10 +122,10 @@ class MonetDynamicColorGateTest {
     }
 
     @Test
-    fun themeConfigDefault_requestsDynamicColour_soTheGateIsAlwaysOnThePath() {
-        // Dynamic colour is ON by default, which is why the API gate — not the preference —
-        // is what protects Android 8-11 users.
-        assertThat(ThemeConfig().useDynamicColor).isTrue()
+    fun themeConfigDefault_keepsTheOrtixColours_dynamicColourIsAChoice() {
+        // Ortix: the series' colours by default; the API gate above still protects Android 8-11
+        // users who turn dynamic colour on.
+        assertThat(ThemeConfig().useDynamicColor).isFalse()
         assertThat(ThemeConfig().darkMode).isFalse()
     }
 

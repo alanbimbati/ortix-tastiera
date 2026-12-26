@@ -21,7 +21,7 @@ class ConfigDefaultsTest {
     @Test
     fun `theme default is the plain look`() {
         // Ortix: the plain look (follows light/dark) instead of the CleverKeys one.
-        assertThat(Defaults.THEME).isEqualTo(tribixbite.cleverkeys.theme.KeyboardLooks.GBOARD)
+        assertThat(Defaults.THEME).isEqualTo(tribixbite.cleverkeys.theme.KeyboardLooks.ORTIX)
     }
 
     @Test

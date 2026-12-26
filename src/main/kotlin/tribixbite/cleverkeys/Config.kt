@@ -26,7 +26,7 @@ object Defaults {
     // 2026-11-06: the CleverKeys look (follows light/dark, modern key shapes; KeyboardLooks
     // .cleverkeysLook) replaced "cleverkeysdark". A user who chose a theme keeps it; only an unset
     // `theme` pref takes the new default. The old XML themes stay selectable as before.
-    const val THEME = tribixbite.cleverkeys.theme.KeyboardLooks.GBOARD
+    const val THEME = tribixbite.cleverkeys.theme.KeyboardLooks.ORTIX
     // 2026-05-15: lowered from 30% to 27% — feels less cramped on most phones
     // and gives the input field more breathing room above.
     const val KEYBOARD_HEIGHT_PORTRAIT = 27
@@ -186,6 +186,8 @@ object Defaults {
     // Hold-then-select subkey popover (docs/specs/subkey-popover.md). ON, upgrades included;
     // an upgrade whose letter keys repeat is seeded OFF once by SubkeyPopoverMigration (config v5).
     const val SUBKEY_POPOVER_ENABLED = true
+    /** Ortix: assigning and editing shortcuts from the popover (its "+" cells, the 3 s rest). Off: only what the key has. */
+    const val SUBKEY_POPOVER_ASSIGN = false
     /** Neutral-zone size as % of the key's width / height; releasing inside it does nothing. */
     const val SUBKEY_POPOVER_NEUTRAL_WIDTH = 60
     const val SUBKEY_POPOVER_NEUTRAL_HEIGHT = 60
@@ -1562,6 +1564,7 @@ class Config private constructor(
 
     // Hold-then-select subkey popover
     @JvmField var subkey_popover_enabled = Defaults.SUBKEY_POPOVER_ENABLED
+    @JvmField var subkey_popover_assign = Defaults.SUBKEY_POPOVER_ASSIGN
     @JvmField var subkey_popover_neutral_width = Defaults.SUBKEY_POPOVER_NEUTRAL_WIDTH
     @JvmField var subkey_popover_neutral_height = Defaults.SUBKEY_POPOVER_NEUTRAL_HEIGHT
 
@@ -1949,6 +1952,7 @@ class Config private constructor(
         if (short_swipes_only) swipe_typing_enabled = false
 
         subkey_popover_enabled = safeGetBoolean(_prefs, "subkey_popover_enabled", Defaults.SUBKEY_POPOVER_ENABLED)
+        subkey_popover_assign = safeGetBoolean(_prefs, "subkey_popover_assign", Defaults.SUBKEY_POPOVER_ASSIGN)
         subkey_popover_neutral_width = safeGetIntIn(_prefs, "subkey_popover_neutral_width", Defaults.SUBKEY_POPOVER_NEUTRAL_WIDTH,
             SettingsRanges.SUBKEY_POPOVER_NEUTRAL_PERCENT)
         subkey_popover_neutral_height = safeGetIntIn(_prefs, "subkey_popover_neutral_height", Defaults.SUBKEY_POPOVER_NEUTRAL_HEIGHT,
@@ -2124,6 +2128,7 @@ class Config private constructor(
         short_gesture_max_distance = short_gesture_max_distance,
         short_swipes_only = short_swipes_only,
         subkey_popover_enabled = subkey_popover_enabled,
+        subkey_popover_assign = subkey_popover_assign,
         subkey_popover_neutral_width = subkey_popover_neutral_width,
         subkey_popover_neutral_height = subkey_popover_neutral_height,
         swipe_dist_px = swipe_dist_px,

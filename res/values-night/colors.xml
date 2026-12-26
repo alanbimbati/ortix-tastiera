@@ -1,16 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Dictionary Manager night palette — UT-1.
-     These are the EXACT hex values that were previously hardcoded in
-     activity_dictionary_manager.xml / fragment_word_list.xml /
-     item_word_editable.xml, so dark-mode rendering is byte-identical. -->
+<!-- Dictionary Manager palette: the shared Ortix colours (stile-ortix/colori.json) -->
 <resources>
-  <color name="dict_mgr_header_bg">#2A2A2A</color>
-  <color name="dict_mgr_field_bg">#1E1E1E</color>
-  <color name="dict_mgr_text_primary">#FFFFFF</color>
-  <color name="dict_mgr_text_hint">#888888</color>
-  <color name="dict_mgr_text_secondary">#888888</color>
-  <color name="dict_mgr_button_bg">#3A3A3A</color>
-  <color name="dict_mgr_button_text">#FFFFFF</color>
-  <color name="dict_mgr_delete_button_bg">#5A3A3A</color>
-  <color name="dict_mgr_delete_button_text">#FFFFFF</color>
+  <color name="dict_mgr_header_bg">#2A2C2B</color>
+  <color name="dict_mgr_field_bg">#18181B</color>
+  <color name="dict_mgr_text_primary">#ECEFEA</color>
+  <color name="dict_mgr_text_hint">#8C9388</color>
+  <color name="dict_mgr_text_secondary">#C3C9BD</color>
+  <color name="dict_mgr_button_bg">#364B2F</color>
+  <color name="dict_mgr_button_text">#DDEBD5</color>
+  <color name="dict_mgr_delete_button_bg">#93000A</color>
+  <color name="dict_mgr_delete_button_text">#FFDAD6</color>
+  <!-- Ortix: the shared colours, for the screens drawn by AppCompat -->
+  <color name="ortix_primary">#8FD86E</color>
+  <color name="ortix_background">#111113</color>
+  <bool name="barra_chiara">false</bool>
 </resources>

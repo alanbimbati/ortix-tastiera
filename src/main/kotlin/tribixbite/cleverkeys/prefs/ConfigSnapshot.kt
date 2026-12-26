@@ -85,6 +85,8 @@ data class ConfigSnapshot(
     val short_swipes_only: Boolean,
     /** Hold-then-select subkey popover (docs/specs/subkey-popover.md). */
     val subkey_popover_enabled: Boolean,
+    /** Whether the popover offers assigning and editing shortcuts (its "+" cells). */
+    val subkey_popover_assign: Boolean,
     /** Popover neutral zone, % of the key's width / height. */
     val subkey_popover_neutral_width: Int,
     val subkey_popover_neutral_height: Int,

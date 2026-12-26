@@ -1702,9 +1702,9 @@
     <string name="calibration_legend_short_range">最小 - 最大</string>
     <string name="calibration_legend_long_range">&gt; 最大</string>
     <string name="calibration_percent_value">%1$d%%</string>
-    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera ダーク</string>
+    <string name="theme_builtin_cleverkeysdark_name">CleverKeys ダーク</string>
     <string name="theme_builtin_cleverkeysdark_desc">シルバーのアクセントが入ったディープパープル</string>
-    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera ライト</string>
+    <string name="theme_builtin_cleverkeyslight_name">CleverKeys ライト</string>
     <string name="theme_builtin_cleverkeyslight_desc">紫のアクセントが入ったシルバーのキー</string>
     <string name="theme_builtin_dark_name">ダーク</string>
     <string name="theme_builtin_dark_desc">青のアクセントが入ったクラシックなダークテーマ</string>

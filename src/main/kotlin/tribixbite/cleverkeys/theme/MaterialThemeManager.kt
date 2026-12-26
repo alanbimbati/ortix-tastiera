@@ -226,7 +226,7 @@ class MaterialThemeManager(private val context: Context) {
     private fun loadThemeConfig(): ThemeConfig {
         return ThemeConfig(
             darkMode = prefs.getBoolean(KEY_DARK_MODE, false),
-            useDynamicColor = prefs.getBoolean(KEY_DYNAMIC_COLOR, true),
+            useDynamicColor = prefs.getBoolean(KEY_DYNAMIC_COLOR, false),
             keyBorderRadius = prefs.getFloat(KEY_KEY_BORDER_RADIUS, DEFAULT_KEY_BORDER_RADIUS),
             enableAnimations = prefs.getBoolean(KEY_ENABLE_ANIMATIONS, DEFAULT_ENABLE_ANIMATIONS),
             themeVariant = ThemeVariant.fromStored(prefs.getString(KEY_THEME_VARIANT, null))
@@ -263,79 +263,86 @@ class MaterialThemeManager(private val context: Context) {
             .apply()
     }
 
-    /**
-     * Create CleverKeys branded light color scheme.
-     */
+    // Ortix: the colours every Ortix app shares (stile-ortix/colori.json). Roles the file does not
+    // name (tertiary, containers, inverse) reuse its values or lie between two of them.
+
     private fun createCleverKeysLightColorScheme(): ColorScheme {
         return lightColorScheme(
-            primary = androidx.compose.ui.graphics.Color(0xFF1976D2),       // Blue 700
+            primary = androidx.compose.ui.graphics.Color(0xFF2E7D23),
             onPrimary = androidx.compose.ui.graphics.Color(0xFFFFFFFF),
-            primaryContainer = androidx.compose.ui.graphics.Color(0xFFBBDEFB), // Blue 100
-            onPrimaryContainer = androidx.compose.ui.graphics.Color(0xFF001D36),
-
-            secondary = androidx.compose.ui.graphics.Color(0xFF424242),     // Grey 800
+            primaryContainer = androidx.compose.ui.graphics.Color(0xFFC9EDB2),
+            onPrimaryContainer = androidx.compose.ui.graphics.Color(0xFF0F2E0A),
+            inversePrimary = androidx.compose.ui.graphics.Color(0xFF8FD86E),
+            secondary = androidx.compose.ui.graphics.Color(0xFF4B6344),
             onSecondary = androidx.compose.ui.graphics.Color(0xFFFFFFFF),
-            secondaryContainer = androidx.compose.ui.graphics.Color(0xFFE0E0E0), // Grey 300
-            onSecondaryContainer = androidx.compose.ui.graphics.Color(0xFF1A1C1E),
-
-            tertiary = androidx.compose.ui.graphics.Color(0xFF00ACC1),      // Cyan 600
+            secondaryContainer = androidx.compose.ui.graphics.Color(0xFFDDEBD5),
+            onSecondaryContainer = androidx.compose.ui.graphics.Color(0xFF132010),
+            tertiary = androidx.compose.ui.graphics.Color(0xFF4B6344),
             onTertiary = androidx.compose.ui.graphics.Color(0xFFFFFFFF),
-            tertiaryContainer = androidx.compose.ui.graphics.Color(0xFFB2EBF2), // Cyan 100
-            onTertiaryContainer = androidx.compose.ui.graphics.Color(0xFF001F24),
-
-            error = androidx.compose.ui.graphics.Color(0xFFD32F2F),         // Red 700
-            onError = androidx.compose.ui.graphics.Color(0xFFFFFFFF),
-            errorContainer = androidx.compose.ui.graphics.Color(0xFFFFCDD2),   // Red 100
-            onErrorContainer = androidx.compose.ui.graphics.Color(0xFF410002),
-
-            background = androidx.compose.ui.graphics.Color(0xFFFAFAFA),    // Grey 50
-            onBackground = androidx.compose.ui.graphics.Color(0xFF1A1C1E),
-
+            tertiaryContainer = androidx.compose.ui.graphics.Color(0xFFDDEBD5),
+            onTertiaryContainer = androidx.compose.ui.graphics.Color(0xFF132010),
+            background = androidx.compose.ui.graphics.Color(0xFFF8FBF5),
+            onBackground = androidx.compose.ui.graphics.Color(0xFF18181B),
             surface = androidx.compose.ui.graphics.Color(0xFFFFFFFF),
-            onSurface = androidx.compose.ui.graphics.Color(0xFF1A1C1E),
-            surfaceVariant = androidx.compose.ui.graphics.Color(0xFFF5F5F5),   // Grey 100
-            onSurfaceVariant = androidx.compose.ui.graphics.Color(0xFF44474E),
-
-            outline = androidx.compose.ui.graphics.Color(0xFFBDBDBD),          // Grey 400
-            outlineVariant = androidx.compose.ui.graphics.Color(0xFFE0E0E0)    // Grey 300
+            onSurface = androidx.compose.ui.graphics.Color(0xFF18181B),
+            surfaceVariant = androidx.compose.ui.graphics.Color(0xFFE6ECE1),
+            onSurfaceVariant = androidx.compose.ui.graphics.Color(0xFF43493F),
+            surfaceTint = androidx.compose.ui.graphics.Color(0xFF2E7D23),
+            inverseSurface = androidx.compose.ui.graphics.Color(0xFF2A2C2B),
+            inverseOnSurface = androidx.compose.ui.graphics.Color(0xFFECEFEA),
+            error = androidx.compose.ui.graphics.Color(0xFFBA1A1A),
+            onError = androidx.compose.ui.graphics.Color(0xFFFFFFFF),
+            errorContainer = androidx.compose.ui.graphics.Color(0xFFFFDAD6),
+            onErrorContainer = androidx.compose.ui.graphics.Color(0xFF410002),
+            outline = androidx.compose.ui.graphics.Color(0xFF72796E),
+            outlineVariant = androidx.compose.ui.graphics.Color(0xFFC3C9BD),
+            surfaceBright = androidx.compose.ui.graphics.Color(0xFFFFFFFF),
+            surfaceDim = androidx.compose.ui.graphics.Color(0xFFE6ECE1),
+            surfaceContainerLowest = androidx.compose.ui.graphics.Color(0xFFFFFFFF),
+            surfaceContainerLow = androidx.compose.ui.graphics.Color(0xFFF8FBF5),
+            surfaceContainer = androidx.compose.ui.graphics.Color(0xFFF0F4EC),
+            surfaceContainerHigh = androidx.compose.ui.graphics.Color(0xFFEBF0E6),
+            surfaceContainerHighest = androidx.compose.ui.graphics.Color(0xFFE6ECE1),
         )
     }
 
-    /**
-     * Create CleverKeys branded dark color scheme.
-     */
     private fun createCleverKeysDarkColorScheme(): ColorScheme {
         return darkColorScheme(
-            primary = androidx.compose.ui.graphics.Color(0xFF64B5F6),       // Blue 300
-            onPrimary = androidx.compose.ui.graphics.Color(0xFF003258),
-            primaryContainer = androidx.compose.ui.graphics.Color(0xFF004A77),
-            onPrimaryContainer = androidx.compose.ui.graphics.Color(0xFFBBDEFB),
-
-            secondary = androidx.compose.ui.graphics.Color(0xFFB0B0B0),     // Grey 400
-            onSecondary = androidx.compose.ui.graphics.Color(0xFF2E3134),
-            secondaryContainer = androidx.compose.ui.graphics.Color(0xFF44474E),
-            onSecondaryContainer = androidx.compose.ui.graphics.Color(0xFFE0E0E0),
-
-            tertiary = androidx.compose.ui.graphics.Color(0xFF4DD0E1),      // Cyan 300
-            onTertiary = androidx.compose.ui.graphics.Color(0xFF00363D),
-            tertiaryContainer = androidx.compose.ui.graphics.Color(0xFF004F58),
-            onTertiaryContainer = androidx.compose.ui.graphics.Color(0xFFB2EBF2),
-
-            error = androidx.compose.ui.graphics.Color(0xFFEF5350),         // Red 400
+            primary = androidx.compose.ui.graphics.Color(0xFF8FD86E),
+            onPrimary = androidx.compose.ui.graphics.Color(0xFF0B2A06),
+            primaryContainer = androidx.compose.ui.graphics.Color(0xFF1C5216),
+            onPrimaryContainer = androidx.compose.ui.graphics.Color(0xFFC9EDB2),
+            inversePrimary = androidx.compose.ui.graphics.Color(0xFF2E7D23),
+            secondary = androidx.compose.ui.graphics.Color(0xFFB4CCA8),
+            onSecondary = androidx.compose.ui.graphics.Color(0xFF20351A),
+            secondaryContainer = androidx.compose.ui.graphics.Color(0xFF364B2F),
+            onSecondaryContainer = androidx.compose.ui.graphics.Color(0xFFDDEBD5),
+            tertiary = androidx.compose.ui.graphics.Color(0xFFB4CCA8),
+            onTertiary = androidx.compose.ui.graphics.Color(0xFF20351A),
+            tertiaryContainer = androidx.compose.ui.graphics.Color(0xFF364B2F),
+            onTertiaryContainer = androidx.compose.ui.graphics.Color(0xFFDDEBD5),
+            background = androidx.compose.ui.graphics.Color(0xFF111113),
+            onBackground = androidx.compose.ui.graphics.Color(0xFFECEFEA),
+            surface = androidx.compose.ui.graphics.Color(0xFF18181B),
+            onSurface = androidx.compose.ui.graphics.Color(0xFFECEFEA),
+            surfaceVariant = androidx.compose.ui.graphics.Color(0xFF2A2C2B),
+            onSurfaceVariant = androidx.compose.ui.graphics.Color(0xFFC3C9BD),
+            surfaceTint = androidx.compose.ui.graphics.Color(0xFF8FD86E),
+            inverseSurface = androidx.compose.ui.graphics.Color(0xFFECEFEA),
+            inverseOnSurface = androidx.compose.ui.graphics.Color(0xFF18181B),
+            error = androidx.compose.ui.graphics.Color(0xFFFFB4AB),
             onError = androidx.compose.ui.graphics.Color(0xFF690005),
             errorContainer = androidx.compose.ui.graphics.Color(0xFF93000A),
-            onErrorContainer = androidx.compose.ui.graphics.Color(0xFFFFCDD2),
-
-            background = androidx.compose.ui.graphics.Color(0xFF121212),    // Almost black
-            onBackground = androidx.compose.ui.graphics.Color(0xFFE0E0E0),
-
-            surface = androidx.compose.ui.graphics.Color(0xFF1E1E1E),       // Dark grey
-            onSurface = androidx.compose.ui.graphics.Color(0xFFE0E0E0),
-            surfaceVariant = androidx.compose.ui.graphics.Color(0xFF2C2C2C),
-            onSurfaceVariant = androidx.compose.ui.graphics.Color(0xFFC4C6CF),
-
-            outline = androidx.compose.ui.graphics.Color(0xFF424242),          // Grey 800
-            outlineVariant = androidx.compose.ui.graphics.Color(0xFF44474E)
+            onErrorContainer = androidx.compose.ui.graphics.Color(0xFFFFDAD6),
+            outline = androidx.compose.ui.graphics.Color(0xFF8C9388),
+            outlineVariant = androidx.compose.ui.graphics.Color(0xFF43493F),
+            surfaceBright = androidx.compose.ui.graphics.Color(0xFF2A2C2B),
+            surfaceDim = androidx.compose.ui.graphics.Color(0xFF111113),
+            surfaceContainerLowest = androidx.compose.ui.graphics.Color(0xFF111113),
+            surfaceContainerLow = androidx.compose.ui.graphics.Color(0xFF18181B),
+            surfaceContainer = androidx.compose.ui.graphics.Color(0xFF1E1F20),
+            surfaceContainerHigh = androidx.compose.ui.graphics.Color(0xFF242625),
+            surfaceContainerHighest = androidx.compose.ui.graphics.Color(0xFF2A2C2B),
         )
     }
 }
@@ -348,7 +355,7 @@ class MaterialThemeManager(private val context: Context) {
 @Suppress("DEPRECATION")
 data class ThemeConfig(
     val darkMode: Boolean = false,
-    val useDynamicColor: Boolean = true,
+    val useDynamicColor: Boolean = false,
     val keyBorderRadius: Float = 12f,
     val enableAnimations: Boolean = true,
     val themeVariant: ThemeVariant = ThemeVariant.DEFAULT

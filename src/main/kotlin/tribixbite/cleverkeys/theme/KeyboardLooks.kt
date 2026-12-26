@@ -30,6 +30,9 @@ object KeyboardLooks {
     /** CleverKeys' own look: the default theme since 2026-11-06 (`Defaults.THEME`). */
     const val CLEVERKEYS = "look_cleverkeys"
 
+    /** Ortix: the default look (`Defaults.THEME`): the plain look's shapes in the shared Ortix colours. */
+    const val ORTIX = "look_ortix"
+
     // The scene looks (maintainer 2026-11-10): CleverKeys' keys over a painted backdrop that can
     // move ("Animated scenes", AuroraMotion). Ids are stored in `theme`; never change them.
     const val AURORA = "look_aurora"
@@ -645,6 +648,40 @@ object KeyboardLooks {
         ),
     )
 
+    /**
+     * Ortix: [gboardLook]'s shapes with the colours every Ortix app shares (stile-ortix/colori.json,
+     * the Material role is beside each value). Never the wallpaper's colours.
+     */
+    val ortixLook = gboardLook.copy(
+        id = ORTIX,
+        light = LookPalette(
+            keyboardBackground = argb(0xE6ECE1), // surfaceVariant
+            key = argb(0xFFFFFF), keyPressed = argb(0xDDEBD5), // surface, secondaryContainer
+            keyLocked = argb(0x2E7D23), lockedLabel = argb(0xFFFFFF), // primary
+            modifierKey = argb(0xC9EDB2), enterKey = argb(0xC9EDB2), enterLabel = argb(0x0F2E0A), // primaryContainer
+            actionKey = argb(0x2E7D23), actionLabel = argb(0xFFFFFF),
+            label = argb(0x18181B), modifierLabel = argb(0x0F2E0A), hint = argb(0x43493F),
+            keyShadow = 0x1A000000, keyBorder = argb(0xFFFFFF),
+            barBackground = argb(0xE6ECE1), barText = argb(0x18181B), barHighlight = argb(0x18181B),
+            barSeparator = argb(0x72796E), swipeTrail = argb(0x2E7D23), // outline, primary
+            latchedKey = argb(0xC9EDB2), latchedLabel = argb(0x0F2E0A),
+        ),
+        dark = LookPalette(
+            keyboardBackground = argb(0x111113), // background
+            key = argb(0x2A2C2B), keyPressed = argb(0x43493F), // surfaceVariant
+            keyLocked = argb(0x8FD86E), lockedLabel = argb(0x0B2A06), // primary
+            modifierKey = argb(0x364B2F), enterKey = argb(0x364B2F), enterLabel = argb(0xDDEBD5), // secondaryContainer
+            actionKey = argb(0x8FD86E), actionLabel = argb(0x0B2A06),
+            label = argb(0xECEFEA), modifierLabel = argb(0xDDEBD5), hint = argb(0xC3C9BD),
+            keyShadow = 0, keyBorder = argb(0x2A2C2B),
+            barBackground = argb(0x111113), barText = argb(0xECEFEA), barHighlight = argb(0xECEFEA),
+            barSeparator = argb(0x8C9388), swipeTrail = argb(0x8FD86E),
+            latchedKey = argb(0x364B2F), latchedLabel = argb(0xDDEBD5),
+        ),
+        dynamicColor = false,
+        yieldsToUserSettings = true,
+    )
+
     /** The scene looks, in Theme Manager's "Scenes" order. */
     val SCENES: List<KeyboardLook> = listOf(auroraLook, meadowLook, streamLook, riverRocksLook, forestLook, snowLook, beachLook)
 
@@ -657,8 +694,8 @@ object KeyboardLooks {
     /** Ids of [FAMILIAR], in order. */
     val FAMILIAR_IDS: List<String> = FAMILIAR.map { it.id }
 
-    /** Every look: the CleverKeys default look, then [FAMILIAR], then [SCENES]. */
-    val ALL: List<KeyboardLook> = listOf(cleverkeysLook) + FAMILIAR + SCENES
+    /** Every look: Ortix (the default), CleverKeys' own (the scenes' base, no card of its own), [FAMILIAR], [SCENES]. */
+    val ALL: List<KeyboardLook> = listOf(ortixLook, cleverkeysLook) + FAMILIAR + SCENES
 
     /** Every look id, in [ALL] order. */
     val IDS: List<String> = ALL.map { it.id }

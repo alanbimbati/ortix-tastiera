@@ -135,6 +135,7 @@ internal val SETTINGS_DEFAULTS: Map<String, PrefValue> = mapOf(
     "short_swipes_only" to PrefValue.Bool(Defaults.SHORT_SWIPES_ONLY),
 
     // ── Subkey popover (hold-then-select) ────────────────────────────
+    "subkey_popover_assign" to PrefValue.Bool(Defaults.SUBKEY_POPOVER_ASSIGN),
     "subkey_popover_enabled" to PrefValue.Bool(Defaults.SUBKEY_POPOVER_ENABLED),
     "subkey_popover_neutral_width" to PrefValue.IntV(Defaults.SUBKEY_POPOVER_NEUTRAL_WIDTH),
     "subkey_popover_neutral_height" to PrefValue.IntV(Defaults.SUBKEY_POPOVER_NEUTRAL_HEIGHT),

@@ -1752,9 +1752,9 @@
     <string name="calibration_legend_short_range">Min - Max</string>
     <string name="calibration_legend_long_range">&gt; Max</string>
     <string name="calibration_percent_value">%1$d%%</string>
-    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera Madilim</string>
+    <string name="theme_builtin_cleverkeysdark_name">CleverKeys Madilim</string>
     <string name="theme_builtin_cleverkeysdark_desc">Malalim na lila na may pilak na accent</string>
-    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera Maliwanag</string>
+    <string name="theme_builtin_cleverkeyslight_name">CleverKeys Maliwanag</string>
     <string name="theme_builtin_cleverkeyslight_desc">Pilak na mga key na may lilang accent</string>
     <string name="theme_builtin_dark_name">Madilim</string>
     <string name="theme_builtin_dark_desc">Klasikong madilim na tema na may asul na accent</string>

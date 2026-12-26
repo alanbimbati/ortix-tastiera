@@ -64,7 +64,7 @@ object PoliticaChiavi {
         "swipe_min_distance_percent", "swipe_min_key_distance", "swipe_min_dwell_time",
         "swipe_noise_threshold", "swipe_high_velocity_threshold", "slider_speed_smoothing", "slider_speed_max",
         "short_gestures_enabled", "short_gesture_min_distance", "short_gesture_max_distance", "short_swipes_only",
-        "subkey_popover_enabled", "subkey_popover_neutral_width", "subkey_popover_neutral_height",
+        "subkey_popover_enabled", "subkey_popover_assign", "subkey_popover_neutral_width", "subkey_popover_neutral_height",
         "selection_delete_vertical_threshold", "selection_delete_vertical_speed", "selection_delete_mode",
         "selection_delete_step_dp", "swipe_smoothing_window",
         "continuous_swipe_enabled", "swipe_typing_enabled", "word_prediction_enabled", "show_exact_typed_word",

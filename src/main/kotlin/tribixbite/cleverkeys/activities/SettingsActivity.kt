@@ -597,6 +597,7 @@ class SettingsActivity : ComponentActivity(), SharedPreferences.OnSharedPreferen
     internal var shortSwipesOnly by mutableStateOf(Defaults.SHORT_SWIPES_ONLY)
 
     // Subkey popover (hold-then-select) settings
+    internal var subkeyPopoverAssign by mutableStateOf(Defaults.SUBKEY_POPOVER_ASSIGN)
     internal var subkeyPopoverEnabled by mutableStateOf(Defaults.SUBKEY_POPOVER_ENABLED)
     internal var subkeyPopoverNeutralWidth by mutableIntStateOf(Defaults.SUBKEY_POPOVER_NEUTRAL_WIDTH)
     internal var subkeyPopoverNeutralHeight by mutableIntStateOf(Defaults.SUBKEY_POPOVER_NEUTRAL_HEIGHT)

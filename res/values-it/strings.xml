@@ -1817,9 +1817,9 @@
     <string name="calibration_legend_short_range">Min - Max</string>
     <string name="calibration_legend_long_range">&gt; Max</string>
     <string name="calibration_percent_value">%1$d%%</string>
-    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera Scuro</string>
+    <string name="theme_builtin_cleverkeysdark_name">CleverKeys Scuro</string>
     <string name="theme_builtin_cleverkeysdark_desc">Viola intenso con accenti argento</string>
-    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera Chiaro</string>
+    <string name="theme_builtin_cleverkeyslight_name">CleverKeys Chiaro</string>
     <string name="theme_builtin_cleverkeyslight_desc">Tasti argento con accenti viola</string>
     <string name="theme_builtin_dark_name">Scuro</string>
     <string name="theme_builtin_dark_desc">Tema scuro classico con accenti blu</string>

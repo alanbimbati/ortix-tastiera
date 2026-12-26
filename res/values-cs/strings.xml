@@ -1814,9 +1814,9 @@
     <string name="calibration_legend_short_range">Min – Max</string>
     <string name="calibration_legend_long_range">&gt; Max</string>
     <string name="calibration_percent_value">%1$d %%</string>
-    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera Tmavý</string>
+    <string name="theme_builtin_cleverkeysdark_name">CleverKeys Tmavý</string>
     <string name="theme_builtin_cleverkeysdark_desc">Sytě fialová se stříbrnými akcenty</string>
-    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera Světlý</string>
+    <string name="theme_builtin_cleverkeyslight_name">CleverKeys Světlý</string>
     <string name="theme_builtin_cleverkeyslight_desc">Stříbrné klávesy s fialovými akcenty</string>
     <string name="theme_builtin_dark_name">Tmavý</string>
     <string name="theme_builtin_dark_desc">Klasický tmavý motiv s modrými akcenty</string>

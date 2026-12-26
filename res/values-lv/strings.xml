@@ -1788,9 +1788,9 @@
     <string name="calibration_legend_short_range">Min. - Maks.</string>
     <string name="calibration_legend_long_range">&gt; Maks.</string>
     <string name="calibration_percent_value">%1$d%%</string>
-    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera tumšā</string>
+    <string name="theme_builtin_cleverkeysdark_name">CleverKeys tumšā</string>
     <string name="theme_builtin_cleverkeysdark_desc">Tumši violeta ar sudraba akcentiem</string>
-    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera gaišā</string>
+    <string name="theme_builtin_cleverkeyslight_name">CleverKeys gaišā</string>
     <string name="theme_builtin_cleverkeyslight_desc">Sudraba taustiņi ar violetiem akcentiem</string>
     <string name="theme_builtin_dark_name">Tumšā</string>
     <string name="theme_builtin_dark_desc">Klasiska tumšā tēma ar ziliem akcentiem</string>

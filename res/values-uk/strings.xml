@@ -1825,9 +1825,9 @@
     <string name="calibration_legend_short_range">Мін - Макс</string>
     <string name="calibration_legend_long_range">&gt; Макс</string>
     <string name="calibration_percent_value">%1$d%%</string>
-    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera Темна</string>
+    <string name="theme_builtin_cleverkeysdark_name">CleverKeys Темна</string>
     <string name="theme_builtin_cleverkeysdark_desc">Темно-фіолетова зі срібними акцентами</string>
-    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera Світла</string>
+    <string name="theme_builtin_cleverkeyslight_name">CleverKeys Світла</string>
     <string name="theme_builtin_cleverkeyslight_desc">Сріблясті клавіші з фіолетовими акцентами</string>
     <string name="theme_builtin_dark_name">Темна</string>
     <string name="theme_builtin_dark_desc">Класична темна тема із синіми акцентами</string>

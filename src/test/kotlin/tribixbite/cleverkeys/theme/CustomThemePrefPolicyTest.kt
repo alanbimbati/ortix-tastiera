@@ -252,8 +252,8 @@ class CustomThemePrefPolicyTest {
      */
     @Test
     fun fallbackTrailColour_letsTheFallbackLookDrawItsOwnTrail() {
-        assertThat(ThemeProvider.FALLBACK_THEME_ID).isEqualTo(KeyboardLooks.CLEVERKEYS)
-        assertThat(KeyboardLooks.cleverkeysLook.yieldsToUserSettings).isTrue()
+        assertThat(ThemeProvider.FALLBACK_THEME_ID).isEqualTo(KeyboardLooks.ORTIX)
+        assertThat(KeyboardLooks.ortixLook.yieldsToUserSettings).isTrue()
         assertThat(CustomThemePrefPolicy.FALLBACK_SWIPE_TRAIL_COLOR)
             .isEqualTo(tribixbite.cleverkeys.Defaults.SWIPE_TRAIL_COLOR)
         assertThat(LookUserYield.trailColor(0xFF123456.toInt(), CustomThemePrefPolicy.FALLBACK_SWIPE_TRAIL_COLOR,

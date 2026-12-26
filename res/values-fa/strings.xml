@@ -1778,9 +1778,9 @@
     <string name="calibration_legend_short_range">کمینه - بیشینه</string>
     <string name="calibration_legend_long_range">&gt; بیشینه</string>
     <string name="calibration_percent_value">%1$d%%</string>
-    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera تیره</string>
+    <string name="theme_builtin_cleverkeysdark_name">CleverKeys تیره</string>
     <string name="theme_builtin_cleverkeysdark_desc">بنفش تیره با جزئیات نقره‌ای</string>
-    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera روشن</string>
+    <string name="theme_builtin_cleverkeyslight_name">CleverKeys روشن</string>
     <string name="theme_builtin_cleverkeyslight_desc">کلیدهای نقره‌ای با جزئیات بنفش</string>
     <string name="theme_builtin_dark_name">تیره</string>
     <string name="theme_builtin_dark_desc">تم تیرهٔ کلاسیک با جزئیات آبی</string>

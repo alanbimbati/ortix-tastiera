@@ -61,7 +61,7 @@ class LookKeyMarksTest {
         // (CleverKeys' keys over a painting).
         assertThat(KeyboardLooks.cleverkeysLook.shiftFilled).isTrue()
         for (look in KeyboardLooks.SCENES) assertWithMessage("${look.id} fills Shift").that(look.shiftFilled).isTrue()
-        for (look in KeyboardLooks.ALL - KeyboardLooks.gboardLook - KeyboardLooks.cleverkeysLook - KeyboardLooks.SCENES.toSet()) {
+        for (look in KeyboardLooks.ALL - KeyboardLooks.gboardLook - KeyboardLooks.ortixLook - KeyboardLooks.cleverkeysLook - KeyboardLooks.SCENES.toSet()) {
             assertWithMessage("${look.id} keeps the outline Shift").that(look.shiftFilled).isFalse()
         }
         assertThat(LookShiftGlyph.state(down = false, locked = false)).isEqualTo(ShiftDrawState.REST)

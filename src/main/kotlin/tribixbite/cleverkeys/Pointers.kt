@@ -2534,7 +2534,7 @@ class Pointers(
         // key with nothing to show keeps its hold too: on Esc or ABC an empty grid would only
         // swallow a slow press.
         if (slots.all { it is PopoverSlot.Empty } &&
-            (keyCode == null || isPopoverModifier(value) || isPopoverCommandKey(value))) return false
+            (keyCode == null || !snap.subkey_popover_assign || isPopoverModifier(value) || isPopoverCommandKey(value))) return false
         val state = SubkeyPopoverState(
             keyCode = keyCode,
             keyLabel = value.getString(),
@@ -2549,6 +2549,7 @@ class Pointers(
             neutralWidthFraction = snap.subkey_popover_neutral_width / 100f,
             neutralHeightFraction = snap.subkey_popover_neutral_height / 100f,
             openedAt = SubkeyPopoverState.now(),
+            offersEditing = snap.subkey_popover_assign,
         )
         vlog { "SUBKEY_POPOVER: open key=${ptr.key.keys[0]} code=$keyCode slots=${slots.map { it::class.simpleName }}" }
 
@@ -2567,7 +2568,7 @@ class Pointers(
         _longpress_handler.removeMessages(state.dwellWhat)
         state.dwellWhat = -1
         val slot = state.slot(state.active)
-        if (slot != null && SubkeyPopoverSlots.isEditable(slot)) {
+        if (slot != null && state.offersEditing && SubkeyPopoverSlots.isEditable(slot)) {
             state.dwellWhat = uniqueTimeoutWhat++
             _longpress_handler.sendEmptyMessageDelayed(state.dwellWhat, SubkeyPopoverState.DWELL_EDIT_MS)
         }

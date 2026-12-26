@@ -283,14 +283,12 @@ class LayoutThemeBindingConfigTest {
             .containsExactlyElementsIn(looks.FAMILIAR_IDS).inOrder()
         assertThat(ThemeSettingsActivity.SCENE_THEMES.map { it.id })
             .containsExactlyElementsIn(looks.SCENE_IDS).inOrder()
-        assertThat(ThemeSettingsActivity.DEFAULT_LOOK_THEME.id).isEqualTo(looks.CLEVERKEYS)
-        // Ortix: the default is the plain look, which has its own card in the same list.
-        assertWithMessage("the default theme has a card")
-            .that(ThemeSettingsActivity.LOOK_THEMES.map { it.id }).contains(Defaults.THEME)
+        assertThat(ThemeSettingsActivity.DEFAULT_LOOK_THEME.id).isEqualTo(looks.ORTIX)
+        assertThat(ThemeSettingsActivity.DEFAULT_LOOK_THEME.id).isEqualTo(Defaults.THEME)
         assertThat(
             (ThemeSettingsActivity.LOOK_THEMES + ThemeSettingsActivity.SCENE_THEMES + ThemeSettingsActivity.DEFAULT_LOOK_THEME)
                 .map { it.id },
-        ).containsExactlyElementsIn(looks.IDS)
+        ).containsExactlyElementsIn(looks.IDS - looks.CLEVERKEYS) // the scenes' base: no card
         for (id in tribixbite.cleverkeys.theme.KeyboardLooks.IDS) {
             assertWithMessage("$id is a look, not a built-in XML theme")
                 .that(ThemeProvider.BUILT_IN_THEME_IDS).doesNotContain(id)

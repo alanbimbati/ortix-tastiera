@@ -1751,9 +1751,9 @@
     <string name="calibration_legend_short_range">Min - Maks</string>
     <string name="calibration_legend_long_range">&gt; Maks</string>
     <string name="calibration_percent_value">%%%1$d</string>
-    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera Koyu</string>
+    <string name="theme_builtin_cleverkeysdark_name">CleverKeys Koyu</string>
     <string name="theme_builtin_cleverkeysdark_desc">Gümüş vurgulu koyu mor</string>
-    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera Açık</string>
+    <string name="theme_builtin_cleverkeyslight_name">CleverKeys Açık</string>
     <string name="theme_builtin_cleverkeyslight_desc">Mor vurgulu gümüş tuşlar</string>
     <string name="theme_builtin_dark_name">Koyu</string>
     <string name="theme_builtin_dark_desc">Mavi vurgulu klasik koyu tema</string>

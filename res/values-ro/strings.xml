@@ -1804,9 +1804,9 @@
     <string name="calibration_legend_short_range">Min - Max</string>
     <string name="calibration_legend_long_range">&gt; Max</string>
     <string name="calibration_percent_value">%1$d%%</string>
-    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera Întunecat</string>
+    <string name="theme_builtin_cleverkeysdark_name">CleverKeys Întunecat</string>
     <string name="theme_builtin_cleverkeysdark_desc">Violet închis cu accente argintii</string>
-    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera Luminos</string>
+    <string name="theme_builtin_cleverkeyslight_name">CleverKeys Luminos</string>
     <string name="theme_builtin_cleverkeyslight_desc">Taste argintii cu accente violet</string>
     <string name="theme_builtin_dark_name">Întunecat</string>
     <string name="theme_builtin_dark_desc">Temă întunecată clasică cu accente albastre</string>

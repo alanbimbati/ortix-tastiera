@@ -154,6 +154,15 @@ internal fun SettingsActivity.GestureTuningSection() {
                 )
 
                 if (subkeyPopoverEnabled) {
+                    SettingsSwitch(
+                        title = stringResource(R.string.riquadro_assegna),
+                        description = stringResource(R.string.riquadro_assegna_desc),
+                        checked = subkeyPopoverAssign,
+                        onCheckedChange = {
+                            subkeyPopoverAssign = it
+                            saveSetting("subkey_popover_assign", it)
+                        }
+                    )
                     val neutralRange = SettingsRanges.SUBKEY_POPOVER_NEUTRAL_PERCENT.toSliderRange()
                     // 5% steps across the range: (max - min) / 5 - 1 intermediate stops.
                     SettingsSlider(

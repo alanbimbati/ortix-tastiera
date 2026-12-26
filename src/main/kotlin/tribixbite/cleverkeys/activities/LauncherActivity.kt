@@ -210,32 +210,32 @@ data class LauncherColors(
 
 /** Dark palette. */
 val DarkLauncherColors = LauncherColors(
-    background = Color(0xFF111413),
+    background = Color(0xFF111113),
     topIconChipBackground = Color.White.copy(alpha = 0.1f),
     topIconTint = Color.White.copy(alpha = 0.8f),
-    title = Color.White,
-    subtitle = Color(0xFFB7C9B0),
-    cardContainer = Color(0xFF1C211E).copy(alpha = 0.8f),
-    cardText = Color.White,
+    title = Color(0xFFECEFEA),
+    subtitle = Color(0xFFC3C9BD),
+    cardContainer = Color(0xFF18181B),
+    cardText = Color(0xFFECEFEA),
     completedText = Color(0xFF8FD86E),
-    fieldBorderUnfocused = Color.White.copy(alpha = 0.3f),
-    fieldLabelUnfocused = Color.White.copy(alpha = 0.5f),
-    fieldText = Color.White,
+    fieldBorderUnfocused = Color(0xFF8C9388),
+    fieldLabelUnfocused = Color(0xFFC3C9BD),
+    fieldText = Color(0xFFECEFEA),
 )
 
 /** Light palette. */
 val LightLauncherColors = LauncherColors(
-    background = Color(0xFFF5F8F3),
-    topIconChipBackground = Color(0xFF1B2419).copy(alpha = 0.06f),
-    topIconTint = Color(0xFF1B2419).copy(alpha = 0.8f),
-    title = Color(0xFF1B2419),
-    subtitle = Color(0xFF4C5A47),
-    cardContainer = Color.White.copy(alpha = 0.9f),
-    cardText = Color(0xFF1B2419),
+    background = Color(0xFFF8FBF5),
+    topIconChipBackground = Color(0xFF18181B).copy(alpha = 0.06f),
+    topIconTint = Color(0xFF18181B).copy(alpha = 0.8f),
+    title = Color(0xFF18181B),
+    subtitle = Color(0xFF43493F),
+    cardContainer = Color.White,
+    cardText = Color(0xFF18181B),
     completedText = Color(0xFF2E7D23),
-    fieldBorderUnfocused = Color(0xFF1B2419).copy(alpha = 0.3f),
-    fieldLabelUnfocused = Color(0xFF1B2419).copy(alpha = 0.55f),
-    fieldText = Color(0xFF1B2419),
+    fieldBorderUnfocused = Color(0xFF72796E),
+    fieldLabelUnfocused = Color(0xFF43493F),
+    fieldText = Color(0xFF18181B),
 )
 
 /** Resolve the launcher palette from the system day/night setting. */
@@ -471,7 +471,7 @@ fun SetupCard(
 ) {
     // Card surface and text follow the system day/night palette; the accents stay the same.
     val colors = launcherColors()
-    val brandGreen = Color(0xFF3E9A2E)
+    val brandGreen = Color(0xFF2E7D23)
 
     val borderColor = if (isCompleted) {
         Brush.horizontalGradient(
@@ -484,7 +484,7 @@ fun SetupCard(
         Brush.horizontalGradient(
             colors = listOf(
                 brandGreen.copy(alpha = 0.5f),
-                Color(0xFF5BBF45).copy(alpha = 0.5f)
+                Color(0xFF8FD86E).copy(alpha = 0.5f)
             )
         )
     }

@@ -1703,9 +1703,9 @@
     <string name="calibration_legend_short_range">최소 - 최대</string>
     <string name="calibration_legend_long_range">&gt; 최대</string>
     <string name="calibration_percent_value">%1$d%%</string>
-    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera 다크</string>
+    <string name="theme_builtin_cleverkeysdark_name">CleverKeys 다크</string>
     <string name="theme_builtin_cleverkeysdark_desc">실버 포인트의 딥 퍼플</string>
-    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera 라이트</string>
+    <string name="theme_builtin_cleverkeyslight_name">CleverKeys 라이트</string>
     <string name="theme_builtin_cleverkeyslight_desc">보라색 포인트의 실버 키</string>
     <string name="theme_builtin_dark_name">다크</string>
     <string name="theme_builtin_dark_desc">파란색 포인트의 클래식 다크 테마</string>

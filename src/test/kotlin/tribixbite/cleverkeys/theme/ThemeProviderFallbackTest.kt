@@ -100,7 +100,7 @@ class ThemeProviderFallbackTest {
 
     /** The fallback is the CleverKeys look (ThemeProvider.FALLBACK_THEME_ID) in either mode. */
     private fun assertFallbackLook(theme: Theme) {
-        val look = KeyboardLooks.cleverkeysLook
+        val look = KeyboardLooks.ortixLook
         val modes = listOf(look.light, look.dark).map { KeyboardLookSchemes.colorScheme(it) }
         assertWithMessage("fallback must draw the default CleverKeys look (either mode)")
             .that(theme.colorKeyboardBackground to theme.colorKey)

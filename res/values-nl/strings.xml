@@ -1740,9 +1740,9 @@
     <string name="calibration_legend_short_range">Min - Max</string>
     <string name="calibration_legend_long_range">&gt; Max</string>
     <string name="calibration_percent_value">%1$d%%</string>
-    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera Donker</string>
+    <string name="theme_builtin_cleverkeysdark_name">CleverKeys Donker</string>
     <string name="theme_builtin_cleverkeysdark_desc">Dieppaars met zilveren accenten</string>
-    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera Licht</string>
+    <string name="theme_builtin_cleverkeyslight_name">CleverKeys Licht</string>
     <string name="theme_builtin_cleverkeyslight_desc">Zilveren toetsen met paarse accenten</string>
     <string name="theme_builtin_dark_name">Donker</string>
     <string name="theme_builtin_dark_desc">Klassiek donker thema met blauwe accenten</string>

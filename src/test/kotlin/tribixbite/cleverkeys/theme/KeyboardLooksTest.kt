@@ -41,7 +41,7 @@ class KeyboardLooksTest {
             KeyboardLooks.FOREST, KeyboardLooks.SNOW, KeyboardLooks.BEACH,
         ).inOrder()
         assertThat(KeyboardLooks.IDS).containsExactlyElementsIn(
-            listOf(KeyboardLooks.CLEVERKEYS) + KeyboardLooks.FAMILIAR_IDS + KeyboardLooks.SCENE_IDS,
+            listOf(KeyboardLooks.ORTIX, KeyboardLooks.CLEVERKEYS) + KeyboardLooks.FAMILIAR_IDS + KeyboardLooks.SCENE_IDS,
         ).inOrder()
         for (id in KeyboardLooks.IDS) {
             assertThat(id).startsWith(KeyboardLooks.ID_PREFIX)
@@ -189,8 +189,8 @@ class KeyboardLooksTest {
      * (short-swipe hints), the scrolling chips, the purple accent — and it takes what the familiar
      * looks share: tonal function keys, an accented primary action, a press preview, a filled
      * Shift, 8 dp keys framed by a 1 dp hairline (maintainer 2026-11-06: "make keys not
-     * borderless"), corner hints between the familiar looks' sizes (0.34 was "too small"). It is
-     * the only look that yields to the user's settings.
+     * borderless"), corner hints between the familiar looks' sizes (0.34 was "too small"). It and
+     * the Ortix look are the only ones that yield to the user's settings.
      */
     @Test
     fun theCleverKeysLookKeepsCleverKeysPartsAndTheSharedModernOnes() {
@@ -213,7 +213,7 @@ class KeyboardLooksTest {
         }
         assertWithMessage("a soft shadow in light mode only")
             .that(listOf(look.light.keyShadow != 0, look.dark.keyShadow != 0)).containsExactly(true, false).inOrder()
-        assertThat(KeyboardLooks.ALL.filter { it.yieldsToUserSettings }).containsExactly(look)
+        assertThat(KeyboardLooks.ALL.filter { it.yieldsToUserSettings }).containsExactly(KeyboardLooks.ortixLook, look)
     }
 
     /**

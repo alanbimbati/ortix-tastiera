@@ -255,7 +255,7 @@ class ThemeProvider(
                 val xml = loadBuiltInTheme(themeId)
                 xmlThemeSpec(xml) to floatArrayOf(xml.keyBorderRadius, xml.keyBorderWidth, xml.keyBorderWidthActivated)
             }
-        } ?: (ThemeSpecs.fromLook(KeyboardLooks.cleverkeysLook, lookPalette(KeyboardLooks.cleverkeysLook)) to null)
+        } ?: (ThemeSpecs.fromLook(KeyboardLooks.ortixLook, lookPalette(KeyboardLooks.ortixLook)) to null)
     }
 
     /** An XML theme's rendered colours as role colours (its trail follows the user: not set). */
@@ -569,7 +569,7 @@ class ThemeProvider(
      * failure modes of its own; the user can reselect a theme normally afterwards.
      */
     /** [FALLBACK_THEME_ID] drawn from in-code values only (no XML style), so it cannot fail. */
-    private fun fallbackTheme(): Theme = lookTheme(KeyboardLooks.cleverkeysLook, systemLight())
+    private fun fallbackTheme(): Theme = lookTheme(KeyboardLooks.ortixLook, systemLight())
 
     private fun getDecorativeColorScheme(themeId: String): KeyboardColorScheme? {
         // Strip "decorative_" prefix to get the actual theme name
@@ -618,7 +618,7 @@ class ThemeProvider(
          *  delete-active-theme guard resets the `theme` pref to (CustomThemePrefPolicy).
          *  The default look since 2026-11-06 (was "cleverkeysdark"), so a broken or deleted
          *  theme lands on the same theme a fresh install draws (`Defaults.THEME`). */
-        const val FALLBACK_THEME_ID = KeyboardLooks.CLEVERKEYS
+        const val FALLBACK_THEME_ID = KeyboardLooks.ORTIX
 
         /**
          * Ids of the built-in XML themes — the `theme` values Theme Manager offers in its
