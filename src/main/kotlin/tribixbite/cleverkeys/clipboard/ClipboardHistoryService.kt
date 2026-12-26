@@ -1291,6 +1291,14 @@ class ClipboardHistoryService private constructor(ctx: Context) {
             // D5 still holds: a row deleted while History is off was marked when it was captured,
             // and that mark is untouched here.
             if (!capture.historyEnabled) return
+            // Ortix: copiato da un campo password, privato o in incognito. Come sotto, si segna come
+            // visto dalla sola descrizione: il testo non si legge, e più tardi non rientra.
+            if (!it.ortix.tastiera.Riservatezza.appuntiSalvabili) {
+                clipSetTime(runCatching { _cm.primaryClipDescription }.getOrNull())
+                    .takeIf { it > 0 }
+                    ?.let { lastSeenClip = ClipboardCatchUp.fingerprint(it, emptyList()) }
+                return
+            }
             // Password-manager exclusion (#62, setting `clipboard_exclude_password_managers`)
             if (capture.excludePasswordManagers) {
                 val foregroundApp = getForegroundAppPackage()

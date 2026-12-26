@@ -1092,6 +1092,8 @@ class CleverKeysService : InputMethodService(),
 
     override fun onStartInputView(info: EditorInfo, restarting: Boolean) {
         if (_destroyed) return
+        // Prima di ogni altra cosa: da qui in poi tutti chiedono se il campo è privato.
+        _listenerPrefs?.let(it.ortix.tastiera.Riservatezza::leggi)
         // Voice input belongs to the field it started in: a new field ends it (FR-8) without a
         // write — the connection is already the new field's (a clear would delete its selection).
         _voiceInput?.onFieldChanged()
@@ -1246,6 +1248,10 @@ class CleverKeysService : InputMethodService(),
         // funnel, selection-adaptation recording, and next-word surfacing.
         _suggestionHandler?.setFieldPersonalizedLearningAllowed(
             LearningGate.fieldAllowsPersonalizedLearning(info.imeOptions)
+        )
+        it.ortix.tastiera.Riservatezza.campoAperto(
+            password = isPasswordField,
+            imparabile = LearningGate.fieldAllowsPersonalizedLearning(info.imeOptions),
         )
         // #39: Allow swipe predictions in password fields if enabled
         _suggestionBar?.setAllowSwipeInPasswordMode(_config?.swipe_on_password_fields ?: false)
@@ -1893,6 +1899,7 @@ class CleverKeysService : InputMethodService(),
         // a configuration change made while hidden must not reach the screen at the old height.
         setWindowHeightBeforeShow()
         _windowVisible = true
+        it.ortix.tastiera.sync.OrtixSync.tastieraAperta()
         _handler.removeCallbacks(_tileShowTick)
         val requested = _tileShow.onWindowShown()
         tileLog { "onWindowShown: editor=$_viewEditor tileShow=$requested after $_tileShowAttempts attempts" }
@@ -1911,6 +1918,8 @@ class CleverKeysService : InputMethodService(),
         if (_destroyed) return
         _voiceInput?.cancel()
         _windowVisible = false
+        it.ortix.tastiera.Riservatezza.campoChiuso()
+        it.ortix.tastiera.sync.OrtixSync.tastieraChiusa(this)
         if (_windowRefit.releaseHeightOnHide()) wrapWindowHeight()
         // A rotation clamp still held: nothing left to protect, and a stale exact height must not
         // reach the next show.
@@ -2295,6 +2304,9 @@ class CleverKeysService : InputMethodService(),
         // NOTE: ConfigurationManager is the primary SharedPreferences listener and handles
         // config refresh. This method handles additional UI updates.
         // (v1.32.412: Delegated to PreferenceUIUpdateHandler)
+
+        it.ortix.tastiera.sync.OrtixSync.preferenzaCambiata()
+        if (key == it.ortix.tastiera.Riservatezza.CHIAVE) it.ortix.tastiera.Riservatezza.leggi(prefs)
 
         // Skip if keyboard components aren't initialized yet (happens when SettingsActivity
         // triggers preference changes before keyboard has been used)

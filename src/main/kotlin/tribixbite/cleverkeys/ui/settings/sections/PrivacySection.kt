@@ -103,6 +103,14 @@ internal fun SettingsActivity.PrivacySection() {
                     modifier = Modifier.padding(bottom = 8.dp)
                 )
 
+                var incognito by remember { mutableStateOf(prefs.getBoolean(it.ortix.tastiera.Riservatezza.CHIAVE, false)) }
+                SettingsSwitch(
+                    title = stringResource(R.string.incognito_titolo),
+                    description = stringResource(R.string.incognito_desc),
+                    checked = incognito,
+                    onCheckedChange = { incognito = it; saveSetting("ortix_incognito", it) }
+                )
+
                 // ── MASTER on-device learning gate (Task A 2026-08-06) ──────
                 // One clear switch that stops ALL typing-behavior learning at
                 // the write layer: context LM (bigrams/trigrams), personalization

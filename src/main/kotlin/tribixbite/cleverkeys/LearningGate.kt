@@ -92,10 +92,10 @@ object LearningGate {
      * IME not to learn from — or personalize based on — what is typed in it.
      *
      * @param imeOptions the raw `EditorInfo.imeOptions` bits for the active field
-     * @return false when the field forbids personalized learning
+     * @return false when the field forbids personalized learning, or the user turned incognito mode on
      */
     fun fieldAllowsPersonalizedLearning(imeOptions: Int): Boolean =
-        (imeOptions and IME_FLAG_NO_PERSONALIZED_LEARNING) == 0
+        (imeOptions and IME_FLAG_NO_PERSONALIZED_LEARNING) == 0 && !it.ortix.tastiera.Riservatezza.incognito
 
     /**
      * Blind and terminal fields learn nothing (maintainer decision, final pre-tag audit
