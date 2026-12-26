@@ -1862,7 +1862,7 @@
     <string name="theme_look_swiftkey_name">Stil SwiftKey</string>
     <string name="theme_look_samsung_name">Stil Samsung</string>
     <string name="theme_look_ios18_name">Stil iOS 18</string>
-    <string name="theme_look_cleverkeys_desc">Taste rotunjite moderne; luminos sau întunecat urmează sistemul (implicit)</string>
+    <string name="theme_look_cleverkeys_desc">Taste rotunjite moderne; luminos sau întunecat urmează sistemul</string>
     <string name="theme_toast_applying">Se aplică tema: %1$s</string>
     <string name="theme_default_custom_name">Tema mea</string>
     <string name="theme_save_failed">Tema nu a putut fi salvată. Modificările dvs. rămân deschise în editor.</string>

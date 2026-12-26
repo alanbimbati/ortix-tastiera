@@ -1872,7 +1872,7 @@
     <string name="theme_look_swiftkey_name">Styl SwiftKey</string>
     <string name="theme_look_samsung_name">Styl Samsung</string>
     <string name="theme_look_ios18_name">Styl iOS 18</string>
-    <string name="theme_look_cleverkeys_desc">Moderní zaoblené klávesy; světlý nebo tmavý režim podle systému (výchozí)</string>
+    <string name="theme_look_cleverkeys_desc">Moderní zaoblené klávesy; světlý nebo tmavý režim podle systému</string>
     <string name="theme_toast_applying">Použije se motiv: %1$s</string>
     <string name="theme_default_custom_name">Můj motiv</string>
     <string name="theme_save_failed">Motiv se nepodařilo uložit. Vaše změny zůstávají otevřené.</string>

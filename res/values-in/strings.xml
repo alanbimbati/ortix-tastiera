@@ -1773,7 +1773,7 @@
     <string name="theme_look_swiftkey_name">Gaya SwiftKey</string>
     <string name="theme_look_samsung_name">Gaya Samsung</string>
     <string name="theme_look_ios18_name">Gaya iOS 18</string>
-    <string name="theme_look_cleverkeys_desc">Tombol bulat modern; terang atau gelap mengikuti sistem (default)</string>
+    <string name="theme_look_cleverkeys_desc">Tombol bulat modern; terang atau gelap mengikuti sistem</string>
     <string name="theme_toast_applying">Menerapkan tema: %1$s</string>
     <string name="theme_default_custom_name">Tema Saya</string>
     <string name="theme_save_failed">Tidak dapat menyimpan tema. Perubahan Anda masih terbuka.</string>

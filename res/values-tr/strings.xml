@@ -1809,7 +1809,7 @@
     <string name="theme_look_swiftkey_name">SwiftKey tarzı</string>
     <string name="theme_look_samsung_name">Samsung tarzı</string>
     <string name="theme_look_ios18_name">iOS 18 tarzı</string>
-    <string name="theme_look_cleverkeys_desc">Modern yuvarlak tuşlar; açık veya koyu mod sistemi izler (varsayılan)</string>
+    <string name="theme_look_cleverkeys_desc">Modern yuvarlak tuşlar; açık veya koyu mod sistemi izler</string>
     <string name="theme_toast_applying">Tema uygulanıyor: %1$s</string>
     <string name="theme_default_custom_name">Temam</string>
     <string name="theme_save_failed">Tema kaydedilemedi. Değişiklikleriniz düzenleyicide açık kalır.</string>

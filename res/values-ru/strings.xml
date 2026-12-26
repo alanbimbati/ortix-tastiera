@@ -1877,7 +1877,7 @@
     <string name="theme_look_swiftkey_name">В стиле SwiftKey</string>
     <string name="theme_look_samsung_name">В стиле Samsung</string>
     <string name="theme_look_ios18_name">В стиле iOS 18</string>
-    <string name="theme_look_cleverkeys_desc">Современные скруглённые клавиши; светлая или тёмная — как в системе (по умолчанию)</string>
+    <string name="theme_look_cleverkeys_desc">Современные скруглённые клавиши; светлая или тёмная — как в системе</string>
     <string name="theme_toast_applying">Применение темы: %1$s</string>
     <string name="theme_default_custom_name">Моя тема</string>
     <string name="theme_save_failed">Не удалось сохранить тему. Ваши изменения по-прежнему открыты.</string>

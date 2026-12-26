@@ -1846,7 +1846,7 @@
     <string name="theme_look_swiftkey_name">SwiftKey stils</string>
     <string name="theme_look_samsung_name">Samsung stils</string>
     <string name="theme_look_ios18_name">iOS 18 stils</string>
-    <string name="theme_look_cleverkeys_desc">Mūsdienīgi noapaļoti taustiņi; gaišais vai tumšais režīms seko sistēmai (noklusējums)</string>
+    <string name="theme_look_cleverkeys_desc">Mūsdienīgi noapaļoti taustiņi; gaišais vai tumšais režīms seko sistēmai</string>
     <string name="theme_toast_applying">Lieto tēmu: %1$s</string>
     <string name="theme_default_custom_name">Mana tēma</string>
     <string name="theme_save_failed">Neizdevās saglabāt tēmu. Jūsu izmaiņas joprojām ir atvērtas.</string>

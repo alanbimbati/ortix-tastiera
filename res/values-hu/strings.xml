@@ -1804,7 +1804,7 @@
     <string name="theme_look_swiftkey_name">SwiftKey-stílus</string>
     <string name="theme_look_samsung_name">Samsung-stílus</string>
     <string name="theme_look_ios18_name">iOS 18-stílus</string>
-    <string name="theme_look_cleverkeys_desc">Modern, lekerekített billentyűk; a világos vagy sötét mód a rendszert követi (alapértelmezett)</string>
+    <string name="theme_look_cleverkeys_desc">Modern, lekerekített billentyűk; a világos vagy sötét mód a rendszert követi</string>
     <string name="theme_toast_applying">Téma alkalmazása: %1$s</string>
     <string name="theme_default_custom_name">Saját téma</string>
     <string name="theme_save_failed">A témát nem sikerült menteni. A módosításai továbbra is nyitva vannak.</string>

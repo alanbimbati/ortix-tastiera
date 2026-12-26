@@ -1883,7 +1883,7 @@
     <string name="theme_look_swiftkey_name">У стилі SwiftKey</string>
     <string name="theme_look_samsung_name">У стилі Samsung</string>
     <string name="theme_look_ios18_name">У стилі iOS 18</string>
-    <string name="theme_look_cleverkeys_desc">Сучасні заокруглені клавіші; світла чи темна — як у системі (типово)</string>
+    <string name="theme_look_cleverkeys_desc">Сучасні заокруглені клавіші; світла чи темна — як у системі</string>
     <string name="theme_toast_applying">Застосування теми: %1$s</string>
     <string name="theme_default_custom_name">Моя тема</string>
     <string name="theme_save_failed">Не вдалося зберегти тему. Ваші зміни досі відкриті.</string>

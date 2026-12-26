@@ -2,7 +2,6 @@ package it.ortix.tastiera.sync
 
 import android.annotation.SuppressLint
 import android.content.Context
-import android.content.Intent
 import android.net.Uri
 import android.os.Build
 import android.os.Process
@@ -80,29 +79,22 @@ object OrtixSync {
     // ── Chiamate dalle schermate ───────────────────────────────────────────
 
     /** C'è una cartella con il permesso ancora valido? Una domanda al sistema, nessun file. */
-    fun haCartella(contesto: Context): Boolean = permessa(contesto) != null
+    fun haCartella(contesto: Context): Boolean = origine(contesto).scelta() != null
 
-    private fun permessa(contesto: Context): Uri? = runCatching {
-        contesto.contentResolver.persistedUriPermissions
-            .firstOrNull { it.isReadPermission && it.isWritePermission && it.uri.pathSegments.firstOrNull() == "tree" }?.uri
-    }.getOrNull()
+    /** L'unico punto che dice da dove arrivano cartella e segnale. */
+    private fun origine(contesto: Context): Origine = OrigineAndroid(contesto)
 
     fun aperturaApp(contesto: Context) = fai(contesto) { giro(it, manuale = false) }
     fun adesso(contesto: Context) = fai(contesto) { giro(it, manuale = true) }
 
     fun scegli(contesto: Context, albero: Uri) {
-        val cr = contesto.applicationContext.contentResolver
-        val modi = Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION
-        val prima = permessa(contesto)
-        cr.takePersistableUriPermission(albero, modi)
-        if (prima != null && prima != albero) runCatching { cr.releasePersistableUriPermission(prima, modi) }
+        OrigineAndroid(contesto).prendi(albero)
         fai(contesto) { app -> motore(app).collega(albero.toString()); giro(app, manuale = true) }
     }
 
     /** Smette di leggere e scrivere nella cartella. I file restano dove sono, le impostazioni pure. */
     fun scollega(contesto: Context) {
-        val modi = Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION
-        permessa(contesto)?.let { u -> runCatching { contesto.contentResolver.releasePersistableUriPermission(u, modi) } }
+        OrigineAndroid(contesto).lascia()
         fai(contesto) { motore(it).collega(null) }
     }
 
@@ -123,8 +115,9 @@ object OrtixSync {
     }
 
     private fun conCartella(contesto: Context, f: (Sincronizzatore, Cartella) -> Unit) = fai(contesto) { app ->
-        val u = permessa(app) ?: throw CartellaNonDisponibile("permesso revocato")
-        applico { f(motore(app), CartellaSaf(app.contentResolver, u)) }
+        val origine = origine(app)
+        val scelta = origine.scelta() ?: throw CartellaNonDisponibile("permesso revocato")
+        applico { f(motore(app), origine.cartella(scelta)) }
         giro(app, manuale = true)
     }
 
@@ -147,7 +140,7 @@ object OrtixSync {
         if (aperta || !sbloccato(app)) return
         val fermo = System.currentTimeMillis() - ultimoGiro
         if (!modificato && fermo in 0 until RESPIRO_MS) return
-        if (permessa(app) == null) return
+        if (origine(app).scelta() == null) return
         val errore = protetto { giro(app, manuale = false) }
         // Con la schermata aperta si aggiorna ciò che mostra; altrimenti si leggerà alla prossima apertura.
         if (_vista.value != null) pubblica(app, errore)
@@ -156,12 +149,13 @@ object OrtixSync {
     private fun giro(app: Context, manuale: Boolean) {
         val m = motore(app)
         val scelta = m.stato.cartella ?: return
-        val u = permessa(app)?.takeIf { it.toString() == scelta } ?: throw CartellaNonDisponibile("permesso revocato")
+        val origine = origine(app)
+        if (origine.scelta() != scelta) throw CartellaNonDisponibile("permesso revocato")
         modificato = false
         ultimoGiro = System.currentTimeMillis()
         try {
             applico {
-                val e = m.esegui(CartellaSaf(app.contentResolver, u)) { manuale || !aperta }
+                val e = m.esegui(origine.cartella(scelta)) { manuale || !aperta }
                 if (e.interrotta) modificato = true
             }
         } catch (e: Exception) {
@@ -172,22 +166,18 @@ object OrtixSync {
 
     private fun pubblica(app: Context, errore: Vista.Errore?) {
         val m = motore(app)
-        val u = m.stato.cartella?.let(Uri::parse)
+        val origine = origine(app)
+        val scelta = m.stato.cartella
         _vista.value = Vista(
             stato = m.stato,
-            nomeCartella = u?.let(::nome),
-            segnale = u?.takeIf { errore != Vista.Errore.CARTELLA }?.let { SegnaleSyncthing.cerca(app.contentResolver, it) },
+            nomeCartella = scelta?.let(origine::nome),
+            segnale = scelta?.takeIf { errore != Vista.Errore.CARTELLA }?.let(origine::segnale),
             conflitti = m.conflitti(),
             daConfermare = m.daConfermare(),
             copie = m.copie(),
             errore = errore,
         )
     }
-
-    /** «primary:Documenti/Tastiera» → «Documenti/Tastiera». */
-    private fun nome(u: Uri): String = runCatching {
-        android.provider.DocumentsContract.getTreeDocumentId(u).let { it.substringAfter(':').ifEmpty { it } }
-    }.getOrDefault("")
 
     private fun motore(app: Context): Sincronizzatore = motore ?: Sincronizzatore(
         // Memoria cifrata: qui dentro ci sono parole del dizionario personale.

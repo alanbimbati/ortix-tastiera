@@ -154,6 +154,9 @@ Senza internet l'app non può interrogare Syncthing, quindi non chiede chiavi e 
 Dice solo ciò che vede: la cartella (o una superiore) contiene `.stfolder`, quindi è una cartella di Syncthing; quali
 dispositivi hanno scritto qui e quando. Se il segno non c'è, spiega passo passo come condividerla.
 
+Chi trova la cartella e il segnale sta dietro una piccola interfaccia, `Origine`. Oggi risponde Android; quando Ortix File
+offrirà cartella, stato e conflitti alle altre app, basterà una seconda risposta alla stessa interfaccia.
+
 ## Quando si sincronizza
 
 Fuori dalla digitazione, in un filo a bassa priorità: tre secondi dopo che la tastiera si è chiusa, all'apertura della pagina

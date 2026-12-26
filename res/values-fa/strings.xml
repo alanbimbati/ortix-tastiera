@@ -1836,7 +1836,7 @@
     <string name="theme_look_swiftkey_name">سبک SwiftKey</string>
     <string name="theme_look_samsung_name">سبک Samsung</string>
     <string name="theme_look_ios18_name">سبک iOS 18</string>
-    <string name="theme_look_cleverkeys_desc">کلیدهای گرد مدرن؛ روشن یا تیره مطابق سیستم (پیش‌فرض)</string>
+    <string name="theme_look_cleverkeys_desc">کلیدهای گرد مدرن؛ روشن یا تیره مطابق سیستم</string>
     <string name="theme_toast_applying">در حال اعمال تم: %1$s</string>
     <string name="theme_default_custom_name">تم من</string>
     <string name="theme_save_failed">تم ذخیره نشد. تغییرات شما همچنان باز است.</string>

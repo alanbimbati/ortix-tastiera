@@ -1789,7 +1789,7 @@
     <string name="theme_look_swiftkey_name">Kiểu SwiftKey</string>
     <string name="theme_look_samsung_name">Kiểu Samsung</string>
     <string name="theme_look_ios18_name">Kiểu iOS 18</string>
-    <string name="theme_look_cleverkeys_desc">Phím bo tròn hiện đại; sáng hoặc tối theo hệ thống (mặc định)</string>
+    <string name="theme_look_cleverkeys_desc">Phím bo tròn hiện đại; sáng hoặc tối theo hệ thống</string>
     <string name="theme_toast_applying">Đang áp dụng chủ đề: %1$s</string>
     <string name="theme_default_custom_name">Chủ đề của tôi</string>
     <string name="theme_save_failed">Không thể lưu chủ đề. Các thay đổi của bạn vẫn đang mở.</string>

@@ -7,9 +7,6 @@ import android.provider.DocumentsContract
 import android.provider.DocumentsContract.Document
 import java.io.File
 
-/** Ciò che si può sapere guardando la cartella. Nessun valore dice se un dispositivo è aggiornato: qui non si può sapere. */
-enum class Segnale { QUI, SOPRA, NON_TROVATO }
-
 /** Cerca `.stfolder`, la cartellina che Syncthing mette in cima a ogni cartella condivisa. */
 object SegnaleSyncthing {
     const val NOME = ".stfolder"

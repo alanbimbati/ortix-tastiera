@@ -1882,7 +1882,7 @@
     <string name="theme_look_swiftkey_name">Styl SwiftKey</string>
     <string name="theme_look_samsung_name">Styl Samsung</string>
     <string name="theme_look_ios18_name">Styl iOS 18</string>
-    <string name="theme_look_cleverkeys_desc">Nowoczesne zaokrąglone klawisze; jasny lub ciemny zgodnie z systemem (domyślny)</string>
+    <string name="theme_look_cleverkeys_desc">Nowoczesne zaokrąglone klawisze; jasny lub ciemny zgodnie z systemem</string>
     <string name="theme_toast_applying">Stosowanie motywu: %1$s</string>
     <string name="theme_default_custom_name">Mój motyw</string>
     <string name="theme_save_failed">Nie udało się zapisać motywu. Twoje zmiany są nadal otwarte.</string>

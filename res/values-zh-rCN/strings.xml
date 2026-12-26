@@ -1759,7 +1759,7 @@
     <string name="theme_look_swiftkey_name">SwiftKey 风格</string>
     <string name="theme_look_samsung_name">Samsung 风格</string>
     <string name="theme_look_ios18_name">iOS 18 风格</string>
-    <string name="theme_look_cleverkeys_desc">现代圆角按键；浅色或深色跟随系统（默认）</string>
+    <string name="theme_look_cleverkeys_desc">现代圆角按键；浅色或深色跟随系统</string>
     <string name="theme_toast_applying">正在应用主题：%1$s</string>
     <string name="theme_default_custom_name">我的主题</string>
     <string name="theme_save_failed">无法保存主题。你的更改仍保留在编辑器中。</string>

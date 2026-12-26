@@ -1810,7 +1810,7 @@
     <string name="theme_look_swiftkey_name">Istilong SwiftKey</string>
     <string name="theme_look_samsung_name">Istilong Samsung</string>
     <string name="theme_look_ios18_name">Istilong iOS 18</string>
-    <string name="theme_look_cleverkeys_desc">Modernong bilugang mga key; sumusunod sa system ang maliwanag o madilim (default)</string>
+    <string name="theme_look_cleverkeys_desc">Modernong bilugang mga key; sumusunod sa system ang maliwanag o madilim</string>
     <string name="theme_toast_applying">Inilalapat ang tema: %1$s</string>
     <string name="theme_default_custom_name">Aking Tema</string>
     <string name="theme_save_failed">Hindi ma-save ang tema. Bukas pa rin ang iyong mga pagbabago.</string>

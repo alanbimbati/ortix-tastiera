@@ -19,6 +19,21 @@ interface Cartella {
     fun cancella(percorso: String)
 }
 
+/** Ciò che si può sapere guardando la cartella. Nessun valore dice se un dispositivo è aggiornato: qui non si può sapere. */
+enum class Segnale { QUI, SOPRA, NON_TROVATO }
+
+/**
+ * Chi trova la cartella e sa qualcosa di Syncthing. Oggi risponde Android ([OrigineAndroid]); il resto
+ * del codice non sa da dove arrivi la risposta, così un domani può darla un'altra app Ortix.
+ */
+interface Origine {
+    /** La cartella che si può usare adesso; nullo se non è scelta o il permesso non vale più. Nessun file letto. */
+    fun scelta(): String?
+    fun nome(scelta: String): String
+    fun cartella(scelta: String): Cartella
+    fun segnale(scelta: String): Segnale
+}
+
 enum class Verdetto { APPLICA, CHIEDI, IGNORA }
 
 /** I dati veri della tastiera. */

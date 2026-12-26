@@ -1760,7 +1760,7 @@
     <string name="theme_look_swiftkey_name">SwiftKey風</string>
     <string name="theme_look_samsung_name">Samsung風</string>
     <string name="theme_look_ios18_name">iOS 18風</string>
-    <string name="theme_look_cleverkeys_desc">モダンな角丸キー。ライト/ダークはシステムに従います(デフォルト)</string>
+    <string name="theme_look_cleverkeys_desc">モダンな角丸キー。ライト/ダークはシステムに従います</string>
     <string name="theme_toast_applying">テーマを適用中: %1$s</string>
     <string name="theme_default_custom_name">マイテーマ</string>
     <string name="theme_save_failed">テーマを保存できませんでした。変更内容は開いたままです。</string>

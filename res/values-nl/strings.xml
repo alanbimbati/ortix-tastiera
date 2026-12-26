@@ -1798,7 +1798,7 @@
     <string name="theme_look_swiftkey_name">SwiftKey-stijl</string>
     <string name="theme_look_samsung_name">Samsung-stijl</string>
     <string name="theme_look_ios18_name">iOS 18-stijl</string>
-    <string name="theme_look_cleverkeys_desc">Moderne afgeronde toetsen; licht of donker volgt het systeem (standaard)</string>
+    <string name="theme_look_cleverkeys_desc">Moderne afgeronde toetsen; licht of donker volgt het systeem</string>
     <string name="theme_toast_applying">Thema toepassen: %1$s</string>
     <string name="theme_default_custom_name">Mijn thema</string>
     <string name="theme_save_failed">Het thema kan niet worden opgeslagen. Je wijzigingen staan nog open.</string>

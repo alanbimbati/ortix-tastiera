@@ -1845,7 +1845,7 @@
     <string name="theme_look_swiftkey_name">Style SwiftKey</string>
     <string name="theme_look_samsung_name">Style Samsung</string>
     <string name="theme_look_ios18_name">Style iOS 18</string>
-    <string name="theme_look_cleverkeys_desc">Touches arrondies modernes ; clair ou sombre selon le système (par défaut)</string>
+    <string name="theme_look_cleverkeys_desc">Touches arrondies modernes ; clair ou sombre selon le système</string>
     <string name="theme_toast_applying">Application du thème : %1$s</string>
     <string name="theme_default_custom_name">Mon thème</string>
     <string name="theme_save_failed">Impossible d\'enregistrer le thème. Vos modifications restent ouvertes.</string>
