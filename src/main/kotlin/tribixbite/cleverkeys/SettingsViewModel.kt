@@ -45,6 +45,8 @@ class SettingsViewModel : ViewModel() {
     var wordPredictionAdvancedExpanded by mutableStateOf(false)
     /** Activities section at top, expanded by default. */
     var activitiesSectionExpanded by mutableStateOf(true)
+    /** Ortix: le sezioni avanzate stanno dietro un tasto. */
+    var tutteLeFunzioni by mutableStateOf(false)
     var multiLangSectionExpanded by mutableStateOf(false)
     var privacySectionExpanded by mutableStateOf(false)
     /** Collapsed by default — Activities is primary entry point. */

@@ -1,8 +1,6 @@
 package tribixbite.cleverkeys
 
 import android.app.Instrumentation
-import android.content.Intent
-import android.content.IntentFilter
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.test.click
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
@@ -59,15 +57,5 @@ class LauncherTopBarTapTest {
         val monitor = instrumentation.addMonitor(SettingsActivity::class.java.name, null, true)
         tapNearBottomEdge(composeTestRule.activity.getString(R.string.key_descr_config))
         assertOneLaunch(monitor, "Settings gear")
-    }
-
-    @Test
-    fun theLowerHalfOfTheGitHubButtonOpensTheRepository() {
-        // The button sends ACTION_VIEW with an https URI; a filter without a data scheme only
-        // matches intents that carry no data, so the scheme is part of the match.
-        val filter = IntentFilter(Intent.ACTION_VIEW).apply { addDataScheme("https") }
-        val monitor = instrumentation.addMonitor(filter, null, true)
-        tapNearBottomEdge(composeTestRule.activity.getString(R.string.settings_github_repo_title))
-        assertOneLaunch(monitor, "GitHub button")
     }
 }

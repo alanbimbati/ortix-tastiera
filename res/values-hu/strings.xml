@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- <string name="app_name_release">CleverKeys</string> -->
-    <!-- <string name="app_name_debug">CleverKeys (Debug)</string> -->
+    <!-- <string name="app_name_release">Ortix Tastiera</string> -->
+    <!-- <string name="app_name_debug">Ortix Tastiera (Debug)</string> -->
     <!-- <string name="short_description">Lightweight and privacy-conscious virtual keyboard for Android.</string> -->
     <!-- <string name="store_description">The main feature is that you can type more characters by swiping the keys towards the corners.\n\nThis application was originally designed for programmers using Termux.\nNow perfect for everyday use.\n\nThis application contains no ads, doesn\'t make any network requests and is Open Source.</string> -->
     <string name="pref_layout_e_system">Rendszerbeállítások</string>
@@ -25,7 +25,7 @@
     <string name="key_descr_change_method">Billentyűzet váltása</string>
     <string name="key_descr_voice_typing">Hangalapú gépelés</string>
     <string name="key_descr_copy">Másolás</string>
-    <string name="key_descr_copy_private">Privát másolás (csak a CleverKeysbe, nem a rendszer vágólapjára)</string>
+    <string name="key_descr_copy_private">Privát másolás (csak a Ortix Tastierabe, nem a rendszer vágólapjára)</string>
     <string name="key_descr_paste">Beillesztés</string>
     <string name="key_descr_cut">Kivágás</string>
     <string name="key_descr_selectAll">Az összes kijelölése</string>
@@ -95,8 +95,8 @@
     <string name="clipboard_edit_error">A bejegyzés frissítése sikertelen</string>
 
     <!-- #156 Private copy -->
-    <string name="private_copy_toolbar_label">CleverKeys: Privát másolás</string>
-    <string name="private_copy_toast">Privát módon másolva a CleverKeysbe</string>
+    <string name="private_copy_toolbar_label">Ortix Tastiera: Privát másolás</string>
+    <string name="private_copy_toast">Privát módon másolva a Ortix Tastierabe</string>
     <string name="private_copy_expose_dialog_title">Másolás a rendszer vágólapjára?</string>
     <string name="private_copy_expose_dialog_message">Ezt a bejegyzést privát módon másolta. Ha a rendszer vágólapjára másolja, a szöveg elérhetővé válik az előtérben lévő alkalmazás és más vágólapkezelők számára. Ennek ellenére másolja?</string>
     <string name="private_copy_expose_dialog_confirm">Másolás ennek ellenére</string>
@@ -110,7 +110,7 @@
     <string name="clipboard_filter_private_only_hint">Csak a privát módon másolt bejegyzések megjelenítése (🔒)</string>
 
     <!-- Settings Activity (Material 3) -->
-    <string name="settings_title">⚙️ CleverKeys beállítások</string>
+    <string name="settings_title">⚙️ Ortix Tastiera beállítások</string>
     <string name="settings_description">Állítsa be a billentyűzetet az optimális gépelési élményhez.</string>
 
     <!-- Swipe Typing Section -->
@@ -314,7 +314,7 @@
     <string name="short_swipe_reset_all_undo">Visszavonás</string>
     <string name="short_swipe_tap_hint">Koppintson az alábbi billentyűk bármelyikére a hozzá tartozó rövid csúsztatási gesztusok testreszabásához</string>
     <string name="short_swipe_instruction_title">Koppintson bármelyik billentyűre a testreszabáshoz</string>
-    <string name="short_swipe_instruction_body">Az alábbi billentyűzet a valódi CleverKeys billentyűzete.\nKoppintson egy billentyűre rövid csúsztatási műveletek hozzáadásához.</string>
+    <string name="short_swipe_instruction_body">Az alábbi billentyűzet a valódi Ortix Tastiera billentyűzete.\nKoppintson egy billentyűre rövid csúsztatási műveletek hozzáadásához.</string>
 
     <!-- Témabeállítások / Theme Settings -->
     <string name="theme_settings_title">Billentyűzet-témák</string>
@@ -375,8 +375,6 @@
     <string name="activities_layout_desc">QWERTY, Dvorak, Colemak és egyebek</string>
     <string name="activities_calibration_title">Rövid csúsztatás kalibrálása</string>
     <string name="activities_calibration_desc">Gesztusérzékenység gyakorlása és finomhangolása</string>
-    <string name="activities_whats_new_title">Újdonságok</string>
-    <string name="activities_whats_new_desc">Legújabb funkciók és változásnapló megtekintése</string>
 
     <!-- Billentyűzet tesztelése / Test Keyboard -->
     <string name="test_keyboard_section_title">⌨️ Billentyűzet tesztelése</string>
@@ -406,7 +404,7 @@
     <string name="accessibility_swipe_complete_title">Csúsztatás befejezve</string>
     <string name="accessibility_swipe_complete_desc">Rezgés a csúsztatási gesztus befejezésekor</string>
     <string name="advanced_ime_prompt_title">Alapértelmezett billentyűzet emlékeztető</string>
-    <string name="advanced_ime_prompt_desc">Rendszerindításonként egyszer emlékeztet, hogy a CleverKeys legyen az alapértelmezett billentyűzet. Kikapcsolva soha többé nem kérdez.</string>
+    <string name="advanced_ime_prompt_desc">Rendszerindításonként egyszer emlékeztet, hogy a Ortix Tastiera legyen az alapértelmezett billentyűzet. Kikapcsolva soha többé nem kérdez.</string>
     <string name="advanced_swipe_debug_log_title">Csúsztatás hibakeresési napló</string>
     <string name="advanced_swipe_debug_log_desc">Valós idejű folyamat elemzés csúsztatási gesztusokhoz (logcat szükséges)</string>
     <string name="advanced_detailed_logging_title">Részletes naplózás</string>
@@ -456,11 +454,11 @@
     <string name="appearance_look_show_hints_title">Gesztustippek megjelenítése ismerős megjelenéseknél</string>
     <string name="appearance_look_show_hints_desc">Az iOS-, Gboard-, SwiftKey- és Samsung-stílusú megjelenések elrejtik a sarokjelöléseket, mint azok a billentyűzetek; kapcsolja be az összes megjelenítéséhez. A gesztusok mindkét esetben működnek.</string>
     <string name="appearance_look_key_preview_title">Billentyű előnézete</string>
-    <string name="appearance_look_key_preview_desc">A CleverKeys megjelenés és az iOS, Gboard, SwiftKey és Samsung stílusú megjelenések buborékban mutatják a lenyomott karaktert a billentyű fölött.</string>
+    <string name="appearance_look_key_preview_desc">A Ortix Tastiera megjelenés és az iOS, Gboard, SwiftKey és Samsung stílusú megjelenések buborékban mutatják a lenyomott karaktert a billentyű fölött.</string>
     <string name="appearance_look_space_language_title">Nyelv neve a szóköz billentyűn</string>
     <string name="appearance_look_space_language_desc">A Samsung megjelenés a szóköz billentyűn mutatja az aktuális nyelvet, ahogy a Samsung billentyűzet.</string>
     <string name="appearance_look_backdrop_motion_title">Animált jelenetek</string>
-    <string name="appearance_look_backdrop_motion_desc">A Jelenetek témák (CleverKeys Aurora, Rét, Patak, Folyami kövek, Erdő, Hó, Strand) finoman mozognak: a sarki fény és a víz úszik, a fű és a levelek hajladoznak, hull a hó és az eső. Gépelés közben szünetelnek, és ha 20 másodpercig nem gépel, megállnak; energiatakarékos módban, felmelegedett telefonnál vagy gyenge akkumulátornál mozdulatlanok. Mozgás közben kicsit több akkumulátort használnak. Android 10 vagy újabb.</string>
+    <string name="appearance_look_backdrop_motion_desc">A Jelenetek témák (Ortix Tastiera Aurora, Rét, Patak, Folyami kövek, Erdő, Hó, Strand) finoman mozognak: a sarki fény és a víz úszik, a fű és a levelek hajladoznak, hull a hó és az eső. Gépelés közben szünetelnek, és ha 20 másodpercig nem gépel, megállnak; energiatakarékos módban, felmelegedett telefonnál vagy gyenge akkumulátornál mozdulatlanok. Mozgás közben kicsit több akkumulátort használnak. Android 10 vagy újabb.</string>
     <string name="appearance_look_motion_speed_title">Jelenetek sebessége</string>
     <string name="appearance_look_motion_speed_desc">Milyen gyorsan mozognak a jelenetek</string>
     <string name="appearance_look_motion_intensity_title">Jelenetmozgás erőssége</string>
@@ -548,11 +546,11 @@
     <string name="clipboard_reorder_unavailable">Az átrendezéshez törölje a keresést és a szűrőket</string>
     <string name="clipboard_reorder_moved">Áthelyezve a(z) %1$d. helyre (összesen %2$d)</string>
     <string name="clipboard_private_copy_other_apps_title">Privát másolás más alkalmazásokban</string>
-    <string name="clipboard_private_copy_other_apps_desc">\"Privát másolás\" hozzáadása más alkalmazások szövegkijelölési menüjéhez. A kijelölt szöveget csak a CleverKeys-be másolja — soha nem a rendszer vágólapjára. Az engedélyezés egy alkalmazásbejegyzést ad hozzá, amelyet más alkalmazások is láthatnak.</string>
+    <string name="clipboard_private_copy_other_apps_desc">\"Privát másolás\" hozzáadása más alkalmazások szövegkijelölési menüjéhez. A kijelölt szöveget csak a Ortix Tastiera-be másolja — soha nem a rendszer vágólapjára. Az engedélyezés egy alkalmazásbejegyzést ad hozzá, amelyet más alkalmazások is láthatnak.</string>
     <string name="clipboard_sanitize_links_title">Nyomkövetési paraméterek eltávolítása</string>
     <string name="clipboard_sanitize_links_desc">Az utm_*, fbclid stb. eltávolítása a másolt URL-ekből. ClearURLs által működtetve.</string>
     <string name="clipboard_sanitize_system_title">Rendszer vágólap megtisztítása is</string>
-    <string name="clipboard_sanitize_system_desc">Ha egy másolt URL megtisztul, a rendszer vágólapját is felülírja, így bármely alkalmazásban végzett beillesztés megtisztított — nem csak a CleverKeys panelen.</string>
+    <string name="clipboard_sanitize_system_desc">Ha egy másolt URL megtisztul, a rendszer vágólapját is felülírja, így bármely alkalmazásban végzett beillesztés megtisztított — nem csak a Ortix Tastiera panelen.</string>
     <string name="clipboard_embed_enrich_title">Beágyazások gazdagítása megosztáshoz</string>
     <string name="clipboard_embed_enrich_desc">x.com → fxtwitter.com, reddit.com → rxddit.com stb. átírása.</string>
     <string name="clipboard_custom_rules_title">Egyéni szabályok használata</string>
@@ -904,7 +902,7 @@
     <string name="gif_remove_all_body">Ez törli az összes importált GIF-csomagot, bélyegképet és az adatbázist. Ez nem vonható vissza.</string>
     <string name="gif_remove_all_confirm">Összes eltávolítása</string>
     <string name="gif_remove_pack_body">Ez törli a csomag összes GIF-jét, és felszabadítja a tárhelyet.</string>
-    <string name="privacy_section_intro">A CleverKeys teljesen offline működik — soha semmilyen adat nem hagyja el az eszközét. Ezek a választható beállítások helyben tárolnak adatokat, hogy megnézhesse, exportálhassa vagy törölhesse őket; az exportált csúsztatási adatok máshol modellek betanítására használhatók.</string>
+    <string name="privacy_section_intro">A Ortix Tastiera teljesen offline működik — soha semmilyen adat nem hagyja el az eszközét. Ezek a választható beállítások helyben tárolnak adatokat, hogy megnézhesse, exportálhassa vagy törölhesse őket; az exportált csúsztatási adatok máshol modellek betanítására használhatók.</string>
     <string name="privacy_on_device_learning_header">Tanulás az eszközön</string>
     <string name="privacy_forget_learned_title">A tanult adatokat is elfelejti?</string>
     <string name="privacy_forget_learned_body">A tanulás mostantól ki van kapcsolva — semmi új nem kerül rögzítésre. Törli a már megtanultakat is (kifejezésminták, szóhasználat, javaslatválasztási előzmények és csúsztatási javítások)? Ez nem vonható vissza.</string>
@@ -949,7 +947,7 @@
     <string name="help_open_wiki">Teljes wiki megnyitása</string>
     <string name="help_third_party_data">Harmadik féltől származó adatok: a szólisták forrása a wordfreq (CC BY-SA 4.0), az OpenSubtitles a FrequencyWords révén (CC BY-SA 4.0), az AOSP LatinIME (Apache-2.0) és a Swwiki (CC BY-SA 3.0); az angol, német, francia, olasz, portugál és svéd szókörnyezet a Leipzig Corpora Collectionből (CC BY 4.0) és a Tatoebából (CC BY 2.0 FR) származik. A teljes forrásmegjelölés a forráskód NOTICE fájljában található.</string>
     <string name="licenses_title">Nyílt forráskódú licencek</string>
-    <string name="licenses_intro">A CleverKeys szabad szoftver a GNU General Public License v3.0 alatt. Tartalmazza az alább felsorolt külső összetevőket és adatokat; a közlemények után az általuk használt összes licenc teljes szövege következik.</string>
+    <string name="licenses_intro">A Ortix Tastiera szabad szoftver a GNU General Public License v3.0 alatt. Tartalmazza az alább felsorolt külső összetevőket és adatokat; a közlemények után az általuk használt összes licenc teljes szövege következik.</string>
     <string name="licenses_notices_header">Közlemények</string>
     <string name="licenses_texts_header">Licencszövegek</string>
     <string name="licenses_text_missing">Ez a szöveg hiányzik az alkalmazáscsomagból.</string>
@@ -1181,7 +1179,7 @@
     <string name="calibration_touch_here">👆 Érintse meg itt</string>
     <string name="calibration_min_readout">Min: %1$d%%</string>
     <string name="calibration_max_readout">Max: %1$d%%</string>
-    <string name="launcher_logo_desc">CleverKeys logó</string>
+    <string name="launcher_logo_desc">Ortix Tastiera logó</string>
     <string name="launcher_tagline">Adatvédelem, erő és irányítás — ésszel.</string>
     <string name="launcher_step_enable">Billentyűzet engedélyezése</string>
     <string name="launcher_step_select">Billentyűzet kiválasztása</string>
@@ -1392,11 +1390,11 @@
     <string name="clipboard_entry_duration_desc_default">Mennyi ideig maradnak meg a bejegyzések az automatikus törlés előtt (-1 = soha)</string>
     <string name="clipboard_entry_duration_never">Soha nem jár le</string>
     <string name="clipboard_private_copy_header">🔒 Privát másolás</string>
-    <string name="clipboard_private_copy_in_app_note">Alkalmazáson belül: a „Privát másolás” szerkesztési művelet rövid csúsztatáshoz vagy extra billentyűhöz rendelhető (Rövid csúsztatás testreszabása). Az aktuális kijelölést a CleverKeys privát vágólapjára menti, a rendszer vágólapjának érintése nélkül. A privát bejegyzéseken 🔒 jelvény látható; a rendszer vágólapjára való exportálásuk előtt az alkalmazás mindig rákérdez, a titkosítatlan mentések pedig kihagyják őket (a titkosított mentések tartalmazzák őket).</string>
+    <string name="clipboard_private_copy_in_app_note">Alkalmazáson belül: a „Privát másolás” szerkesztési művelet rövid csúsztatáshoz vagy extra billentyűhöz rendelhető (Rövid csúsztatás testreszabása). Az aktuális kijelölést a Ortix Tastiera privát vágólapjára menti, a rendszer vágólapjának érintése nélkül. A privát bejegyzéseken 🔒 jelvény látható; a rendszer vágólapjára való exportálásuk előtt az alkalmazás mindig rákérdez, a titkosítatlan mentések pedig kihagyják őket (a titkosított mentések tartalmazzák őket).</string>
     <string name="clipboard_url_handling_header">URL-kezelés</string>
     <string name="clipboard_custom_rules_browse">custom.substitutions.json tallózása</string>
     <string name="clipboard_custom_rules_replace">Egyéni szabályok cseréje</string>
-    <string name="clipboard_url_handling_note">Megjegyzés: a tisztítás akkor fut le, amikor a CleverKeys egy kivágást az előzményeibe ment, így a CleverKeys panelről történő beillesztések mindig megtisztítottak. Ha a „Rendszer vágólap megtisztítása is” be van kapcsolva, az Android rendszer vágólapja is felülíródik a megtisztított URL-lel, így a más alkalmazásokban történő beillesztések is megtisztítottak (nem garantáltan — csak amíg a billentyűzet hozzáfér a vágólaphoz). Kikapcsolt állapotban a többi alkalmazás továbbra is az eredeti URL-t látja.</string>
+    <string name="clipboard_url_handling_note">Megjegyzés: a tisztítás akkor fut le, amikor a Ortix Tastiera egy kivágást az előzményeibe ment, így a Ortix Tastiera panelről történő beillesztések mindig megtisztítottak. Ha a „Rendszer vágólap megtisztítása is” be van kapcsolva, az Android rendszer vágólapja is felülíródik a megtisztított URL-lel, így a más alkalmazásokban történő beillesztések is megtisztítottak (nem garantáltan — csak amíg a billentyűzet hozzáfér a vágólaphoz). Kikapcsolt állapotban a többi alkalmazás továbbra is az eredeti URL-t látja.</string>
     <string name="input_context_source_both">Beépített + tanult</string>
     <string name="input_context_source_learned_only">Csak tanult</string>
     <string name="input_context_source_static_only">Csak beépített</string>
@@ -1490,7 +1488,7 @@
     <string name="backup_section_label_learned_data">tanult nyelvi adatok</string>
     <string name="backup_result_oversized_excluded">• Túl nagy, nem olvasható vágólap-bejegyzések, nincsenek ebben a mentésben: %1$d</string>
     <string name="backup_result_source_oversized">• Vágólap-bejegyzések, amelyeket ez a mentés túl nagyként kihagyott: %1$d</string>
-    <string name="backup_headless_private_target_refused">Elutasítva: ez a hely a CleverKeys privát tárhelyén belül van. Használjon egy megosztott mappát, például: /sdcard/Download.</string>
+    <string name="backup_headless_private_target_refused">Elutasítva: ez a hely a Ortix Tastiera privát tárhelyén belül van. Használjon egy megosztott mappát, például: /sdcard/Download.</string>
     <string name="backup_result_full_clipboard_imported">• Importált vágólap-bejegyzések: %1$d</string>
     <string name="backup_result_full_clipboard_skipped">• Kihagyott vágólap-bejegyzések: %1$d (duplikátumok)</string>
     <string name="backup_result_media_restored">• Visszaállított médiafájlok: %1$d</string>
@@ -1510,7 +1508,7 @@
     <string name="clipboard_backup_import_completed">A vágólap importálása befejeződött.</string>
     <string name="clipboard_backup_import_merge_note">Az importált elemek felülírás nélkül egyesülnek a meglévő előzményekkel.</string>
     <string name="clipboard_backup_import_failed_title">Sikertelen vágólap-importálás</string>
-    <string name="clipboard_backup_import_failed">Nem sikerült importálni a vágólap-előzményeket:\n\n%1$s\n\nEllenőrizze, hogy a fájl érvényes CleverKeys vágólapmentés-e.</string>
+    <string name="clipboard_backup_import_failed">Nem sikerült importálni a vágólap-előzményeket:\n\n%1$s\n\nEllenőrizze, hogy a fájl érvényes Ortix Tastiera vágólapmentés-e.</string>
     <string name="clipboard_backup_zip_export_success_title">Sikeres teljes vágólap-exportálás</string>
     <string name="clipboard_backup_zip_saved">A vágólapmentés médiával együtt elmentve.</string>
     <string name="clipboard_backup_zip_restore_hint">Az összes bejegyzést – a képekkel, videókkal és egyéb médiával együtt – a ZIP importálása gombbal állíthatja vissza.</string>
@@ -1520,7 +1518,7 @@
     <string name="clipboard_backup_zip_import_completed">A teljes vágólap importálása befejeződött.</string>
     <string name="clipboard_backup_zip_media_restored_note">Minden médiafájl és bélyegkép visszaállítva.</string>
     <string name="clipboard_backup_zip_import_failed_title">Sikertelen vágólap-ZIP-importálás</string>
-    <string name="clipboard_backup_zip_import_failed">Nem sikerült importálni a vágólap-ZIP-et:\n\n%1$s\n\nEllenőrizze, hogy a fájl érvényes CleverKeys vágólap-ZIP-mentés-e.</string>
+    <string name="clipboard_backup_zip_import_failed">Nem sikerült importálni a vágólap-ZIP-et:\n\n%1$s\n\nEllenőrizze, hogy a fájl érvényes Ortix Tastiera vágólap-ZIP-mentés-e.</string>
     <string name="dictionary_backup_export_success_title">Sikeres szótárexportálás</string>
     <string name="dictionary_backup_export_disabled_words">Letiltott szavak: %1$d</string>
     <string name="dictionary_backup_export_failed_title">Sikertelen szótárexportálás</string>
@@ -1536,9 +1534,9 @@
     <string name="gif_replace_dialog_body">A(z) „%1$s” már telepítve van. Lecseréli a kiválasztott fájlra? (Egy újraépített csomag ismételt importálása frissíti a GIF-jeit.)</string>
     <string name="gif_replace_dialog_confirm">Csere</string>
     <string name="pack_share_confirm_title">Importálja ezt a csomagot?</string>
-    <string name="pack_share_confirm_body_language">Egy másik alkalmazás nyelvi csomagot küldött a CleverKeysnek: %1$s. Csak akkor importálja, ha megbízik a forrásában.</string>
-    <string name="pack_share_confirm_body_voice">Egy másik alkalmazás hangcsomagot küldött a CleverKeysnek: %1$s. Csak akkor importálja, ha megbízik a forrásában.</string>
-    <string name="pack_share_confirm_body_gif">Egy másik alkalmazás GIF-csomagot küldött a CleverKeysnek: %1$s. Csak akkor importálja, ha megbízik a forrásában.</string>
+    <string name="pack_share_confirm_body_language">Egy másik alkalmazás nyelvi csomagot küldött a Ortix Tastieranek: %1$s. Csak akkor importálja, ha megbízik a forrásában.</string>
+    <string name="pack_share_confirm_body_voice">Egy másik alkalmazás hangcsomagot küldött a Ortix Tastieranek: %1$s. Csak akkor importálja, ha megbízik a forrásában.</string>
+    <string name="pack_share_confirm_body_gif">Egy másik alkalmazás GIF-csomagot küldött a Ortix Tastieranek: %1$s. Csak akkor importálja, ha megbízik a forrásában.</string>
     <string name="pack_share_confirm_replaces">Lecseréli ezt a telepített csomagot: %1$s.</string>
     <string name="pack_share_confirm_import">Importálás</string>
     <string name="gif_toast_pack_removed">GIF-csomag eltávolítva</string>
@@ -1673,7 +1671,7 @@
     </plurals>
 
     <!-- 2026-09-29 hardcoded-UI sweep (activities): launcher, dictionary, layouts, short swipes, themes, playground, manifest labels (reviewer=model) -->
-    <string name="launcher_step_enable_desc">Kapcsolja be a CleverKeyst a rendszerbeállításokban</string>
+    <string name="launcher_step_enable_desc">Kapcsolja be a Ortix Tastierat a rendszerbeállításokban</string>
     <string name="launcher_step_select_desc">Váltsa át az alapértelmezett beviteli módot</string>
     <string name="launcher_step_calibrate_desc">Billentyűnként legfeljebb 8 albillentyű-művelet beállítása</string>
     <string name="dict_tab_active">Aktív</string>
@@ -1748,9 +1746,9 @@
     <string name="calibration_legend_short_range">Min - Max</string>
     <string name="calibration_legend_long_range">&gt; Max</string>
     <string name="calibration_percent_value">%1$d%%</string>
-    <string name="theme_builtin_cleverkeysdark_name">CleverKeys Sötét</string>
+    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera Sötét</string>
     <string name="theme_builtin_cleverkeysdark_desc">Mélylila ezüst kiemelésekkel</string>
-    <string name="theme_builtin_cleverkeyslight_name">CleverKeys Világos</string>
+    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera Világos</string>
     <string name="theme_builtin_cleverkeyslight_desc">Ezüst billentyűk lila kiemelésekkel</string>
     <string name="theme_builtin_dark_name">Sötét</string>
     <string name="theme_builtin_dark_desc">Klasszikus sötét téma kék kiemelésekkel</string>
@@ -1787,7 +1785,7 @@
     <string name="theme_section_looks">Ismerős megjelenések</string>
     <string name="theme_looks_desc">Ismert telefonos billentyűzetek színei és billentyűformái; a világos vagy sötét mód a rendszert követi. Nem áll kapcsolatban az Apple, a Google, a Microsoft vagy a Samsung céggel.</string>
     <string name="theme_section_scenes">Jelenetek</string>
-    <string name="theme_scenes_desc">CleverKeys-billentyűk egy festett jelenet fölött, amely átlátszik rajtuk. Finoman mozog; a Megjelenés → Animált jelenetek kapcsolóval kikapcsolható.</string>
+    <string name="theme_scenes_desc">Ortix Tastiera-billentyűk egy festett jelenet fölött, amely átlátszik rajtuk. Finoman mozog; a Megjelenés → Animált jelenetek kapcsolóval kikapcsolható.</string>
     <string name="theme_look_aurora_desc">Sarki fény függönyei és csillámló csillagok a csak körvonallal rajzolt billentyűk mögött</string>
     <string name="theme_look_meadow_name">Rét</string>
     <string name="theme_look_meadow_desc">Napfényes rét az aranyórában: hajladozó fű, vadvirágok és szálló virágpor</string>
@@ -1810,7 +1808,7 @@
     <string name="theme_toast_applying">Téma alkalmazása: %1$s</string>
     <string name="theme_default_custom_name">Saját téma</string>
     <string name="theme_save_failed">A témát nem sikerült menteni. A módosításai továbbra is nyitva vannak.</string>
-    <string name="theme_limit_reached">Elérte a CleverKeys által megőrzött egyéni témák legnagyobb számát. Új téma mentéséhez töröljön egyet.</string>
+    <string name="theme_limit_reached">Elérte a Ortix Tastiera által megőrzött egyéni témák legnagyobb számát. Új téma mentéséhez töröljön egyet.</string>
     <string name="swipe_debug_session_intro">=== Swipe Playground munkamenet elindult ===\nCsúsztasson a fenti szövegmezőben. Minden csúsztatás megmutatja a jelöltek rangsorát,\nés rögzítésre kerül (pontok + billentyűgeometria + rangsor + véglegesített szó).</string>
     <string name="swipe_debug_log_cleared_banner">Naplók törölve. Várakozás csúsztatási bevitelre...</string>
     <string name="swipe_debug_toast_logs_cleared">Naplók törölve</string>
@@ -1825,7 +1823,7 @@
     <string name="swipe_debug_clear_traces_playground">Csak a Playground</string>
     <string name="swipe_debug_clear_traces_all">Minden csúsztatási adat</string>
     <string name="swipe_debug_clear_traces_message">Törli a rögzített csúsztatási nyomvonalakat erről az eszközről?\n\nA(z) „%1$s” az ezen a képernyőn rögzített nyomvonalakat törli; a(z) „%2$s” a globális ML-gyűjtemény nyomvonalait is törli.</string>
-    <string name="manifest_ime_service_label">CleverKeys billentyűzet</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera billentyűzet</string>
     <string name="manifest_backup_restore_label">Biztonsági mentés &amp; Visszaállítás</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">%1$d nyomvonal törölve</item>
@@ -1858,9 +1856,9 @@
     <string name="short_swipe_intent_no_app">Nem található alkalmazás ehhez: %1$s</string>
     <string name="short_swipe_intent_app_not_found">Nem található alkalmazás az intenthez</string>
     <string name="short_swipe_intent_permission_denied">Az intenthez nincs engedély</string>
-    <string name="short_swipe_intent_termux_refused">A Termux elutasította: a CleverKeysnek nincs RUN_COMMAND engedélye a Termuxhoz</string>
+    <string name="short_swipe_intent_termux_refused">A Termux elutasította: a Ortix Tastieranek nincs RUN_COMMAND engedélye a Termuxhoz</string>
     <string name="short_swipe_intent_missing_target">Az intentnek rendelkeznie kell művelettel vagy csomagnévvel</string>
-    <string name="short_swipe_intent_own_app">Intent nem nyithatja meg magát a CleverKeyst vagy annak belső műveleteit. Rendelje hozzá inkább a megfelelő parancsot.</string>
+    <string name="short_swipe_intent_own_app">Intent nem nyithatja meg magát a Ortix Tastierat vagy annak belső műveleteit. Rendelje hozzá inkább a megfelelő parancsot.</string>
     <string name="short_swipe_intent_uri_no_scheme">Érvénytelen URI (hiányzó séma): %1$s</string>
     <string name="short_swipe_pinned_read_failed">Nem sikerült beolvasni a rögzített bejegyzést</string>
     <string name="intent_preset_open_browser">Böngésző megnyitása</string>
@@ -2036,11 +2034,11 @@
     </plurals>
     <!-- 2026-09-30 i18n: typed import/export/backup failure reasons and settings-import skip kinds (reviewer=model) -->
     <string name="io_error_file_not_found">A fájl nem található, vagy nem nyitható meg.</string>
-    <string name="io_error_permission_denied">A CleverKeys nem férhet hozzá ehhez a fájlhoz.</string>
+    <string name="io_error_permission_denied">A Ortix Tastiera nem férhet hozzá ehhez a fájlhoz.</string>
     <string name="io_error_invalid_format">A fájl nem a várt formátumú, vagy sérült.</string>
-    <string name="io_error_newer_version">A fájlt a CleverKeys egy újabb verziója készítette. Frissítse az alkalmazást, és próbálja újra.</string>
+    <string name="io_error_newer_version">A fájlt a Ortix Tastiera egy újabb verziója készítette. Frissítse az alkalmazást, és próbálja újra.</string>
     <string name="io_error_out_of_space">Nincs elég tárhely.</string>
-    <string name="io_error_too_large">A fájl nagyobb annál, amit a CleverKeys biztonságosan importálni tud.</string>
+    <string name="io_error_too_large">A fájl nagyobb annál, amit a Ortix Tastiera biztonságosan importálni tud.</string>
     <string name="io_error_wrong_password_or_corrupt">Hibás biztonsági mentési jelszó, vagy a fájl sérült, illetve módosították.</string>
     <string name="io_error_no_backup_password">Ez a biztonsági mentés titkosított, és nincs elérhető biztonsági mentési jelszó.</string>
     <string name="io_error_backup_password_unreadable">A mentett biztonsági mentési jelszó ezen az eszközön már nem olvasható. Állítsa be újra: Beállítások → Biztonsági mentés &amp; Visszaállítás.</string>
@@ -2087,7 +2085,7 @@
     <string name="cmd_copy">Másolás</string>
     <string name="cmd_copy_desc">Kijelölt szöveg másolása a vágólapra</string>
     <string name="cmd_copy_private">Privát másolás</string>
-    <string name="cmd_copy_private_desc">Másolás csak a CleverKeysbe, a rendszer vágólapjára soha</string>
+    <string name="cmd_copy_private_desc">Másolás csak a Ortix Tastierabe, a rendszer vágólapjára soha</string>
     <string name="cmd_paste">Beillesztés</string>
     <string name="cmd_paste_desc">Beillesztés a vágólapról</string>
     <string name="cmd_cut">Kivágás</string>
@@ -2765,7 +2763,7 @@
     <string name="key_descr_voice_input">Hangbevitel</string>
     <string name="voice_status_loading">Hangmodell betöltése…</string>
     <string name="voice_status_listening">Figyelés…</string>
-    <string name="voice_chooser_builtin">CleverKeys hangbevitel (offline)</string>
+    <string name="voice_chooser_builtin">Ortix Tastiera hangbevitel (offline)</string>
     <string name="bar_quote_open">„</string>
     <string name="bar_quote_close">”</string>
     <string name="voice_stop_descr">Hangbevitel leállítása és a szöveg megtartása</string>
@@ -2777,7 +2775,7 @@
     <string name="voice_msg_need_pack">Nincs telepített hangcsomag. Importáljon egyet itt: Beállítások → Hangbevitel.</string>
     <string name="voice_msg_tap_again">Koppintson újra a billentyűre a beállítások megnyitásához.</string>
     <string name="voice_msg_permission">A hangbevitelhez hozzáférés szükséges a mikrofonhoz.</string>
-    <string name="voice_msg_blocked">A mikrofon-hozzáférés le van tiltva. Engedélyezze a CleverKeys számára a rendszerbeállításokban.</string>
+    <string name="voice_msg_blocked">A mikrofon-hozzáférés le van tiltva. Engedélyezze a Ortix Tastiera számára a rendszerbeállításokban.</string>
     <string name="voice_msg_password">A hangbevitel jelszómezőkben nem érhető el.</string>
     <string name="voice_msg_mic_unavailable">A mikrofon jelenleg nem érhető el.</string>
     <string name="voice_msg_engine_error">A hangbevitel leállt: a beszédmodell hibát jelzett.</string>
@@ -2802,16 +2800,16 @@
     <string name="voice_pack_remove_title">Eltávolítja a következőt: %1$s?</string>
     <string name="voice_pack_remove_body">A csomag fájljai törlődnek erről az eszközről. A hangbevitelhez hangcsomag szükséges. Ezt a csomagot később újra importálhatja.</string>
     <string name="voice_pack_busy">Egy másik hangcsomag importálása vagy eltávolítása még folyamatban van. Próbálja újra, ha befejeződött.</string>
-    <string name="voice_pack_unsupported">A(z) %1$s a CleverKeys újabb verzióját igényli, és nem használható.</string>
-    <string name="voice_permission_blocked_desc">A mikrofon-hozzáférés le van tiltva a CleverKeys számára. A hangbevitel használatához engedélyezze a rendszerbeállításokban.</string>
+    <string name="voice_pack_unsupported">A(z) %1$s a Ortix Tastiera újabb verzióját igényli, és nem használható.</string>
+    <string name="voice_permission_blocked_desc">A mikrofon-hozzáférés le van tiltva a Ortix Tastiera számára. A hangbevitel használatához engedélyezze a rendszerbeállításokban.</string>
     <string name="voice_open_app_settings">Alkalmazásbeállítások megnyitása</string>
     <string name="voice_permission_blocked_title">A mikrofon-hozzáférés le van tiltva</string>
-    <string name="voice_permission_blocked_steps">Az Android már nem jeleníti meg a mikrofonkérést a CleverKeys számára. Az Alkalmazásinformációkban nyissa meg az Engedélyek → Mikrofon menüt, és válassza az Engedélyezés lehetőséget. A hangbevitel a visszatéréskor bekapcsol.</string>
+    <string name="voice_permission_blocked_steps">Az Android már nem jeleníti meg a mikrofonkérést a Ortix Tastiera számára. Az Alkalmazásinformációkban nyissa meg az Engedélyek → Mikrofon menüt, és válassza az Engedélyezés lehetőséget. A hangbevitel a visszatéréskor bekapcsol.</string>
     <string name="voice_pack_error_not_voice_pack">Ez a fájl nem hangcsomag.</string>
     <string name="voice_pack_error_invalid_manifest">A hangcsomag manifestje sérült vagy érvénytelen.</string>
     <string name="voice_pack_error_invalid_id">A hangcsomag érvénytelen azonosítót ad meg: %1$s</string>
     <string name="voice_pack_error_sample_rate">A hangcsomag %1$d Hz-en rögzít; csak a 16000 Hz támogatott.</string>
-    <string name="voice_pack_error_needs_newer_app">Ez a hangcsomag a CleverKeys újabb verzióját igényli.</string>
+    <string name="voice_pack_error_needs_newer_app">Ez a hangcsomag a Ortix Tastiera újabb verzióját igényli.</string>
     <string name="voice_pack_error_too_many_entries">A hangcsomag több mint %1$d fájlt tartalmaz.</string>
     <string name="settings_support_title">A CleverKeys támogatása</string>
     <string name="settings_support_body">A CleverKeys ingyenes, nyílt forráskódú, reklámmentes és a magánszférát helyezi előtérbe. Támogassa a további fejlesztést.</string>

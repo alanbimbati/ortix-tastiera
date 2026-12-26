@@ -30,7 +30,7 @@
     <string name="key_descr_change_method">Wissel toetsenbord</string>
     <string name="key_descr_voice_typing">Spraakgestuurd typen</string>
     <string name="key_descr_copy">Kopieer</string>
-    <string name="key_descr_copy_private">Privé kopiëren (alleen naar CleverKeys, niet naar het systeemklembord)</string>
+    <string name="key_descr_copy_private">Privé kopiëren (alleen naar Ortix Tastiera, niet naar het systeemklembord)</string>
     <string name="key_descr_paste">Plak</string>
     <string name="key_descr_cut">Knip</string>
     <string name="key_descr_selectAll">Selecteer alles</string>
@@ -101,8 +101,8 @@
     <string name="clipboard_edit_error">Bijwerken van item mislukt</string>
 
     <!-- #156 Private copy -->
-    <string name="private_copy_toolbar_label">CleverKeys: Privé kopiëren</string>
-    <string name="private_copy_toast">Privé gekopieerd naar CleverKeys</string>
+    <string name="private_copy_toolbar_label">Ortix Tastiera: Privé kopiëren</string>
+    <string name="private_copy_toast">Privé gekopieerd naar Ortix Tastiera</string>
     <string name="private_copy_expose_dialog_title">Naar systeemklembord kopiëren?</string>
     <string name="private_copy_expose_dialog_message">Dit item is privé gekopieerd. Het naar het systeemklembord kopiëren stelt de tekst bloot aan de app op de voorgrond en andere klembordbeheerders. Toch kopiëren?</string>
     <string name="private_copy_expose_dialog_confirm">Toch kopiëren</string>
@@ -117,7 +117,7 @@
     <string name="clipboard_filter_private_only_hint">Alleen privé gekopieerde items tonen (🔒)</string>
 
     <!-- Settings Activity (Material 3) -->
-    <string name="settings_title">⚙️ CleverKeys-instellingen</string>
+    <string name="settings_title">⚙️ Ortix Tastiera-instellingen</string>
     <string name="settings_description">Configureer je toetsenbordinstellingen voor de beste typervaring.</string>
 
     <!-- Swipe Typing Section -->
@@ -317,7 +317,7 @@
     <string name="short_swipe_reset_all_undo">Ongedaan maken</string>
     <string name="short_swipe_tap_hint">Tik op een toets hieronder om de korte veeggebaren aan te passen</string>
     <string name="short_swipe_instruction_title">Tik op een toets om deze aan te passen</string>
-    <string name="short_swipe_instruction_body">Het toetsenbord hieronder is je echte CleverKeys-toetsenbord.\nTik op een toets om korte veegacties toe te voegen.</string>
+    <string name="short_swipe_instruction_body">Het toetsenbord hieronder is je echte Ortix Tastiera-toetsenbord.\nTik op een toets om korte veegacties toe te voegen.</string>
     <string name="theme_settings_title">Toetsenbordthema\'s</string>
     <string name="theme_restart_keyboard">Toetsenbord herstarten</string>
     <string name="theme_create">Thema maken</string>
@@ -372,8 +372,6 @@
     <string name="activities_layout_desc">QWERTY, Dvorak, Colemak &amp; meer</string>
     <string name="activities_calibration_title">Kalibratie korte veeg</string>
     <string name="activities_calibration_desc">Oefen en stel de gebaargevoeligheid af</string>
-    <string name="activities_whats_new_title">Wat is er nieuw</string>
-    <string name="activities_whats_new_desc">Bekijk de nieuwste functies en het wijzigingslogboek</string>
     <string name="test_keyboard_section_title">⌨️ Toetsenbord testen</string>
     <string name="test_keyboard_hint">Typ hier om je toetsenbord te testen…</string>
     <!-- New strings added 2026-07-20 -->
@@ -401,7 +399,7 @@
     <string name="accessibility_swipe_complete_title">Veeggebaar voltooid</string>
     <string name="accessibility_swipe_complete_desc">Trillen als het veeggebaar klaar is</string>
     <string name="advanced_ime_prompt_title">Herinnering standaardtoetsenbord</string>
-    <string name="advanced_ime_prompt_desc">Eén keer per opstart herinneren om CleverKeys als standaardtoetsenbord in te stellen. Zet uit om nooit meer te vragen.</string>
+    <string name="advanced_ime_prompt_desc">Eén keer per opstart herinneren om Ortix Tastiera als standaardtoetsenbord in te stellen. Zet uit om nooit meer te vragen.</string>
     <string name="advanced_swipe_debug_log_title">Veeg-debuglogboek</string>
     <string name="advanced_swipe_debug_log_desc">Realtime pijplijnanalyse voor veeggebaren (vereist logcat)</string>
     <string name="advanced_detailed_logging_title">Gedetailleerde logging</string>
@@ -451,11 +449,11 @@
     <string name="appearance_look_show_hints_title">Gebarenhints tonen bij bekende looks</string>
     <string name="appearance_look_show_hints_desc">Looks in iOS-, Gboard-, SwiftKey- en Samsung-stijl verbergen hoekhints zoals die toetsenborden; zet aan om alle hints te tonen. Gebaren werken hoe dan ook.</string>
     <string name="appearance_look_key_preview_title">Toetsvoorbeeld</string>
-    <string name="appearance_look_key_preview_desc">De CleverKeys-look en de looks in de stijl van iOS, Gboard, SwiftKey en Samsung tonen het ingedrukte teken in een pop-up boven de toets.</string>
+    <string name="appearance_look_key_preview_desc">De Ortix Tastiera-look en de looks in de stijl van iOS, Gboard, SwiftKey en Samsung tonen het ingedrukte teken in een pop-up boven de toets.</string>
     <string name="appearance_look_space_language_title">Taalnaam op de spatiebalk</string>
     <string name="appearance_look_space_language_desc">De Samsung-look toont de huidige taal op de spatiebalk, net als het Samsung-toetsenbord.</string>
     <string name="appearance_look_backdrop_motion_title">Bewegende scènes</string>
-    <string name="appearance_look_backdrop_motion_desc">De scène-thema’s (CleverKeys Aurora, Weide, Beek, Rivierstenen, Bos, Sneeuw, Strand) bewegen zacht: noorderlicht en water drijven, gras en bladeren wuiven, sneeuw en regen vallen. Ze pauzeren terwijl je typt en staan stil na 20 seconden zonder typen; ze blijven stil in batterijbesparing, als de telefoon warm is of de batterij bijna leeg is. Gebruikt iets meer batterij zolang ze bewegen. Android 10 of hoger.</string>
+    <string name="appearance_look_backdrop_motion_desc">De scène-thema’s (Ortix Tastiera Aurora, Weide, Beek, Rivierstenen, Bos, Sneeuw, Strand) bewegen zacht: noorderlicht en water drijven, gras en bladeren wuiven, sneeuw en regen vallen. Ze pauzeren terwijl je typt en staan stil na 20 seconden zonder typen; ze blijven stil in batterijbesparing, als de telefoon warm is of de batterij bijna leeg is. Gebruikt iets meer batterij zolang ze bewegen. Android 10 of hoger.</string>
     <string name="appearance_look_motion_speed_title">Scènetempo</string>
     <string name="appearance_look_motion_speed_desc">Hoe snel de scènes bewegen</string>
     <string name="appearance_look_motion_intensity_title">Bewegingssterkte</string>
@@ -543,11 +541,11 @@
     <string name="clipboard_reorder_unavailable">Wis de zoekopdracht en filters om de volgorde te wijzigen</string>
     <string name="clipboard_reorder_moved">Verplaatst naar positie %1$d van %2$d</string>
     <string name="clipboard_private_copy_other_apps_title">Privé kopiëren in andere apps</string>
-    <string name="clipboard_private_copy_other_apps_desc">Voeg \"Privé kopiëren\" toe aan tekstselectiemenu\'s van andere apps. Kopieert geselecteerde tekst alleen naar CleverKeys — nooit naar het systeemklembord. Inschakelen voegt een app-vermelding toe die andere apps kunnen zien.</string>
+    <string name="clipboard_private_copy_other_apps_desc">Voeg \"Privé kopiëren\" toe aan tekstselectiemenu\'s van andere apps. Kopieert geselecteerde tekst alleen naar Ortix Tastiera — nooit naar het systeemklembord. Inschakelen voegt een app-vermelding toe die andere apps kunnen zien.</string>
     <string name="clipboard_sanitize_links_title">Trackingparameters verwijderen</string>
     <string name="clipboard_sanitize_links_desc">utm_*, fbclid enz. verwijderen uit gekopieerde URL\'s. Mogelijk gemaakt door ClearURLs.</string>
     <string name="clipboard_sanitize_system_title">Ook systeemklembord opschonen</string>
-    <string name="clipboard_sanitize_system_desc">Wanneer een gekopieerde URL wordt opgeschoond, het systeemklembord ook overschrijven zodat plakken in elke app gesaneerd is — niet alleen in het CleverKeys-paneel.</string>
+    <string name="clipboard_sanitize_system_desc">Wanneer een gekopieerde URL wordt opgeschoond, het systeemklembord ook overschrijven zodat plakken in elke app gesaneerd is — niet alleen in het Ortix Tastiera-paneel.</string>
     <string name="clipboard_embed_enrich_title">Insluitingen verrijken voor delen</string>
     <string name="clipboard_embed_enrich_desc">x.com → fxtwitter.com, reddit.com → rxddit.com enz. herschrijven</string>
     <string name="clipboard_custom_rules_title">Aangepaste regels gebruiken</string>
@@ -898,7 +896,7 @@
     <string name="gif_remove_all_body">Hiermee worden alle geïmporteerde GIF-pakketten, miniaturen en de database verwijderd. Dit kan niet ongedaan worden gemaakt.</string>
     <string name="gif_remove_all_confirm">Alles verwijderen</string>
     <string name="gif_remove_pack_body">Hiermee worden alle GIF\'s uit dit pakket verwijderd en komt opslagruimte vrij.</string>
-    <string name="privacy_section_intro">CleverKeys werkt volledig offline — er verlaten nooit gegevens je apparaat. Deze optionele instellingen bewaren gegevens lokaal zodat je ze kunt bekijken, exporteren of verwijderen; geëxporteerde veeggegevens kun je elders gebruiken om modellen te trainen.</string>
+    <string name="privacy_section_intro">Ortix Tastiera werkt volledig offline — er verlaten nooit gegevens je apparaat. Deze optionele instellingen bewaren gegevens lokaal zodat je ze kunt bekijken, exporteren of verwijderen; geëxporteerde veeggegevens kun je elders gebruiken om modellen te trainen.</string>
     <string name="privacy_on_device_learning_header">Leren op het apparaat</string>
     <string name="privacy_forget_learned_title">Ook geleerde gegevens vergeten?</string>
     <string name="privacy_forget_learned_body">Leren staat nu uit — er wordt niets nieuws opgenomen. Wil je ook alles verwijderen wat al is geleerd (uitdrukkingspatronen, woordgebruik, geschiedenis van gekozen suggesties en veegcorrecties)? Dit kan niet ongedaan worden gemaakt.</string>
@@ -943,7 +941,7 @@
     <string name="help_open_wiki">Volledige wiki openen</string>
     <string name="help_third_party_data">Gegevens van derden: woordenlijsten komen uit wordfreq (CC BY-SA 4.0), OpenSubtitles via FrequencyWords (CC BY-SA 4.0), AOSP LatinIME (Apache-2.0) en Swwiki (CC BY-SA 3.0); woordcontext voor Engels, Duits, Frans, Italiaans, Portugees en Zweeds komt uit de Leipzig Corpora Collection (CC BY 4.0) en Tatoeba (CC BY 2.0 FR). De volledige naamsvermelding staat in het NOTICE-bestand van de broncode.</string>
     <string name="licenses_title">Opensourcelicenties</string>
-    <string name="licenses_intro">CleverKeys is vrije software onder de GNU General Public License v3.0. De app bevat de hieronder vermelde componenten en gegevens van derden; na de vermeldingen volgt de volledige tekst van elke licentie die ze gebruiken.</string>
+    <string name="licenses_intro">Ortix Tastiera is vrije software onder de GNU General Public License v3.0. De app bevat de hieronder vermelde componenten en gegevens van derden; na de vermeldingen volgt de volledige tekst van elke licentie die ze gebruiken.</string>
     <string name="licenses_notices_header">Vermeldingen</string>
     <string name="licenses_texts_header">Licentieteksten</string>
     <string name="licenses_text_missing">Deze tekst ontbreekt in het app-pakket.</string>
@@ -1175,7 +1173,7 @@
     <string name="calibration_touch_here">👆 Raak hier aan</string>
     <string name="calibration_min_readout">Min: %1$d%%</string>
     <string name="calibration_max_readout">Max: %1$d%%</string>
-    <string name="launcher_logo_desc">CleverKeys-logo</string>
+    <string name="launcher_logo_desc">Ortix Tastiera-logo</string>
     <string name="launcher_tagline">Privacy, kracht en controle — met een brein.</string>
     <string name="launcher_step_enable">Toetsenbord inschakelen</string>
     <string name="launcher_step_select">Toetsenbord selecteren</string>
@@ -1386,11 +1384,11 @@
     <string name="clipboard_entry_duration_desc_default">Hoe lang items blijven bestaan voordat ze automatisch worden verwijderd (-1 = nooit)</string>
     <string name="clipboard_entry_duration_never">Verloopt nooit</string>
     <string name="clipboard_private_copy_header">🔒 Privé kopiëren</string>
-    <string name="clipboard_private_copy_in_app_note">In de app: de bewerkingsactie \'Privé kopiëren\' kan aan een korte veeg of een extra toets worden gekoppeld (Korte veegaanpassing). Ze slaat de huidige selectie op in het privéklembord van CleverKeys, zonder het systeemklembord aan te raken. Privé-items tonen een 🔒-badge; een privé-item naar het systeemklembord exporteren vraagt altijd eerst om bevestiging, en onversleutelde back-ups sluiten ze uit (versleutelde back-ups bevatten ze wel).</string>
+    <string name="clipboard_private_copy_in_app_note">In de app: de bewerkingsactie \'Privé kopiëren\' kan aan een korte veeg of een extra toets worden gekoppeld (Korte veegaanpassing). Ze slaat de huidige selectie op in het privéklembord van Ortix Tastiera, zonder het systeemklembord aan te raken. Privé-items tonen een 🔒-badge; een privé-item naar het systeemklembord exporteren vraagt altijd eerst om bevestiging, en onversleutelde back-ups sluiten ze uit (versleutelde back-ups bevatten ze wel).</string>
     <string name="clipboard_url_handling_header">URL-verwerking</string>
     <string name="clipboard_custom_rules_browse">Bladeren naar custom.substitutions.json</string>
     <string name="clipboard_custom_rules_replace">Aangepaste regels vervangen</string>
-    <string name="clipboard_url_handling_note">Let op: opschonen gebeurt wanneer CleverKeys een knipsel in zijn geschiedenis opslaat, dus plakken vanuit het CleverKeys-paneel is altijd opgeschoond. Met \'Ook systeemklembord opschonen\' aan wordt ook het Android-systeemklembord overschreven met de opgeschoonde URL, zodat plakken in andere apps ook opgeschoond is (naar beste vermogen – alleen zolang het toetsenbord toegang tot het klembord heeft). Staat het uit, dan zien andere apps nog steeds de oorspronkelijke URL.</string>
+    <string name="clipboard_url_handling_note">Let op: opschonen gebeurt wanneer Ortix Tastiera een knipsel in zijn geschiedenis opslaat, dus plakken vanuit het Ortix Tastiera-paneel is altijd opgeschoond. Met \'Ook systeemklembord opschonen\' aan wordt ook het Android-systeemklembord overschreven met de opgeschoonde URL, zodat plakken in andere apps ook opgeschoond is (naar beste vermogen – alleen zolang het toetsenbord toegang tot het klembord heeft). Staat het uit, dan zien andere apps nog steeds de oorspronkelijke URL.</string>
     <string name="input_context_source_both">Ingebouwd + geleerd</string>
     <string name="input_context_source_learned_only">Alleen geleerd</string>
     <string name="input_context_source_static_only">Alleen ingebouwd</string>
@@ -1484,7 +1482,7 @@
     <string name="backup_section_label_learned_data">geleerde taalgegevens</string>
     <string name="backup_result_oversized_excluded">• Klembordvermeldingen te groot om te lezen, niet in deze back-up: %1$d</string>
     <string name="backup_result_source_oversized">• Klembordvermeldingen die deze back-up wegliet omdat ze te groot waren om te lezen: %1$d</string>
-    <string name="backup_headless_private_target_refused">Geweigerd: die locatie ligt in de privéopslag van CleverKeys. Gebruik een gedeelde map zoals /sdcard/Download.</string>
+    <string name="backup_headless_private_target_refused">Geweigerd: die locatie ligt in de privéopslag van Ortix Tastiera. Gebruik een gedeelde map zoals /sdcard/Download.</string>
     <string name="backup_result_full_clipboard_imported">• Klembord geïmporteerd: %1$d</string>
     <string name="backup_result_full_clipboard_skipped">• Klembord overgeslagen: %1$d (duplicaten)</string>
     <string name="backup_result_media_restored">• Mediabestanden hersteld: %1$d</string>
@@ -1504,7 +1502,7 @@
     <string name="clipboard_backup_import_completed">Klembordimport voltooid.</string>
     <string name="clipboard_backup_import_merge_note">Imports worden samengevoegd met de bestaande geschiedenis zonder iets te overschrijven.</string>
     <string name="clipboard_backup_import_failed_title">Klembordimport mislukt</string>
-    <string name="clipboard_backup_import_failed">Kon klembordgeschiedenis niet importeren:\n\n%1$s\n\nControleer of het bestand een geldige CleverKeys-klembordback-up is.</string>
+    <string name="clipboard_backup_import_failed">Kon klembordgeschiedenis niet importeren:\n\n%1$s\n\nControleer of het bestand een geldige Ortix Tastiera-klembordback-up is.</string>
     <string name="clipboard_backup_zip_export_success_title">Volledige klembordexport geslaagd</string>
     <string name="clipboard_backup_zip_saved">Klembordback-up met media opgeslagen.</string>
     <string name="clipboard_backup_zip_restore_hint">Herstel via \'ZIP importeren\' om alle items terug te zetten, inclusief afbeeldingen, video\'s en andere media.</string>
@@ -1514,7 +1512,7 @@
     <string name="clipboard_backup_zip_import_completed">Volledige klembordimport voltooid.</string>
     <string name="clipboard_backup_zip_media_restored_note">Alle mediabestanden en miniaturen zijn hersteld.</string>
     <string name="clipboard_backup_zip_import_failed_title">ZIP-import van klembord mislukt</string>
-    <string name="clipboard_backup_zip_import_failed">Kon klembord-ZIP niet importeren:\n\n%1$s\n\nControleer of het bestand een geldige CleverKeys-klembord-ZIP-back-up is.</string>
+    <string name="clipboard_backup_zip_import_failed">Kon klembord-ZIP niet importeren:\n\n%1$s\n\nControleer of het bestand een geldige Ortix Tastiera-klembord-ZIP-back-up is.</string>
     <string name="dictionary_backup_export_success_title">Woordenboekexport geslaagd</string>
     <string name="dictionary_backup_export_disabled_words">Uitgeschakelde woorden: %1$d</string>
     <string name="dictionary_backup_export_failed_title">Woordenboekexport mislukt</string>
@@ -1530,9 +1528,9 @@
     <string name="gif_replace_dialog_body">\'%1$s\' is al geïnstalleerd. Vervangen door het geselecteerde bestand? (Een opnieuw gebouwd pakket opnieuw importeren werkt de GIF\'s bij.)</string>
     <string name="gif_replace_dialog_confirm">Vervangen</string>
     <string name="pack_share_confirm_title">Dit pakket importeren?</string>
-    <string name="pack_share_confirm_body_language">Een andere app heeft een taalpakket naar CleverKeys gestuurd: %1$s. Importeer het alleen als je de herkomst vertrouwt.</string>
-    <string name="pack_share_confirm_body_voice">Een andere app heeft een spraakpakket naar CleverKeys gestuurd: %1$s. Importeer het alleen als je de herkomst vertrouwt.</string>
-    <string name="pack_share_confirm_body_gif">Een andere app heeft een GIF-pakket naar CleverKeys gestuurd: %1$s. Importeer het alleen als je de herkomst vertrouwt.</string>
+    <string name="pack_share_confirm_body_language">Een andere app heeft een taalpakket naar Ortix Tastiera gestuurd: %1$s. Importeer het alleen als je de herkomst vertrouwt.</string>
+    <string name="pack_share_confirm_body_voice">Een andere app heeft een spraakpakket naar Ortix Tastiera gestuurd: %1$s. Importeer het alleen als je de herkomst vertrouwt.</string>
+    <string name="pack_share_confirm_body_gif">Een andere app heeft een GIF-pakket naar Ortix Tastiera gestuurd: %1$s. Importeer het alleen als je de herkomst vertrouwt.</string>
     <string name="pack_share_confirm_replaces">Het vervangt het geïnstalleerde pakket %1$s.</string>
     <string name="pack_share_confirm_import">Importeren</string>
     <string name="gif_toast_pack_removed">GIF-pakket verwijderd</string>
@@ -1667,7 +1665,7 @@
     </plurals>
 
     <!-- 2026-09-29 hardcoded-UI sweep (activities): launcher, dictionary, layouts, short swipes, themes, playground, manifest labels (reviewer=model) -->
-    <string name="launcher_step_enable_desc">CleverKeys inschakelen in de systeeminstellingen</string>
+    <string name="launcher_step_enable_desc">Ortix Tastiera inschakelen in de systeeminstellingen</string>
     <string name="launcher_step_select_desc">Je standaardinvoermethode wijzigen</string>
     <string name="launcher_step_calibrate_desc">Tot 8 subtoetsacties per toets configureren</string>
     <string name="dict_tab_active">Actief</string>
@@ -1742,9 +1740,9 @@
     <string name="calibration_legend_short_range">Min - Max</string>
     <string name="calibration_legend_long_range">&gt; Max</string>
     <string name="calibration_percent_value">%1$d%%</string>
-    <string name="theme_builtin_cleverkeysdark_name">CleverKeys Donker</string>
+    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera Donker</string>
     <string name="theme_builtin_cleverkeysdark_desc">Dieppaars met zilveren accenten</string>
-    <string name="theme_builtin_cleverkeyslight_name">CleverKeys Licht</string>
+    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera Licht</string>
     <string name="theme_builtin_cleverkeyslight_desc">Zilveren toetsen met paarse accenten</string>
     <string name="theme_builtin_dark_name">Donker</string>
     <string name="theme_builtin_dark_desc">Klassiek donker thema met blauwe accenten</string>
@@ -1781,7 +1779,7 @@
     <string name="theme_section_looks">Bekende looks</string>
     <string name="theme_looks_desc">Kleuren en toetsvormen van bekende telefoontoetsenborden; licht of donker volgt het systeem. Niet verbonden aan Apple, Google, Microsoft of Samsung.</string>
     <string name="theme_section_scenes">Scènes</string>
-    <string name="theme_scenes_desc">CleverKeys-toetsen boven een geschilderde scène die erdoorheen schijnt. Hij beweegt zacht; Weergave → Bewegende scènes zet dat uit.</string>
+    <string name="theme_scenes_desc">Ortix Tastiera-toetsen boven een geschilderde scène die erdoorheen schijnt. Hij beweegt zacht; Weergave → Bewegende scènes zet dat uit.</string>
     <string name="theme_look_aurora_desc">Noorderlichtgordijnen en fonkelende sterren achter toetsen die alleen als omtrek zijn getekend</string>
     <string name="theme_look_meadow_name">Weide</string>
     <string name="theme_look_meadow_desc">Een zonnige weide in het gouden uur: wuivend gras, wilde bloemen en zwevend stuifmeel</string>
@@ -1804,7 +1802,7 @@
     <string name="theme_toast_applying">Thema toepassen: %1$s</string>
     <string name="theme_default_custom_name">Mijn thema</string>
     <string name="theme_save_failed">Het thema kan niet worden opgeslagen. Je wijzigingen staan nog open.</string>
-    <string name="theme_limit_reached">Je hebt het maximale aantal aangepaste thema\'s dat CleverKeys bewaart. Verwijder er één om een nieuw thema op te slaan.</string>
+    <string name="theme_limit_reached">Je hebt het maximale aantal aangepaste thema\'s dat Ortix Tastiera bewaart. Verwijder er één om een nieuw thema op te slaan.</string>
     <string name="swipe_debug_session_intro">=== Sessie veegtestomgeving gestart ===\nVeeg in het tekstveld hierboven. Elke veeg toont de rangschikking van kandidaten\nen wordt vastgelegd (punten + toetsgeometrie + rangschikking + ingevoerd woord).</string>
     <string name="swipe_debug_log_cleared_banner">Logs gewist. Wachten op veeginvoer...</string>
     <string name="swipe_debug_toast_logs_cleared">Logs gewist</string>
@@ -1819,7 +1817,7 @@
     <string name="swipe_debug_clear_traces_playground">Alleen testomgeving</string>
     <string name="swipe_debug_clear_traces_all">Alle veeggegevens</string>
     <string name="swipe_debug_clear_traces_message">Vastgelegde veegsporen van dit apparaat verwijderen?\n\n\'%1$s\' verwijdert sporen die op dit scherm zijn vastgelegd; \'%2$s\' verwijdert ook sporen uit de globale ML-verzameling.</string>
-    <string name="manifest_ime_service_label">CleverKeys-toetsenbord</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera-toetsenbord</string>
     <string name="manifest_backup_restore_label">Back-up &amp; herstel</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">%1$d veegspoor gewist</item>
@@ -1852,9 +1850,9 @@
     <string name="short_swipe_intent_no_app">Geen app gevonden voor: %1$s</string>
     <string name="short_swipe_intent_app_not_found">App voor intent niet gevonden</string>
     <string name="short_swipe_intent_permission_denied">Toestemming voor intent geweigerd</string>
-    <string name="short_swipe_intent_termux_refused">Geweigerd door Termux: CleverKeys heeft de Termux-toestemming RUN_COMMAND niet</string>
+    <string name="short_swipe_intent_termux_refused">Geweigerd door Termux: Ortix Tastiera heeft de Termux-toestemming RUN_COMMAND niet</string>
     <string name="short_swipe_intent_missing_target">Intent moet een actie of een pakketnaam hebben</string>
-    <string name="short_swipe_intent_own_app">Een intent kan CleverKeys zelf of de interne acties ervan niet openen. Wijs in plaats daarvan de bijbehorende opdracht toe.</string>
+    <string name="short_swipe_intent_own_app">Een intent kan Ortix Tastiera zelf of de interne acties ervan niet openen. Wijs in plaats daarvan de bijbehorende opdracht toe.</string>
     <string name="short_swipe_intent_uri_no_scheme">Ongeldige URI (schema ontbreekt): %1$s</string>
     <string name="short_swipe_pinned_read_failed">Kon vastgezet item niet lezen</string>
     <string name="intent_preset_open_browser">Browser openen</string>
@@ -2030,11 +2028,11 @@
     </plurals>
     <!-- 2026-09-30 i18n: typed import/export/backup failure reasons and settings-import skip kinds (reviewer=model) -->
     <string name="io_error_file_not_found">Het bestand kan niet worden gevonden of geopend.</string>
-    <string name="io_error_permission_denied">CleverKeys heeft geen toegang tot dit bestand.</string>
+    <string name="io_error_permission_denied">Ortix Tastiera heeft geen toegang tot dit bestand.</string>
     <string name="io_error_invalid_format">Het bestand heeft niet de verwachte indeling of is beschadigd.</string>
-    <string name="io_error_newer_version">Het bestand is gemaakt met een nieuwere versie van CleverKeys. Werk de app bij en probeer het opnieuw.</string>
+    <string name="io_error_newer_version">Het bestand is gemaakt met een nieuwere versie van Ortix Tastiera. Werk de app bij en probeer het opnieuw.</string>
     <string name="io_error_out_of_space">Onvoldoende opslagruimte.</string>
-    <string name="io_error_too_large">Het bestand is groter dan CleverKeys veilig kan importeren.</string>
+    <string name="io_error_too_large">Het bestand is groter dan Ortix Tastiera veilig kan importeren.</string>
     <string name="io_error_wrong_password_or_corrupt">Onjuist back-upwachtwoord, of het bestand is beschadigd of gewijzigd.</string>
     <string name="io_error_no_backup_password">Deze back-up is versleuteld en er is geen back-upwachtwoord beschikbaar.</string>
     <string name="io_error_backup_password_unreadable">Het opgeslagen back-upwachtwoord kan op dit apparaat niet meer worden gelezen. Stel het opnieuw in via Instellingen → Back-up &amp; herstel.</string>
@@ -2081,7 +2079,7 @@
     <string name="cmd_copy">Kopiëren</string>
     <string name="cmd_copy_desc">Geselecteerde tekst naar klembord kopiëren</string>
     <string name="cmd_copy_private">Privé kopiëren</string>
-    <string name="cmd_copy_private_desc">Selectie alleen naar CleverKeys kopiëren, nooit naar het systeemklembord</string>
+    <string name="cmd_copy_private_desc">Selectie alleen naar Ortix Tastiera kopiëren, nooit naar het systeemklembord</string>
     <string name="cmd_paste">Plakken</string>
     <string name="cmd_paste_desc">Plakken vanaf klembord</string>
     <string name="cmd_cut">Knippen</string>
@@ -2759,7 +2757,7 @@
     <string name="key_descr_voice_input">Spraakinvoer</string>
     <string name="voice_status_loading">Spraakmodel laden…</string>
     <string name="voice_status_listening">Luisteren…</string>
-    <string name="voice_chooser_builtin">CleverKeys-spraakinvoer (offline)</string>
+    <string name="voice_chooser_builtin">Ortix Tastiera-spraakinvoer (offline)</string>
     <string name="bar_quote_open">‘</string>
     <string name="bar_quote_close">’</string>
     <string name="voice_stop_descr">Spraakinvoer stoppen en tekst behouden</string>
@@ -2771,7 +2769,7 @@
     <string name="voice_msg_need_pack">Geen spraakpakket geïnstalleerd. Importeer er een via Instellingen → Spraakinvoer.</string>
     <string name="voice_msg_tap_again">Tik nogmaals op de toets om de instellingen te openen.</string>
     <string name="voice_msg_permission">Spraakinvoer heeft toegang tot de microfoon nodig.</string>
-    <string name="voice_msg_blocked">Microfoontoegang is geblokkeerd. Sta die toe voor CleverKeys in de systeeminstellingen.</string>
+    <string name="voice_msg_blocked">Microfoontoegang is geblokkeerd. Sta die toe voor Ortix Tastiera in de systeeminstellingen.</string>
     <string name="voice_msg_password">Spraakinvoer is niet beschikbaar in wachtwoordvelden.</string>
     <string name="voice_msg_mic_unavailable">De microfoon is op dit moment niet beschikbaar.</string>
     <string name="voice_msg_engine_error">Spraakinvoer gestopt: er is een fout in het spraakmodel opgetreden.</string>
@@ -2796,16 +2794,16 @@
     <string name="voice_pack_remove_title">%1$s verwijderen?</string>
     <string name="voice_pack_remove_body">De bestanden van het pakket worden van dit apparaat verwijderd. Spraakinvoer heeft een spraakpakket nodig. Dit pakket kan later opnieuw worden geïmporteerd.</string>
     <string name="voice_pack_busy">Er loopt nog een andere import of verwijdering van een spraakpakket. Probeer het opnieuw als die klaar is.</string>
-    <string name="voice_pack_unsupported">%1$s vereist een nieuwere versie van CleverKeys en kan niet worden gebruikt.</string>
-    <string name="voice_permission_blocked_desc">Microfoontoegang is geblokkeerd voor CleverKeys. Sta die toe in de systeeminstellingen om spraakinvoer te gebruiken.</string>
+    <string name="voice_pack_unsupported">%1$s vereist een nieuwere versie van Ortix Tastiera en kan niet worden gebruikt.</string>
+    <string name="voice_permission_blocked_desc">Microfoontoegang is geblokkeerd voor Ortix Tastiera. Sta die toe in de systeeminstellingen om spraakinvoer te gebruiken.</string>
     <string name="voice_open_app_settings">App-instellingen openen</string>
     <string name="voice_permission_blocked_title">Microfoontoegang geblokkeerd</string>
-    <string name="voice_permission_blocked_steps">Android toont het microfoonverzoek voor CleverKeys niet meer. Open in App-info Rechten → Microfoon en kies Toestaan. Spraakinvoer gaat aan als je terugkomt.</string>
+    <string name="voice_permission_blocked_steps">Android toont het microfoonverzoek voor Ortix Tastiera niet meer. Open in App-info Rechten → Microfoon en kies Toestaan. Spraakinvoer gaat aan als je terugkomt.</string>
     <string name="voice_pack_error_not_voice_pack">Dit bestand is geen spraakpakket.</string>
     <string name="voice_pack_error_invalid_manifest">Het manifest van het spraakpakket is beschadigd of ongeldig.</string>
     <string name="voice_pack_error_invalid_id">Het spraakpakket geeft een ongeldige id op: %1$s</string>
     <string name="voice_pack_error_sample_rate">Het spraakpakket neemt op met %1$d Hz; alleen 16000 Hz wordt ondersteund.</string>
-    <string name="voice_pack_error_needs_newer_app">Dit spraakpakket vereist een nieuwere versie van CleverKeys.</string>
+    <string name="voice_pack_error_needs_newer_app">Dit spraakpakket vereist een nieuwere versie van Ortix Tastiera.</string>
     <string name="voice_pack_error_too_many_entries">Het spraakpakket bevat meer dan %1$d bestanden.</string>
     <string name="settings_support_title">CleverKeys steunen</string>
     <string name="settings_support_body">CleverKeys is gratis, open source, zonder advertenties en privacyvriendelijk. Help de verdere ontwikkeling te steunen.</string>

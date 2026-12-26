@@ -21,7 +21,9 @@ class SettingsSearchLocalizationTest {
 
     private fun localizedTitles(locale: String): Map<String, String> {
         val strings = TranslationResources.strings(File("res/values-$locale"))
-        val english = TranslationResources.strings(TranslationResources.defaultDir)
+        // Ortix strings exist in English and Italian; the other locales show the English ones.
+        val english = TranslationResources.strings(TranslationResources.defaultDir) +
+            TranslationResources.strings(TranslationResources.defaultDir, "ortix.xml")
         return resourceEntries.associate { e ->
             e.settingId to TranslationResources.unescape(strings[e.settingId] ?: english.getValue(e.settingId))
         }

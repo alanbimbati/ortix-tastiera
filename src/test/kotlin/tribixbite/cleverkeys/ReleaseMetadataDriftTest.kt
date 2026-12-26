@@ -23,43 +23,27 @@ import tribixbite.cleverkeys.swipe.ctc.CtcLanguageSupport
  */
 class ReleaseMetadataDriftTest {
 
-    private val buildGradle = File("build.gradle")
-
-    /**
-     * The per-ABI versionCode packing, read from the single source of truth.
-     *
-     * `build.gradle` (~:83-121) declares:
-     * ```
-     * ext.versionCode  = MAJOR * 10000 + MINOR * 100 + PATCH
-     * ext.abiCodes     = ['armeabi-v7a': 1, 'arm64-v8a': 2, 'x86_64': 3]
-     * output.versionCodeOverride = variant.versionCode * 10 + abiCode
-     * ```
-     * so 1.6.0 → base 10600 → `106001` (armv7), `106002` (arm64), `106003` (x86_64).
-     * F-Droid monotonicity depends on MINOR/PATCH staying < 100; build.gradle throws on
-     * that, and this test would silently start reading a colliding file, so it is
-     * asserted here too.
-     */
     private fun versionPart(name: String, text: String): Int {
         val m = Regex("""ext\.VERSION_$name\s*=\s*(\d+)""").find(text)
             ?: throw AssertionError("build.gradle no longer declares ext.VERSION_$name")
         return m.groupValues[1].toInt()
     }
 
-    private val abiChangelogFiles: List<File> by lazy {
-        val text = buildGradle.readText()
-        val major = versionPart("MAJOR", text)
-        val minor = versionPart("MINOR", text)
-        val patch = versionPart("PATCH", text)
-        assertTrue(
-            "versionCode packing collides once MINOR/PATCH reach 100 (build.gradle guard)",
-            minor < 100 && patch < 100
-        )
-        val baseCode = major * 10000 + minor * 100 + patch
-        // ABI suffixes in build.gradle's ext.abiCodes order: armv7=1, arm64=2, x86_64=3.
-        (1..3).map {
-            File("fastlane/metadata/android/en-US/changelogs/${baseCode * 10 + it}.txt")
-        }
+    /** MAJOR * 10000 + MINOR * 100 + PATCH collides once MINOR or PATCH reaches 100. */
+    @Test
+    fun theVersionCodeCannotCollide() {
+        val text = File("build.gradle").readText()
+        assertTrue(versionPart("MAJOR", text) >= 0)
+        assertTrue(versionPart("MINOR", text) < 100 && versionPart("PATCH", text) < 100)
     }
+
+    /**
+     * CleverKeys' own published notes, version 2.0.0 (base code 20000), kept as they were. Ortix
+     * Tastiera has its own version and publishes none of them; the claims about the engine that
+     * this test pins still have to match the code.
+     */
+    private val abiChangelogFiles: List<File> =
+        (1..3).map { File("fastlane/metadata/android/en-US/changelogs/${20000 * 10 + it}.txt") }
 
     private val releaseFiles: List<File> by lazy { listOf(File("RELEASE_NOTES.md")) + abiChangelogFiles }
 

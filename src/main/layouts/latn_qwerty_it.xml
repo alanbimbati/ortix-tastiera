@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- QWERTY (Italiano), layout di Ortix Tastiera.
+Tre righe di lettere pulite, cifre in alto a destra. Le accentate stanno sulla loro vocale: un
+piccolo scorrimento verso l'alto scrive à è ì ò ù (le più usate), verso l'alto a sinistra é.
+Tenendo premuto il tasto si vedono tutte. L'apostrofo è sulla virgola, verso l'alto.
+Derivato da latn_qwerty_us_gboard_style.xml (CleverKeys). -->
+<keyboard name="QWERTY (Italiano)" script="latin" bottom_row="false">
+  <row>
+    <key c="q" ne="1"/>
+    <key c="w" ne="2"/>
+    <key c="e" n="è" nw="é" ne="3" se="€"/>
+    <key c="r" ne="4"/>
+    <key c="t" ne="5"/>
+    <key c="y" ne="6"/>
+    <key c="u" n="ù" ne="7"/>
+    <key c="i" n="ì" ne="8"/>
+    <key c="o" n="ò" ne="9"/>
+    <key c="p" ne="0"/>
+  </row>
+  <row>
+    <key shift="0.5" c="a" n="à"/>
+    <key c="s" sw="loc ß"/>
+    <key c="d"/>
+    <key c="f"/>
+    <key c="g"/>
+    <key c="h"/>
+    <key c="j"/>
+    <key c="k"/>
+    <key c="l"/>
+  </row>
+  <row>
+    <key width="1.5" c="shift" nw="home" ne="end" se="loc tab" n="capslock"/>
+    <key c="z"/>
+    <key c="x" ne="loc †"/>
+    <key c="c"/>
+    <key c="v"/>
+    <key c="b"/>
+    <key c="n"/>
+    <key c="m"/>
+    <key width="1.5" c="backspace" nw="delete_last_word" ne="delete" sw="loc esc" se="loc menu" n="loc page_up" s="loc page_down"/>
+  </row>
+  <row height="0.95">
+    <key width="1.5" c="?123:switch_numeric" nw="ctrl" ne="fn" sw="loc switch_greekmath" se="loc meta" n="loc alt" s="loc compose"/>
+    <key c="," n="'"/>
+    <key c="switch_emoji" nw="loc change_method" ne="config" sw="loc switch_clipboard" se="switch_gif" s="switch_back_clipboard"/>
+    <key width="4" c="space" n="loc switch_forward" s="loc switch_backward" w="cursor_left" e="cursor_right"/>
+    <key c="." n="\?" ne="!" sw="-" se=":"/>
+    <key width="1.5" c="enter" nw="loc voice_typing" ne="action" n="up" s="down" w="left" e="right" sw="doc_home" se="doc_end"/>
+  </row>
+</keyboard>

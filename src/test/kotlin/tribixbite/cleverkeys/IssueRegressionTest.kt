@@ -308,7 +308,7 @@ class IssueRegressionTest {
     @Test
     fun `issue 92 — theme default is a valid theme name`() {
         assertThat(Defaults.THEME).isNotEmpty()
-        assertThat(Defaults.THEME).isEqualTo(tribixbite.cleverkeys.theme.KeyboardLooks.CLEVERKEYS)
+        assertThat(Defaults.THEME).isEqualTo(tribixbite.cleverkeys.theme.KeyboardLooks.GBOARD)
     }
 
     // =========================================================================
@@ -374,8 +374,8 @@ class IssueRegressionTest {
     }
 
     @Test
-    fun `issue 52 — swipe trail effect default is sparkle`() {
-        assertThat(Defaults.SWIPE_TRAIL_EFFECT).isEqualTo("sparkle")
+    fun `issue 52 — swipe trail effect default is solid`() {
+        assertThat(Defaults.SWIPE_TRAIL_EFFECT).isEqualTo("solid")
     }
 
     @Test

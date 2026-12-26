@@ -30,7 +30,7 @@
     <string name="key_descr_change_method">Přepnout klávesnici</string>
     <string name="key_descr_voice_typing">Hlasové zadávání</string>
     <string name="key_descr_copy">Kopírovat</string>
-    <string name="key_descr_copy_private">Soukromá kopie (pouze do CleverKeys, ne do systémové schránky)</string>
+    <string name="key_descr_copy_private">Soukromá kopie (pouze do Ortix Tastiera, ne do systémové schránky)</string>
     <string name="key_descr_paste">Vložit</string>
     <string name="key_descr_cut">Vyjmout</string>
     <string name="key_descr_selectAll">Označit vše</string>
@@ -101,8 +101,8 @@
     <string name="clipboard_edit_error">Aktualizace položky se nezdařila</string>
 
     <!-- #156 Private copy -->
-    <string name="private_copy_toolbar_label">CleverKeys: Soukromá kopie</string>
-    <string name="private_copy_toast">Soukromě zkopírováno do CleverKeys</string>
+    <string name="private_copy_toolbar_label">Ortix Tastiera: Soukromá kopie</string>
+    <string name="private_copy_toast">Soukromě zkopírováno do Ortix Tastiera</string>
     <string name="private_copy_expose_dialog_title">Zkopírovat do systémové schránky?</string>
     <string name="private_copy_expose_dialog_message">Tato položka byla zkopírována soukromě. Jejím zkopírováním do systémové schránky se text zpřístupní aplikaci v popředí a dalším správcům schránky. Přesto zkopírovat?</string>
     <string name="private_copy_expose_dialog_confirm">Přesto zkopírovat</string>
@@ -117,7 +117,7 @@
     <string name="clipboard_filter_private_only_hint">Zobrazit pouze soukromě zkopírované položky (🔒)</string>
 
     <!-- Settings Activity (Material 3) -->
-    <string name="settings_title">⚙️ Nastavení CleverKeys</string>
+    <string name="settings_title">⚙️ Nastavení Ortix Tastiera</string>
     <string name="settings_description">Nakonfigurujte nastavení klávesnice pro optimální zážitek z psaní.</string>
 
     <!-- Swipe Typing Section -->
@@ -321,7 +321,7 @@
     <string name="short_swipe_reset_all_undo">Zpět</string>
     <string name="short_swipe_tap_hint">Klepnutím na libovolnou klávesu níže přizpůsobíte její gesta krátkého tahu</string>
     <string name="short_swipe_instruction_title">Klepnutím na libovolnou klávesu ji přizpůsobíte</string>
-    <string name="short_swipe_instruction_body">Klávesnice níže je vaše skutečná klávesnice CleverKeys.\nKlepnutím na klávesu přidáte akce krátkého tahu.</string>
+    <string name="short_swipe_instruction_body">Klávesnice níže je vaše skutečná klávesnice Ortix Tastiera.\nKlepnutím na klávesu přidáte akce krátkého tahu.</string>
     <string name="theme_settings_title">Motivy klávesnice</string>
     <string name="theme_restart_keyboard">Restartovat klávesnici</string>
     <string name="theme_create">Vytvořit motiv</string>
@@ -376,8 +376,6 @@
     <string name="activities_layout_desc">QWERTY, Dvorak, Colemak &amp; další</string>
     <string name="activities_calibration_title">Kalibrace krátkého tahu</string>
     <string name="activities_calibration_desc">Procvičte a dolaďte citlivost gest</string>
-    <string name="activities_whats_new_title">Co je nového</string>
-    <string name="activities_whats_new_desc">Zobrazit nejnovější funkce a seznam změn</string>
     <string name="test_keyboard_section_title">⌨️ Testovat klávesnici</string>
     <string name="test_keyboard_hint">Pište zde pro otestování klávesnice…</string>
     <!-- New strings added 2026-07-20 -->
@@ -405,7 +403,7 @@
     <string name="accessibility_swipe_complete_title">Tah dokončen</string>
     <string name="accessibility_swipe_complete_desc">Vibrovat po dokončení tahového gesta</string>
     <string name="advanced_ime_prompt_title">Připomenutí výchozí klávesnice</string>
-    <string name="advanced_ime_prompt_desc">Jednou za spuštění zařízení připomenout nastavení CleverKeys jako výchozí klávesnice. Vypněte, aby se aplikace už nikdy neptala.</string>
+    <string name="advanced_ime_prompt_desc">Jednou za spuštění zařízení připomenout nastavení Ortix Tastiera jako výchozí klávesnice. Vypněte, aby se aplikace už nikdy neptala.</string>
     <string name="advanced_swipe_debug_log_title">Protokol ladění tahů</string>
     <string name="advanced_swipe_debug_log_desc">Analýza pipeline v reálném čase pro tahová gesta (vyžaduje logcat)</string>
     <string name="advanced_detailed_logging_title">Podrobné protokolování</string>
@@ -455,11 +453,11 @@
     <string name="appearance_look_show_hints_title">Zobrazit nápovědy gest u známých vzhledů</string>
     <string name="appearance_look_show_hints_desc">Vzhledy ve stylu iOS, Gboard, SwiftKey a Samsung skrývají rohové nápovědy jako tyto klávesnice; zapnutím se zobrazí všechny. Gesta fungují v obou případech.</string>
     <string name="appearance_look_key_preview_title">Náhled stisknuté klávesy</string>
-    <string name="appearance_look_key_preview_desc">Vzhled CleverKeys a vzhledy ve stylu iOS, Gboard, SwiftKey a Samsung zobrazují stisknutý znak v bublině nad klávesou.</string>
+    <string name="appearance_look_key_preview_desc">Vzhled Ortix Tastiera a vzhledy ve stylu iOS, Gboard, SwiftKey a Samsung zobrazují stisknutý znak v bublině nad klávesou.</string>
     <string name="appearance_look_space_language_title">Název jazyka na mezerníku</string>
     <string name="appearance_look_space_language_desc">Vzhled Samsung zobrazuje na mezerníku aktuální jazyk, stejně jako klávesnice Samsung.</string>
     <string name="appearance_look_backdrop_motion_title">Animované scény</string>
-    <string name="appearance_look_backdrop_motion_desc">Motivy Scény (CleverKeys Aurora, Louka, Potok, Oblázky, Les, Sníh, Pláž) se jemně pohybují: polární záře a voda plynou, tráva a listí se vlní, padá sníh a déšť. Při psaní se pozastaví a po 20 sekundách bez psaní se zastaví; v úsporném režimu, při přehřátí telefonu nebo slabé baterii zůstávají v klidu. Během pohybu spotřebují o něco více baterie. Android 10 nebo novější.</string>
+    <string name="appearance_look_backdrop_motion_desc">Motivy Scény (Ortix Tastiera Aurora, Louka, Potok, Oblázky, Les, Sníh, Pláž) se jemně pohybují: polární záře a voda plynou, tráva a listí se vlní, padá sníh a déšť. Při psaní se pozastaví a po 20 sekundách bez psaní se zastaví; v úsporném režimu, při přehřátí telefonu nebo slabé baterii zůstávají v klidu. Během pohybu spotřebují o něco více baterie. Android 10 nebo novější.</string>
     <string name="appearance_look_motion_speed_title">Rychlost scén</string>
     <string name="appearance_look_motion_speed_desc">Jak rychle se scény pohybují</string>
     <string name="appearance_look_motion_intensity_title">Síla pohybu scén</string>
@@ -547,11 +545,11 @@
     <string name="clipboard_reorder_unavailable">Pro změnu pořadí zrušte hledání a filtry</string>
     <string name="clipboard_reorder_moved">Přesunuto na pozici %1$d z %2$d</string>
     <string name="clipboard_private_copy_other_apps_title">Soukromé kopírování v jiných aplikacích</string>
-    <string name="clipboard_private_copy_other_apps_desc">Přidat \"Soukromá kopie\" do nabídek výběru textu jiných aplikací. Zkopíruje vybraný text pouze do CleverKeys — nikdy do systémové schránky. Povolením přidáte položku aplikace, kterou mohou vidět jiné aplikace.</string>
+    <string name="clipboard_private_copy_other_apps_desc">Přidat \"Soukromá kopie\" do nabídek výběru textu jiných aplikací. Zkopíruje vybraný text pouze do Ortix Tastiera — nikdy do systémové schránky. Povolením přidáte položku aplikace, kterou mohou vidět jiné aplikace.</string>
     <string name="clipboard_sanitize_links_title">Odstranit parametry sledování</string>
     <string name="clipboard_sanitize_links_desc">Odstraňovat utm_*, fbclid atd. z kopírovaných URL. Využívá ClearURLs.</string>
     <string name="clipboard_sanitize_system_title">Čistit také systémovou schránku</string>
-    <string name="clipboard_sanitize_system_desc">Pokud je zkopírovaná URL vyčištěna, přepsat i systémovou schránku, aby se v jakékoli aplikaci vkládala vyčištěná URL — nejen z panelu CleverKeys.</string>
+    <string name="clipboard_sanitize_system_desc">Pokud je zkopírovaná URL vyčištěna, přepsat i systémovou schránku, aby se v jakékoli aplikaci vkládala vyčištěná URL — nejen z panelu Ortix Tastiera.</string>
     <string name="clipboard_embed_enrich_title">Obohatit náhledy odkazů pro sdílení</string>
     <string name="clipboard_embed_enrich_desc">Přepisovat x.com → fxtwitter.com, reddit.com → rxddit.com atd.</string>
     <string name="clipboard_custom_rules_title">Použít vlastní pravidla</string>
@@ -902,7 +900,7 @@
     <string name="gif_remove_all_body">Smaže všechny importované balíčky GIF, miniatury i databázi. Nelze vrátit zpět.</string>
     <string name="gif_remove_all_confirm">Odstranit vše</string>
     <string name="gif_remove_pack_body">Smaže všechny GIFy z tohoto balíčku a uvolní úložiště.</string>
-    <string name="privacy_section_intro">CleverKeys funguje plně offline — žádná data nikdy neopustí vaše zařízení. Tato volitelná nastavení ukládají data místně, abyste si je mohli prohlédnout, exportovat nebo smazat; exportovaná data o tazích lze použít k trénování modelů jinde.</string>
+    <string name="privacy_section_intro">Ortix Tastiera funguje plně offline — žádná data nikdy neopustí vaše zařízení. Tato volitelná nastavení ukládají data místně, abyste si je mohli prohlédnout, exportovat nebo smazat; exportovaná data o tazích lze použít k trénování modelů jinde.</string>
     <string name="privacy_on_device_learning_header">Učení v zařízení</string>
     <string name="privacy_forget_learned_title">Zapomenout i naučená data?</string>
     <string name="privacy_forget_learned_body">Učení je nyní vypnuté — nic nového se nezaznamenává. Chcete smazat i vše, co už je naučené (vzory frází, používání slov, historii výběru návrhů a opravy tahů)? Nelze vrátit zpět.</string>
@@ -947,7 +945,7 @@
     <string name="help_open_wiki">Otevřít celou wiki</string>
     <string name="help_third_party_data">Data třetích stran: seznamy slov pocházejí z wordfreq (CC BY-SA 4.0), OpenSubtitles přes FrequencyWords (CC BY-SA 4.0), AOSP LatinIME (Apache-2.0) a Swwiki (CC BY-SA 3.0); kontext slov v angličtině, němčině, francouzštině, italštině, portugalštině a švédštině pochází z Leipzig Corpora Collection (CC BY 4.0) a Tatoeba (CC BY 2.0 FR). Úplné uvedení autorství je v souboru NOTICE zdrojového kódu.</string>
     <string name="licenses_title">Licence open source</string>
-    <string name="licenses_intro">CleverKeys je svobodný software pod licencí GNU General Public License v3.0. Obsahuje komponenty a data třetích stran uvedené níže; za oznámeními následuje úplné znění všech licencí, které používají.</string>
+    <string name="licenses_intro">Ortix Tastiera je svobodný software pod licencí GNU General Public License v3.0. Obsahuje komponenty a data třetích stran uvedené níže; za oznámeními následuje úplné znění všech licencí, které používají.</string>
     <string name="licenses_notices_header">Oznámení</string>
     <string name="licenses_texts_header">Znění licencí</string>
     <string name="licenses_text_missing">Tento text v balíčku aplikace chybí.</string>
@@ -1179,7 +1177,7 @@
     <string name="calibration_touch_here">👆 Dotkněte se zde</string>
     <string name="calibration_min_readout">Min: %1$d%%</string>
     <string name="calibration_max_readout">Max: %1$d%%</string>
-    <string name="launcher_logo_desc">Logo CleverKeys</string>
+    <string name="launcher_logo_desc">Logo Ortix Tastiera</string>
     <string name="launcher_tagline">Soukromí, síla a kontrola — s mozkem.</string>
     <string name="launcher_step_enable">Povolit klávesnici</string>
     <string name="launcher_step_select">Vybrat klávesnici</string>
@@ -1396,11 +1394,11 @@
     <string name="clipboard_entry_duration_desc_default">Jak dlouho položky zůstanou před automatickým smazáním (-1 = nikdy)</string>
     <string name="clipboard_entry_duration_never">Nikdy nevyprší</string>
     <string name="clipboard_private_copy_header">🔒 Soukromá kopie</string>
-    <string name="clipboard_private_copy_in_app_note">V aplikaci: akci úprav „Soukromá kopie“ lze přiřadit krátkému tahu nebo extra klávese (Přizpůsobení krátkého tahu). Uloží aktuální výběr do soukromé schránky CleverKeys, aniž by se dotkla systémové schránky. Soukromé položky mají odznak 🔒; export takové položky do systémové schránky se vždy nejprve zeptá a nešifrované zálohy je vynechávají (šifrované zálohy je obsahují).</string>
+    <string name="clipboard_private_copy_in_app_note">V aplikaci: akci úprav „Soukromá kopie“ lze přiřadit krátkému tahu nebo extra klávese (Přizpůsobení krátkého tahu). Uloží aktuální výběr do soukromé schránky Ortix Tastiera, aniž by se dotkla systémové schránky. Soukromé položky mají odznak 🔒; export takové položky do systémové schránky se vždy nejprve zeptá a nešifrované zálohy je vynechávají (šifrované zálohy je obsahují).</string>
     <string name="clipboard_url_handling_header">Zpracování URL</string>
     <string name="clipboard_custom_rules_browse">Vybrat soubor custom.substitutions.json</string>
     <string name="clipboard_custom_rules_replace">Nahradit vlastní pravidla</string>
-    <string name="clipboard_url_handling_note">Poznámka: čištění proběhne, když CleverKeys ukládá položku do své historie, takže vložení z panelu CleverKeys jsou vždy vyčištěná. Se zapnutou volbou „Čistit také systémovou schránku“ se vyčištěnou URL přepíše i systémová schránka Androidu, takže vyčištěná jsou i vložení v jiných aplikacích (podle možností — jen dokud má klávesnice přístup ke schránce). Při vypnuté volbě vidí jiné aplikace stále původní URL.</string>
+    <string name="clipboard_url_handling_note">Poznámka: čištění proběhne, když Ortix Tastiera ukládá položku do své historie, takže vložení z panelu Ortix Tastiera jsou vždy vyčištěná. Se zapnutou volbou „Čistit také systémovou schránku“ se vyčištěnou URL přepíše i systémová schránka Androidu, takže vyčištěná jsou i vložení v jiných aplikacích (podle možností — jen dokud má klávesnice přístup ke schránce). Při vypnuté volbě vidí jiné aplikace stále původní URL.</string>
     <string name="input_context_source_both">Vestavěné + naučené</string>
     <string name="input_context_source_learned_only">Pouze naučené</string>
     <string name="input_context_source_static_only">Pouze vestavěné</string>
@@ -1510,7 +1508,7 @@
     <string name="backup_section_label_learned_data">naučená jazyková data</string>
     <string name="backup_result_oversized_excluded">• Položky schránky příliš velké ke čtení, nejsou v této záloze: %1$d</string>
     <string name="backup_result_source_oversized">• Položky schránky, které tato záloha vynechala jako příliš velké ke čtení: %1$d</string>
-    <string name="backup_headless_private_target_refused">Odmítnuto: toto umístění je v soukromém úložišti CleverKeys. Použijte sdílenou složku, například /sdcard/Download.</string>
+    <string name="backup_headless_private_target_refused">Odmítnuto: toto umístění je v soukromém úložišti Ortix Tastiera. Použijte sdílenou složku, například /sdcard/Download.</string>
     <string name="backup_result_full_clipboard_imported">• Importované položky schránky: %1$d</string>
     <string name="backup_result_full_clipboard_skipped">• Přeskočené položky schránky: %1$d (duplikáty)</string>
     <string name="backup_result_media_restored">• Obnovené mediální soubory: %1$d</string>
@@ -1530,7 +1528,7 @@
     <string name="clipboard_backup_import_completed">Import schránky dokončen.</string>
     <string name="clipboard_backup_import_merge_note">Importované položky se sloučí se stávající historií bez přepsání.</string>
     <string name="clipboard_backup_import_failed_title">Import schránky se nezdařil</string>
-    <string name="clipboard_backup_import_failed">Historii schránky se nepodařilo importovat:\n\n%1$s\n\nUjistěte se, že soubor je platnou zálohou schránky CleverKeys.</string>
+    <string name="clipboard_backup_import_failed">Historii schránky se nepodařilo importovat:\n\n%1$s\n\nUjistěte se, že soubor je platnou zálohou schránky Ortix Tastiera.</string>
     <string name="clipboard_backup_zip_export_success_title">Úplný export schránky proběhl úspěšně</string>
     <string name="clipboard_backup_zip_saved">Záloha schránky včetně médií uložena.</string>
     <string name="clipboard_backup_zip_restore_hint">Pomocí Importovat ZIP obnovíte všechny položky včetně obrázků, videí a dalších médií.</string>
@@ -1540,7 +1538,7 @@
     <string name="clipboard_backup_zip_import_completed">Úplný import schránky dokončen.</string>
     <string name="clipboard_backup_zip_media_restored_note">Všechny mediální soubory a miniatury byly obnoveny.</string>
     <string name="clipboard_backup_zip_import_failed_title">Import schránky ze ZIP se nezdařil</string>
-    <string name="clipboard_backup_zip_import_failed">ZIP schránky se nepodařilo importovat:\n\n%1$s\n\nUjistěte se, že soubor je platnou zálohou schránky CleverKeys ve formátu ZIP.</string>
+    <string name="clipboard_backup_zip_import_failed">ZIP schránky se nepodařilo importovat:\n\n%1$s\n\nUjistěte se, že soubor je platnou zálohou schránky Ortix Tastiera ve formátu ZIP.</string>
     <string name="dictionary_backup_export_success_title">Export slovníku proběhl úspěšně</string>
     <string name="dictionary_backup_export_disabled_words">Zakázaná slova: %1$d</string>
     <string name="dictionary_backup_export_failed_title">Export slovníku se nezdařil</string>
@@ -1556,9 +1554,9 @@
     <string name="gif_replace_dialog_body">„%1$s“ je již nainstalován. Nahradit jej vybraným souborem? (Opětovný import znovu sestaveného balíčku aktualizuje jeho GIFy.)</string>
     <string name="gif_replace_dialog_confirm">Nahradit</string>
     <string name="pack_share_confirm_title">Importovat tento balíček?</string>
-    <string name="pack_share_confirm_body_language">Jiná aplikace poslala do CleverKeys jazykový balíček: %1$s. Importujte ho jen tehdy, pokud důvěřujete jeho zdroji.</string>
-    <string name="pack_share_confirm_body_voice">Jiná aplikace poslala do CleverKeys hlasový balíček: %1$s. Importujte ho jen tehdy, pokud důvěřujete jeho zdroji.</string>
-    <string name="pack_share_confirm_body_gif">Jiná aplikace poslala do CleverKeys balíček GIF: %1$s. Importujte ho jen tehdy, pokud důvěřujete jeho zdroji.</string>
+    <string name="pack_share_confirm_body_language">Jiná aplikace poslala do Ortix Tastiera jazykový balíček: %1$s. Importujte ho jen tehdy, pokud důvěřujete jeho zdroji.</string>
+    <string name="pack_share_confirm_body_voice">Jiná aplikace poslala do Ortix Tastiera hlasový balíček: %1$s. Importujte ho jen tehdy, pokud důvěřujete jeho zdroji.</string>
+    <string name="pack_share_confirm_body_gif">Jiná aplikace poslala do Ortix Tastiera balíček GIF: %1$s. Importujte ho jen tehdy, pokud důvěřujete jeho zdroji.</string>
     <string name="pack_share_confirm_replaces">Nahradí nainstalovaný balíček %1$s.</string>
     <string name="pack_share_confirm_import">Importovat</string>
     <string name="gif_toast_pack_removed">Balíček GIF odebrán</string>
@@ -1741,7 +1739,7 @@
     </plurals>
 
     <!-- 2026-09-29 hardcoded-UI sweep (activities): launcher, dictionary, layouts, short swipes, themes, playground, manifest labels (reviewer=model) -->
-    <string name="launcher_step_enable_desc">Zapněte CleverKeys v nastavení systému</string>
+    <string name="launcher_step_enable_desc">Zapněte Ortix Tastiera v nastavení systému</string>
     <string name="launcher_step_select_desc">Přepněte výchozí metodu zadávání</string>
     <string name="launcher_step_calibrate_desc">Nastavte až 8 akcí podkláves pro každou klávesu</string>
     <string name="dict_tab_active">Aktivní</string>
@@ -1816,9 +1814,9 @@
     <string name="calibration_legend_short_range">Min – Max</string>
     <string name="calibration_legend_long_range">&gt; Max</string>
     <string name="calibration_percent_value">%1$d %%</string>
-    <string name="theme_builtin_cleverkeysdark_name">CleverKeys Tmavý</string>
+    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera Tmavý</string>
     <string name="theme_builtin_cleverkeysdark_desc">Sytě fialová se stříbrnými akcenty</string>
-    <string name="theme_builtin_cleverkeyslight_name">CleverKeys Světlý</string>
+    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera Světlý</string>
     <string name="theme_builtin_cleverkeyslight_desc">Stříbrné klávesy s fialovými akcenty</string>
     <string name="theme_builtin_dark_name">Tmavý</string>
     <string name="theme_builtin_dark_desc">Klasický tmavý motiv s modrými akcenty</string>
@@ -1855,7 +1853,7 @@
     <string name="theme_section_looks">Známé vzhledy</string>
     <string name="theme_looks_desc">Barvy a tvary kláves známých klávesnic telefonů; světlý nebo tmavý režim podle systému. Bez spojení se společnostmi Apple, Google, Microsoft a Samsung.</string>
     <string name="theme_section_scenes">Scény</string>
-    <string name="theme_scenes_desc">Klávesy CleverKeys nad malovanou scénou, která jimi prosvítá. Jemně se pohybuje; vypnete to ve Vzhled → Animované scény.</string>
+    <string name="theme_scenes_desc">Klávesy Ortix Tastiera nad malovanou scénou, která jimi prosvítá. Jemně se pohybuje; vypnete to ve Vzhled → Animované scény.</string>
     <string name="theme_look_aurora_desc">Polární záře a třpytivé hvězdy za klávesami kreslenými jen obrysem</string>
     <string name="theme_look_meadow_name">Louka</string>
     <string name="theme_look_meadow_desc">Slunná louka ve zlaté hodině: vlnící se tráva, luční květy a vznášející se pyl</string>
@@ -1878,7 +1876,7 @@
     <string name="theme_toast_applying">Použije se motiv: %1$s</string>
     <string name="theme_default_custom_name">Můj motiv</string>
     <string name="theme_save_failed">Motiv se nepodařilo uložit. Vaše změny zůstávají otevřené.</string>
-    <string name="theme_limit_reached">Máte nejvyšší počet vlastních motivů, který CleverKeys uchovává. Chcete-li uložit nový motiv, jeden smažte.</string>
+    <string name="theme_limit_reached">Máte nejvyšší počet vlastních motivů, který Ortix Tastiera uchovává. Chcete-li uložit nový motiv, jeden smažte.</string>
     <string name="swipe_debug_session_intro">=== Relace testovacího hřiště tahů zahájena ===\nTáhněte v textovém poli výše. Každý tah zobrazí pořadí kandidátů\na zaznamená se (body + geometrie kláves + pořadí + potvrzené slovo).</string>
     <string name="swipe_debug_log_cleared_banner">Protokoly vymazány. Čeká se na vstup tahem...</string>
     <string name="swipe_debug_toast_logs_cleared">Protokoly vymazány</string>
@@ -1893,7 +1891,7 @@
     <string name="swipe_debug_clear_traces_playground">Pouze hřiště</string>
     <string name="swipe_debug_clear_traces_all">Všechna data tahů</string>
     <string name="swipe_debug_clear_traces_message">Smazat zaznamenané tahy z tohoto zařízení?\n\n„%1$s“ odstraní tahy zaznamenané na této obrazovce; „%2$s“ odstraní i tahy z globální sbírky pro ML.</string>
-    <string name="manifest_ime_service_label">Klávesnice CleverKeys</string>
+    <string name="manifest_ime_service_label">Klávesnice Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Záloha &amp; obnovení</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">Vymazán %1$d záznam</item>
@@ -1930,9 +1928,9 @@
     <string name="short_swipe_intent_no_app">Nenalezena žádná aplikace pro: %1$s</string>
     <string name="short_swipe_intent_app_not_found">Aplikace pro intent nebyla nalezena</string>
     <string name="short_swipe_intent_permission_denied">Oprávnění pro intent bylo odepřeno</string>
-    <string name="short_swipe_intent_termux_refused">Termux to odmítl: CleverKeys nemá oprávnění RUN_COMMAND aplikace Termux</string>
+    <string name="short_swipe_intent_termux_refused">Termux to odmítl: Ortix Tastiera nemá oprávnění RUN_COMMAND aplikace Termux</string>
     <string name="short_swipe_intent_missing_target">Intent musí mít akci nebo název balíčku</string>
-    <string name="short_swipe_intent_own_app">Intent nemůže otevřít samotný CleverKeys ani jeho interní akce. Přiřaďte místo něj odpovídající příkaz.</string>
+    <string name="short_swipe_intent_own_app">Intent nemůže otevřít samotný Ortix Tastiera ani jeho interní akce. Přiřaďte místo něj odpovídající příkaz.</string>
     <string name="short_swipe_intent_uri_no_scheme">Neplatné URI (chybí schéma): %1$s</string>
     <string name="short_swipe_pinned_read_failed">Připnutou položku se nepodařilo přečíst</string>
     <string name="intent_preset_open_browser">Otevřít prohlížeč</string>
@@ -2122,11 +2120,11 @@
     </plurals>
     <!-- 2026-09-30 i18n: typed import/export/backup failure reasons and settings-import skip kinds (reviewer=model) -->
     <string name="io_error_file_not_found">Soubor se nepodařilo najít ani otevřít.</string>
-    <string name="io_error_permission_denied">CleverKeys nemá oprávnění k přístupu k tomuto souboru.</string>
+    <string name="io_error_permission_denied">Ortix Tastiera nemá oprávnění k přístupu k tomuto souboru.</string>
     <string name="io_error_invalid_format">Soubor nemá očekávaný formát, nebo je poškozený.</string>
-    <string name="io_error_newer_version">Soubor vytvořila novější verze CleverKeys. Aktualizujte aplikaci a zkuste to znovu.</string>
+    <string name="io_error_newer_version">Soubor vytvořila novější verze Ortix Tastiera. Aktualizujte aplikaci a zkuste to znovu.</string>
     <string name="io_error_out_of_space">Nedostatek místa v úložišti.</string>
-    <string name="io_error_too_large">Soubor je větší, než může CleverKeys bezpečně importovat.</string>
+    <string name="io_error_too_large">Soubor je větší, než může Ortix Tastiera bezpečně importovat.</string>
     <string name="io_error_wrong_password_or_corrupt">Nesprávné heslo zálohy, nebo je soubor poškozený či pozměněný.</string>
     <string name="io_error_no_backup_password">Tato záloha je šifrovaná a není k dispozici žádné heslo zálohy.</string>
     <string name="io_error_backup_password_unreadable">Uložené heslo zálohy už na tomto zařízení nelze přečíst. Nastavte ho znovu v Nastavení → Záloha &amp; obnovení.</string>
@@ -2173,7 +2171,7 @@
     <string name="cmd_copy">Kopírovat</string>
     <string name="cmd_copy_desc">Kopírovat vybraný text do schránky</string>
     <string name="cmd_copy_private">Soukromá kopie</string>
-    <string name="cmd_copy_private_desc">Kopírovat výběr jen do CleverKeys — nikdy do systémové schránky</string>
+    <string name="cmd_copy_private_desc">Kopírovat výběr jen do Ortix Tastiera — nikdy do systémové schránky</string>
     <string name="cmd_paste">Vložit</string>
     <string name="cmd_paste_desc">Vložit ze schránky</string>
     <string name="cmd_cut">Vyjmout</string>
@@ -2851,7 +2849,7 @@
     <string name="key_descr_voice_input">Hlasové zadávání</string>
     <string name="voice_status_loading">Načítání hlasového modelu…</string>
     <string name="voice_status_listening">Poslouchám…</string>
-    <string name="voice_chooser_builtin">Hlasové zadávání CleverKeys (offline)</string>
+    <string name="voice_chooser_builtin">Hlasové zadávání Ortix Tastiera (offline)</string>
     <string name="bar_quote_open">„</string>
     <string name="bar_quote_close">“</string>
     <string name="voice_stop_descr">Ukončit hlasové zadávání a ponechat text</string>
@@ -2863,7 +2861,7 @@
     <string name="voice_msg_need_pack">Není nainstalován žádný hlasový balíček. Importujte ho v Nastavení → Hlasové zadávání.</string>
     <string name="voice_msg_tap_again">Dalším klepnutím na klávesu otevřete nastavení.</string>
     <string name="voice_msg_permission">Hlasové zadávání potřebuje přístup k mikrofonu.</string>
-    <string name="voice_msg_blocked">Přístup k mikrofonu je zablokován. Povolte ho pro CleverKeys v nastavení systému.</string>
+    <string name="voice_msg_blocked">Přístup k mikrofonu je zablokován. Povolte ho pro Ortix Tastiera v nastavení systému.</string>
     <string name="voice_msg_password">Hlasové zadávání není v polích pro hesla k dispozici.</string>
     <string name="voice_msg_mic_unavailable">Mikrofon teď není k dispozici.</string>
     <string name="voice_msg_engine_error">Hlasové zadávání se zastavilo: řečový model selhal.</string>
@@ -2888,16 +2886,16 @@
     <string name="voice_pack_remove_title">Odebrat %1$s?</string>
     <string name="voice_pack_remove_body">Soubory balíčku budou ze zařízení odstraněny. Hlasové zadávání potřebuje hlasový balíček. Tento lze později znovu importovat.</string>
     <string name="voice_pack_busy">Ještě probíhá jiný import nebo odebrání hlasového balíčku. Zkuste to znovu, až skončí.</string>
-    <string name="voice_pack_unsupported">%1$s vyžaduje novější verzi CleverKeys a nelze ho použít.</string>
-    <string name="voice_permission_blocked_desc">Přístup k mikrofonu je pro CleverKeys zablokován. Chcete-li používat hlasové zadávání, povolte ho v nastavení systému.</string>
+    <string name="voice_pack_unsupported">%1$s vyžaduje novější verzi Ortix Tastiera a nelze ho použít.</string>
+    <string name="voice_permission_blocked_desc">Přístup k mikrofonu je pro Ortix Tastiera zablokován. Chcete-li používat hlasové zadávání, povolte ho v nastavení systému.</string>
     <string name="voice_open_app_settings">Otevřít nastavení aplikace</string>
     <string name="voice_permission_blocked_title">Přístup k mikrofonu je zablokován</string>
-    <string name="voice_permission_blocked_steps">Android už pro CleverKeys nezobrazuje žádost o mikrofon. V Informacích o aplikaci otevřete Oprávnění → Mikrofon a zvolte Povolit. Hlasové zadávání se zapne, až se vrátíte.</string>
+    <string name="voice_permission_blocked_steps">Android už pro Ortix Tastiera nezobrazuje žádost o mikrofon. V Informacích o aplikaci otevřete Oprávnění → Mikrofon a zvolte Povolit. Hlasové zadávání se zapne, až se vrátíte.</string>
     <string name="voice_pack_error_not_voice_pack">Tento soubor není hlasový balíček.</string>
     <string name="voice_pack_error_invalid_manifest">Manifest hlasového balíčku je poškozený nebo neplatný.</string>
     <string name="voice_pack_error_invalid_id">Hlasový balíček uvádí neplatné ID: %1$s</string>
     <string name="voice_pack_error_sample_rate">Hlasový balíček nahrává se vzorkovací frekvencí %1$d Hz; podporována je jen frekvence 16000 Hz.</string>
-    <string name="voice_pack_error_needs_newer_app">Tento hlasový balíček vyžaduje novější verzi CleverKeys.</string>
+    <string name="voice_pack_error_needs_newer_app">Tento hlasový balíček vyžaduje novější verzi Ortix Tastiera.</string>
     <string name="voice_pack_error_too_many_entries">Hlasový balíček obsahuje více než %1$d souborů.</string>
     <string name="settings_support_title">Podpořte CleverKeys</string>
     <string name="settings_support_body">CleverKeys je zdarma, open source, bez reklam a s důrazem na soukromí. Pomozte podpořit další vývoj.</string>

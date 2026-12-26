@@ -31,7 +31,7 @@
   <!-- For Android 11+ (API 30+), use scoped storage via MediaStore or SAF (Storage Access Framework) -->
   <!-- No explicit permission needed for app-specific directories (getExternalFilesDir()) -->
 
-  <application android:label="@string/app_name" android:allowBackup="true" android:fullBackupContent="@xml/backup_rules" android:dataExtractionRules="@xml/data_extraction_rules" android:icon="@mipmap/ic_launcher" android:hardwareAccelerated="true" android:supportsRtl="true">
+  <application android:label="@string/app_name" android:allowBackup="false" android:fullBackupContent="@xml/backup_rules" android:dataExtractionRules="@xml/data_extraction_rules" android:icon="@mipmap/ic_launcher" android:hardwareAccelerated="true" android:supportsRtl="true">
     <!-- CleverKeys Keyboard Service -->
     <!-- FIX: Removed applicationIdSuffix ".debug" from build.gradle to fix keyboard crash -->
     <service android:name="tribixbite.cleverkeys.CleverKeysService"
@@ -114,6 +114,9 @@
 
     <activity android:name="tribixbite.cleverkeys.LayoutManagerActivity" android:label="@string/layout_manager_title" android:theme="@style/settingsTheme" android:exported="false" android:directBootAware="false" tools:targetApi="24"/>
 
+    <!-- Cartella condivisa, conflitti e copie di sicurezza (docs/progetto.md). -->
+    <activity android:name="it.ortix.tastiera.sync.SyncActivity" android:label="@string/sync_titolo" android:theme="@style/settingsTheme" android:exported="false" android:directBootAware="false" android:windowSoftInputMode="adjustResize" tools:targetApi="24"/>
+
     <activity android:name="tribixbite.cleverkeys.ThemeSettingsActivity" android:label="@string/theme_settings_title" android:theme="@style/settingsTheme" android:exported="false" android:directBootAware="false" tools:targetApi="24"/>
 
     <activity android:name="tribixbite.cleverkeys.ExtraKeysConfigActivity" android:label="@string/extra_keys_title" android:theme="@style/settingsTheme" android:exported="false" android:directBootAware="false" tools:targetApi="24"/>
@@ -135,6 +138,16 @@
       <meta-data
           android:name="android.support.FILE_PROVIDER_PATHS"
           android:resource="@xml/gif_file_paths" />
+    </provider>
+
+    <!-- Ortix: EmojiCompat's automatic start asks the system's font provider (on most phones Google
+         Play Services) for an emoji font. Nothing here talks to it: emoji use the phone's own font. -->
+    <provider
+        android:name="androidx.startup.InitializationProvider"
+        android:authorities="${applicationId}.androidx-startup"
+        android:exported="false"
+        tools:node="merge">
+      <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" tools:node="remove" />
     </provider>
 
     <!-- Ghost activities removed (no source files); SwipeCalibrationActivity + the swipe-engine

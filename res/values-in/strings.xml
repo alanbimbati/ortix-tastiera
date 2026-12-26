@@ -30,7 +30,7 @@
     <string name="key_descr_change_method">Beralih keyboard</string>
     <string name="key_descr_voice_typing">Pengetikan suara</string>
     <string name="key_descr_copy">Salin</string>
-    <string name="key_descr_copy_private">Salinan pribadi (hanya ke dalam CleverKeys, bukan clipboard sistem)</string>
+    <string name="key_descr_copy_private">Salinan pribadi (hanya ke dalam Ortix Tastiera, bukan clipboard sistem)</string>
     <string name="key_descr_paste">Tempel</string>
     <string name="key_descr_cut">Potong</string>
     <string name="key_descr_selectAll">Pilih semua</string>
@@ -100,8 +100,8 @@
     <string name="clipboard_edit_error">Gagal memperbarui entri</string>
 
     <!-- #156 Private copy -->
-    <string name="private_copy_toolbar_label">CleverKeys: Salinan pribadi</string>
-    <string name="private_copy_toast">Disalin secara pribadi ke CleverKeys</string>
+    <string name="private_copy_toolbar_label">Ortix Tastiera: Salinan pribadi</string>
+    <string name="private_copy_toast">Disalin secara pribadi ke Ortix Tastiera</string>
     <string name="private_copy_expose_dialog_title">Salin ke clipboard sistem?</string>
     <string name="private_copy_expose_dialog_message">Entri ini disalin secara pribadi. Menyalinnya ke clipboard sistem akan memaparkan teks ke aplikasi latar depan dan pengelola clipboard lainnya. Tetap salin?</string>
     <string name="private_copy_expose_dialog_confirm">Tetap salin</string>
@@ -115,7 +115,7 @@
     <string name="clipboard_filter_private_only_hint">Hanya tampilkan entri yang disalin secara pribadi (🔒)</string>
 
     <!-- Settings Activity (Material 3) -->
-    <string name="settings_title">⚙️ Pengaturan CleverKeys</string>
+    <string name="settings_title">⚙️ Pengaturan Ortix Tastiera</string>
     <string name="settings_description">Konfigurasikan pengaturan keyboard Anda untuk pengalaman mengetik yang optimal.</string>
 
     <!-- Swipe Typing Section -->
@@ -317,7 +317,7 @@
     <string name="short_swipe_reset_all_undo">Urungkan</string>
     <string name="short_swipe_tap_hint">Ketuk tombol mana saja di bawah untuk menyesuaikan gestur geser pendeknya</string>
     <string name="short_swipe_instruction_title">Ketuk tombol apa saja untuk menyesuaikannya</string>
-    <string name="short_swipe_instruction_body">Keyboard di bawah ini adalah keyboard CleverKeys Anda yang sebenarnya.\nKetuk tombol untuk menambahkan aksi geser pendek padanya.</string>
+    <string name="short_swipe_instruction_body">Keyboard di bawah ini adalah keyboard Ortix Tastiera Anda yang sebenarnya.\nKetuk tombol untuk menambahkan aksi geser pendek padanya.</string>
 
     <!-- Pengaturan tema / Theme Settings -->
     <string name="theme_settings_title">Tema Keyboard</string>
@@ -378,8 +378,6 @@
     <string name="activities_layout_desc">QWERTY, Dvorak, Colemak &amp; lainnya</string>
     <string name="activities_calibration_title">Kalibrasi Geser Pendek</string>
     <string name="activities_calibration_desc">Berlatih dan sesuaikan sensitivitas gestur</string>
-    <string name="activities_whats_new_title">Yang Baru</string>
-    <string name="activities_whats_new_desc">Lihat fitur terbaru dan catatan perubahan</string>
 
     <!-- Uji keyboard / Test Keyboard -->
     <string name="test_keyboard_section_title">⌨️ Uji Keyboard</string>
@@ -410,7 +408,7 @@
     <string name="accessibility_swipe_complete_title">Geser Selesai</string>
     <string name="accessibility_swipe_complete_desc">Bergetar saat gestur geser selesai</string>
     <string name="advanced_ime_prompt_title">Pengingat keyboard default</string>
-    <string name="advanced_ime_prompt_desc">Ingatkan sekali per boot untuk menjadikan CleverKeys keyboard default. Matikan agar tidak pernah bertanya lagi.</string>
+    <string name="advanced_ime_prompt_desc">Ingatkan sekali per boot untuk menjadikan Ortix Tastiera keyboard default. Matikan agar tidak pernah bertanya lagi.</string>
     <string name="advanced_swipe_debug_log_title">Log Debug Geser</string>
     <string name="advanced_swipe_debug_log_desc">Analisis jalur real-time untuk gestur geser (membutuhkan logcat)</string>
     <string name="advanced_detailed_logging_title">Pencatatan Terperinci</string>
@@ -460,11 +458,11 @@
     <string name="appearance_look_show_hints_title">Tampilkan petunjuk gestur pada tampilan familier</string>
     <string name="appearance_look_show_hints_desc">Tampilan gaya iOS, Gboard, SwiftKey, dan Samsung menyembunyikan petunjuk sudut seperti keyboard tersebut; aktifkan untuk menampilkan semuanya. Gestur tetap berfungsi.</string>
     <string name="appearance_look_key_preview_title">Pratinjau tombol</string>
-    <string name="appearance_look_key_preview_desc">Tampilan CleverKeys dan tampilan bergaya iOS, Gboard, SwiftKey, dan Samsung menampilkan karakter yang ditekan dalam pop-up di atas tombol.</string>
+    <string name="appearance_look_key_preview_desc">Tampilan Ortix Tastiera dan tampilan bergaya iOS, Gboard, SwiftKey, dan Samsung menampilkan karakter yang ditekan dalam pop-up di atas tombol.</string>
     <string name="appearance_look_space_language_title">Nama bahasa di tombol spasi</string>
     <string name="appearance_look_space_language_desc">Tampilan Samsung menampilkan bahasa saat ini di tombol spasi, seperti Samsung Keyboard.</string>
     <string name="appearance_look_backdrop_motion_title">Adegan bergerak</string>
-    <string name="appearance_look_backdrop_motion_desc">Tema Adegan (CleverKeys Aurora, Padang rumput, Sungai kecil, Batu sungai, Hutan, Salju, Pantai) bergerak lembut: aurora dan air mengalir, rumput dan daun bergoyang, salju dan hujan turun. Berhenti sejenak saat Anda mengetik dan diam setelah 20 detik tanpa mengetik; tetap diam dalam mode hemat baterai, saat ponsel panas, atau saat baterai lemah. Memakai sedikit baterai tambahan selama bergerak. Android 10 atau lebih baru.</string>
+    <string name="appearance_look_backdrop_motion_desc">Tema Adegan (Ortix Tastiera Aurora, Padang rumput, Sungai kecil, Batu sungai, Hutan, Salju, Pantai) bergerak lembut: aurora dan air mengalir, rumput dan daun bergoyang, salju dan hujan turun. Berhenti sejenak saat Anda mengetik dan diam setelah 20 detik tanpa mengetik; tetap diam dalam mode hemat baterai, saat ponsel panas, atau saat baterai lemah. Memakai sedikit baterai tambahan selama bergerak. Android 10 atau lebih baru.</string>
     <string name="appearance_look_motion_speed_title">Kecepatan adegan</string>
     <string name="appearance_look_motion_speed_desc">Seberapa cepat adegan bergerak</string>
     <string name="appearance_look_motion_intensity_title">Intensitas gerak adegan</string>
@@ -552,11 +550,11 @@
     <string name="clipboard_reorder_unavailable">Hapus pencarian dan filter untuk mengurutkan ulang</string>
     <string name="clipboard_reorder_moved">Dipindahkan ke posisi %1$d dari %2$d</string>
     <string name="clipboard_private_copy_other_apps_title">Salinan pribadi di aplikasi lain</string>
-    <string name="clipboard_private_copy_other_apps_desc">Tambahkan \"Salinan pribadi\" ke menu pemilihan teks aplikasi lain. Menyalin teks yang dipilih hanya ke CleverKeys — bukan clipboard sistem. Mengaktifkan menambahkan entri aplikasi yang dapat dilihat aplikasi lain.</string>
+    <string name="clipboard_private_copy_other_apps_desc">Tambahkan \"Salinan pribadi\" ke menu pemilihan teks aplikasi lain. Menyalin teks yang dipilih hanya ke Ortix Tastiera — bukan clipboard sistem. Mengaktifkan menambahkan entri aplikasi yang dapat dilihat aplikasi lain.</string>
     <string name="clipboard_sanitize_links_title">Bersihkan parameter pelacakan</string>
     <string name="clipboard_sanitize_links_desc">Hapus utm_*, fbclid, dll. dari URL yang Anda salin. Didukung oleh ClearURLs.</string>
     <string name="clipboard_sanitize_system_title">Bersihkan juga clipboard sistem</string>
-    <string name="clipboard_sanitize_system_desc">Saat URL yang disalin dibersihkan, timpa juga clipboard sistem agar tempel di aplikasi mana pun sudah bersih — bukan hanya panel CleverKeys.</string>
+    <string name="clipboard_sanitize_system_desc">Saat URL yang disalin dibersihkan, timpa juga clipboard sistem agar tempel di aplikasi mana pun sudah bersih — bukan hanya panel Ortix Tastiera.</string>
     <string name="clipboard_embed_enrich_title">Perkaya embed untuk berbagi</string>
     <string name="clipboard_embed_enrich_desc">Tulis ulang x.com → fxtwitter.com, reddit.com → rxddit.com, dll.</string>
     <string name="clipboard_custom_rules_title">Gunakan aturan kustom</string>
@@ -908,7 +906,7 @@
     <string name="gif_remove_all_body">Ini akan menghapus semua paket GIF yang diimpor, gambar mini, dan basis data. Tindakan ini tidak dapat dibatalkan.</string>
     <string name="gif_remove_all_confirm">Hapus Semua</string>
     <string name="gif_remove_pack_body">Ini akan menghapus semua GIF dari paket ini dan mengosongkan ruang penyimpanan.</string>
-    <string name="privacy_section_intro">CleverKeys sepenuhnya luring — tidak ada data yang pernah meninggalkan perangkat Anda. Pengaturan opsional ini menyimpan data secara lokal agar Anda dapat meninjau, mengekspor, atau menghapusnya; data geser yang diekspor dapat dipakai untuk melatih model di tempat lain.</string>
+    <string name="privacy_section_intro">Ortix Tastiera sepenuhnya luring — tidak ada data yang pernah meninggalkan perangkat Anda. Pengaturan opsional ini menyimpan data secara lokal agar Anda dapat meninjau, mengekspor, atau menghapusnya; data geser yang diekspor dapat dipakai untuk melatih model di tempat lain.</string>
     <string name="privacy_on_device_learning_header">Pembelajaran di Perangkat</string>
     <string name="privacy_forget_learned_title">Lupakan juga data yang dipelajari?</string>
     <string name="privacy_forget_learned_body">Pembelajaran kini nonaktif — tidak ada hal baru yang akan dicatat. Apakah Anda juga ingin menghapus semua yang sudah dipelajari (pola frasa, penggunaan kata, riwayat pemilihan saran, dan koreksi geser)? Tindakan ini tidak dapat dibatalkan.</string>
@@ -953,7 +951,7 @@
     <string name="help_open_wiki">Buka Wiki Lengkap</string>
     <string name="help_third_party_data">Data pihak ketiga: daftar kata berasal dari wordfreq (CC BY-SA 4.0), OpenSubtitles melalui FrequencyWords (CC BY-SA 4.0), AOSP LatinIME (Apache-2.0), dan Swwiki (CC BY-SA 3.0); konteks kata bahasa Inggris, Jerman, Prancis, Italia, Portugis, dan Swedia berasal dari Leipzig Corpora Collection (CC BY 4.0) dan Tatoeba (CC BY 2.0 FR). Atribusi lengkap ada di file NOTICE pada kode sumber.</string>
     <string name="licenses_title">Lisensi sumber terbuka</string>
-    <string name="licenses_intro">CleverKeys adalah perangkat lunak bebas di bawah GNU General Public License v3.0. Aplikasi ini menyertakan komponen dan data pihak ketiga yang tercantum di bawah; teks lengkap setiap lisensi yang digunakan menyusul setelah pemberitahuan.</string>
+    <string name="licenses_intro">Ortix Tastiera adalah perangkat lunak bebas di bawah GNU General Public License v3.0. Aplikasi ini menyertakan komponen dan data pihak ketiga yang tercantum di bawah; teks lengkap setiap lisensi yang digunakan menyusul setelah pemberitahuan.</string>
     <string name="licenses_notices_header">Pemberitahuan</string>
     <string name="licenses_texts_header">Teks lisensi</string>
     <string name="licenses_text_missing">Teks ini tidak ada dalam paket aplikasi.</string>
@@ -1185,7 +1183,7 @@
     <string name="calibration_touch_here">👆 Sentuh di sini</string>
     <string name="calibration_min_readout">Min: %1$d%%</string>
     <string name="calibration_max_readout">Maks: %1$d%%</string>
-    <string name="launcher_logo_desc">Logo CleverKeys</string>
+    <string name="launcher_logo_desc">Logo Ortix Tastiera</string>
     <string name="launcher_tagline">Privasi, kekuatan, dan kendali — dengan otak.</string>
     <string name="launcher_step_enable">Aktifkan Keyboard</string>
     <string name="launcher_step_select">Pilih Keyboard</string>
@@ -1393,11 +1391,11 @@
     <string name="clipboard_entry_duration_desc_default">Berapa lama entri disimpan sebelum dihapus otomatis (-1 = tidak pernah)</string>
     <string name="clipboard_entry_duration_never">Tidak kedaluwarsa</string>
     <string name="clipboard_private_copy_header">🔒 Salinan pribadi</string>
-    <string name="clipboard_private_copy_in_app_note">Di dalam aplikasi: aksi pengeditan \"Salinan pribadi\" dapat ditetapkan ke geser pendek atau tombol tambahan (Kustomisasi Geser Pendek). Aksi ini menyimpan seleksi saat ini ke clipboard pribadi CleverKeys tanpa menyentuh clipboard sistem. Entri pribadi menampilkan lencana 🔒; mengekspor entri tersebut ke clipboard sistem selalu meminta konfirmasi terlebih dahulu, dan cadangan tanpa enkripsi tidak menyertakannya (cadangan terenkripsi menyertakannya).</string>
+    <string name="clipboard_private_copy_in_app_note">Di dalam aplikasi: aksi pengeditan \"Salinan pribadi\" dapat ditetapkan ke geser pendek atau tombol tambahan (Kustomisasi Geser Pendek). Aksi ini menyimpan seleksi saat ini ke clipboard pribadi Ortix Tastiera tanpa menyentuh clipboard sistem. Entri pribadi menampilkan lencana 🔒; mengekspor entri tersebut ke clipboard sistem selalu meminta konfirmasi terlebih dahulu, dan cadangan tanpa enkripsi tidak menyertakannya (cadangan terenkripsi menyertakannya).</string>
     <string name="clipboard_url_handling_header">Penanganan URL</string>
     <string name="clipboard_custom_rules_browse">Cari custom.substitutions.json</string>
     <string name="clipboard_custom_rules_replace">Ganti aturan kustom</string>
-    <string name="clipboard_url_handling_note">Catatan: pembersihan berjalan saat CleverKeys menyimpan klip ke riwayatnya, sehingga hasil tempel dari panel CleverKeys selalu bersih. Dengan \"Bersihkan juga clipboard sistem\" aktif, clipboard sistem Android juga ditimpa dengan URL yang sudah dibersihkan, sehingga hasil tempel di aplikasi lain juga bersih (upaya terbaik — hanya selama keyboard memiliki akses clipboard). Jika nonaktif, aplikasi lain tetap melihat URL asli.</string>
+    <string name="clipboard_url_handling_note">Catatan: pembersihan berjalan saat Ortix Tastiera menyimpan klip ke riwayatnya, sehingga hasil tempel dari panel Ortix Tastiera selalu bersih. Dengan \"Bersihkan juga clipboard sistem\" aktif, clipboard sistem Android juga ditimpa dengan URL yang sudah dibersihkan, sehingga hasil tempel di aplikasi lain juga bersih (upaya terbaik — hanya selama keyboard memiliki akses clipboard). Jika nonaktif, aplikasi lain tetap melihat URL asli.</string>
     <string name="input_context_source_both">Bawaan + Dipelajari</string>
     <string name="input_context_source_learned_only">Hanya yang Dipelajari</string>
     <string name="input_context_source_static_only">Hanya Bawaan</string>
@@ -1483,7 +1481,7 @@
     <string name="backup_section_label_learned_data">data bahasa yang dipelajari</string>
     <string name="backup_result_oversized_excluded">• Entri clipboard terlalu besar untuk dibaca, tidak ada di cadangan ini: %1$d</string>
     <string name="backup_result_source_oversized">• Entri clipboard yang dihilangkan cadangan ini karena terlalu besar untuk dibaca: %1$d</string>
-    <string name="backup_headless_private_target_refused">Ditolak: lokasi itu berada di dalam penyimpanan pribadi CleverKeys. Gunakan folder bersama seperti /sdcard/Download.</string>
+    <string name="backup_headless_private_target_refused">Ditolak: lokasi itu berada di dalam penyimpanan pribadi Ortix Tastiera. Gunakan folder bersama seperti /sdcard/Download.</string>
     <string name="backup_result_full_clipboard_imported">• Clipboard diimpor: %1$d</string>
     <string name="backup_result_full_clipboard_skipped">• Clipboard dilewati: %1$d (duplikat)</string>
     <string name="backup_result_media_restored">• File media dipulihkan: %1$d</string>
@@ -1503,7 +1501,7 @@
     <string name="clipboard_backup_import_completed">Impor clipboard selesai.</string>
     <string name="clipboard_backup_import_merge_note">Impor digabungkan dengan riwayat yang ada tanpa menimpa.</string>
     <string name="clipboard_backup_import_failed_title">Impor Clipboard Gagal</string>
-    <string name="clipboard_backup_import_failed">Gagal mengimpor riwayat clipboard:\n\n%1$s\n\nPastikan file adalah cadangan clipboard CleverKeys yang valid.</string>
+    <string name="clipboard_backup_import_failed">Gagal mengimpor riwayat clipboard:\n\n%1$s\n\nPastikan file adalah cadangan clipboard Ortix Tastiera yang valid.</string>
     <string name="clipboard_backup_zip_export_success_title">Ekspor Clipboard Lengkap Berhasil</string>
     <string name="clipboard_backup_zip_saved">Cadangan clipboard beserta media disimpan.</string>
     <string name="clipboard_backup_zip_restore_hint">Pulihkan melalui Impor ZIP untuk mengembalikan semua entri termasuk gambar, video, dan media lainnya.</string>
@@ -1513,7 +1511,7 @@
     <string name="clipboard_backup_zip_import_completed">Impor clipboard lengkap selesai.</string>
     <string name="clipboard_backup_zip_media_restored_note">Semua file media dan gambar mini telah dipulihkan.</string>
     <string name="clipboard_backup_zip_import_failed_title">Impor ZIP Clipboard Gagal</string>
-    <string name="clipboard_backup_zip_import_failed">Gagal mengimpor ZIP clipboard:\n\n%1$s\n\nPastikan file adalah cadangan ZIP clipboard CleverKeys yang valid.</string>
+    <string name="clipboard_backup_zip_import_failed">Gagal mengimpor ZIP clipboard:\n\n%1$s\n\nPastikan file adalah cadangan ZIP clipboard Ortix Tastiera yang valid.</string>
     <string name="dictionary_backup_export_success_title">Ekspor Kamus Berhasil</string>
     <string name="dictionary_backup_export_disabled_words">Kata dinonaktifkan: %1$d</string>
     <string name="dictionary_backup_export_failed_title">Ekspor Kamus Gagal</string>
@@ -1529,9 +1527,9 @@
     <string name="gif_replace_dialog_body">\'%1$s\' sudah terpasang. Ganti dengan file yang dipilih? (Mengimpor ulang paket yang dibangun ulang akan memperbarui GIF-nya.)</string>
     <string name="gif_replace_dialog_confirm">Ganti</string>
     <string name="pack_share_confirm_title">Impor paket ini?</string>
-    <string name="pack_share_confirm_body_language">Aplikasi lain mengirim paket bahasa ke CleverKeys: %1$s. Impor hanya jika Anda memercayai sumbernya.</string>
-    <string name="pack_share_confirm_body_voice">Aplikasi lain mengirim paket suara ke CleverKeys: %1$s. Impor hanya jika Anda memercayai sumbernya.</string>
-    <string name="pack_share_confirm_body_gif">Aplikasi lain mengirim paket GIF ke CleverKeys: %1$s. Impor hanya jika Anda memercayai sumbernya.</string>
+    <string name="pack_share_confirm_body_language">Aplikasi lain mengirim paket bahasa ke Ortix Tastiera: %1$s. Impor hanya jika Anda memercayai sumbernya.</string>
+    <string name="pack_share_confirm_body_voice">Aplikasi lain mengirim paket suara ke Ortix Tastiera: %1$s. Impor hanya jika Anda memercayai sumbernya.</string>
+    <string name="pack_share_confirm_body_gif">Aplikasi lain mengirim paket GIF ke Ortix Tastiera: %1$s. Impor hanya jika Anda memercayai sumbernya.</string>
     <string name="pack_share_confirm_replaces">Paket ini menggantikan paket terpasang %1$s.</string>
     <string name="pack_share_confirm_import">Impor</string>
     <string name="gif_toast_pack_removed">Paket GIF dihapus</string>
@@ -1642,7 +1640,7 @@
     </plurals>
 
     <!-- 2026-09-29 hardcoded-UI sweep (activities): launcher, dictionary, layouts, short swipes, themes, playground, manifest labels (reviewer=model) -->
-    <string name="launcher_step_enable_desc">Aktifkan CleverKeys di pengaturan sistem</string>
+    <string name="launcher_step_enable_desc">Aktifkan Ortix Tastiera di pengaturan sistem</string>
     <string name="launcher_step_select_desc">Ganti metode input default Anda</string>
     <string name="launcher_step_calibrate_desc">Konfigurasikan hingga 8 aksi subtombol per tombol</string>
     <string name="dict_tab_active">Aktif</string>
@@ -1717,9 +1715,9 @@
     <string name="calibration_legend_short_range">Min - Maks</string>
     <string name="calibration_legend_long_range">&gt; Maks</string>
     <string name="calibration_percent_value">%1$d%%</string>
-    <string name="theme_builtin_cleverkeysdark_name">CleverKeys Gelap</string>
+    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera Gelap</string>
     <string name="theme_builtin_cleverkeysdark_desc">Ungu tua dengan aksen perak</string>
-    <string name="theme_builtin_cleverkeyslight_name">CleverKeys Terang</string>
+    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera Terang</string>
     <string name="theme_builtin_cleverkeyslight_desc">Tombol perak dengan aksen ungu</string>
     <string name="theme_builtin_dark_name">Gelap</string>
     <string name="theme_builtin_dark_desc">Tema gelap klasik dengan aksen biru</string>
@@ -1756,7 +1754,7 @@
     <string name="theme_section_looks">Tampilan yang familier</string>
     <string name="theme_looks_desc">Warna dan bentuk tombol keyboard ponsel yang dikenal; terang atau gelap mengikuti sistem. Tidak berafiliasi dengan Apple, Google, Microsoft, atau Samsung.</string>
     <string name="theme_section_scenes">Adegan</string>
-    <string name="theme_scenes_desc">Tombol CleverKeys di atas adegan lukis yang terlihat menembusnya. Adegan bergerak lembut; matikan di Tampilan → Adegan bergerak.</string>
+    <string name="theme_scenes_desc">Tombol Ortix Tastiera di atas adegan lukis yang terlihat menembusnya. Adegan bergerak lembut; matikan di Tampilan → Adegan bergerak.</string>
     <string name="theme_look_aurora_desc">Tirai aurora dan bintang berkelip di balik tombol yang digambar hanya dengan garis tepinya</string>
     <string name="theme_look_meadow_name">Padang rumput</string>
     <string name="theme_look_meadow_desc">Padang rumput cerah di jam emas: rumput bergoyang, bunga liar, dan serbuk sari melayang</string>
@@ -1779,7 +1777,7 @@
     <string name="theme_toast_applying">Menerapkan tema: %1$s</string>
     <string name="theme_default_custom_name">Tema Saya</string>
     <string name="theme_save_failed">Tidak dapat menyimpan tema. Perubahan Anda masih terbuka.</string>
-    <string name="theme_limit_reached">Anda sudah memiliki jumlah maksimum tema kustom yang disimpan CleverKeys. Hapus salah satu untuk menyimpan tema baru.</string>
+    <string name="theme_limit_reached">Anda sudah memiliki jumlah maksimum tema kustom yang disimpan Ortix Tastiera. Hapus salah satu untuk menyimpan tema baru.</string>
     <string name="swipe_debug_session_intro">=== Sesi Swipe Playground Dimulai ===\nGeser di kolom teks di atas. Setiap geseran menampilkan peringkat kandidatnya\ndan direkam (titik + geometri tombol + peringkat + kata yang dimasukkan).</string>
     <string name="swipe_debug_log_cleared_banner">Log dihapus. Menunggu input geser...</string>
     <string name="swipe_debug_toast_logs_cleared">Log dihapus</string>
@@ -1794,7 +1792,7 @@
     <string name="swipe_debug_clear_traces_playground">Hanya Playground</string>
     <string name="swipe_debug_clear_traces_all">Semua data geser</string>
     <string name="swipe_debug_clear_traces_message">Hapus jejak geser yang terekam dari perangkat ini?\n\n“%1$s” menghapus jejak yang direkam di layar ini; “%2$s” juga menghapus jejak dari koleksi ML global.</string>
-    <string name="manifest_ime_service_label">Keyboard CleverKeys</string>
+    <string name="manifest_ime_service_label">Keyboard Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Cadangkan &amp; Pulihkan</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="other">%1$d jejak dihapus</item>
@@ -1825,9 +1823,9 @@
     <string name="short_swipe_intent_no_app">Tidak ada aplikasi untuk: %1$s</string>
     <string name="short_swipe_intent_app_not_found">Aplikasi untuk intent tidak ditemukan</string>
     <string name="short_swipe_intent_permission_denied">Izin ditolak untuk intent</string>
-    <string name="short_swipe_intent_termux_refused">Ditolak Termux: CleverKeys tidak memiliki izin RUN_COMMAND dari Termux</string>
+    <string name="short_swipe_intent_termux_refused">Ditolak Termux: Ortix Tastiera tidak memiliki izin RUN_COMMAND dari Termux</string>
     <string name="short_swipe_intent_missing_target">Intent harus memiliki action atau nama paket</string>
-    <string name="short_swipe_intent_own_app">Intent tidak dapat membuka CleverKeys sendiri atau action internalnya. Tetapkan perintah yang sesuai sebagai gantinya.</string>
+    <string name="short_swipe_intent_own_app">Intent tidak dapat membuka Ortix Tastiera sendiri atau action internalnya. Tetapkan perintah yang sesuai sebagai gantinya.</string>
     <string name="short_swipe_intent_uri_no_scheme">URI tidak valid (skema tidak ada): %1$s</string>
     <string name="short_swipe_pinned_read_failed">Gagal membaca entri yang disematkan</string>
     <string name="intent_preset_open_browser">Buka Browser</string>
@@ -1996,11 +1994,11 @@
     </plurals>
     <!-- 2026-09-30 i18n: typed import/export/backup failure reasons and settings-import skip kinds (reviewer=model) -->
     <string name="io_error_file_not_found">File tidak dapat ditemukan atau dibuka.</string>
-    <string name="io_error_permission_denied">CleverKeys tidak diizinkan mengakses file ini.</string>
+    <string name="io_error_permission_denied">Ortix Tastiera tidak diizinkan mengakses file ini.</string>
     <string name="io_error_invalid_format">Format file tidak sesuai yang diharapkan, atau file rusak.</string>
-    <string name="io_error_newer_version">File dibuat oleh versi CleverKeys yang lebih baru. Perbarui aplikasi dan coba lagi.</string>
+    <string name="io_error_newer_version">File dibuat oleh versi Ortix Tastiera yang lebih baru. Perbarui aplikasi dan coba lagi.</string>
     <string name="io_error_out_of_space">Ruang penyimpanan tidak cukup.</string>
-    <string name="io_error_too_large">File lebih besar daripada yang dapat diimpor CleverKeys dengan aman.</string>
+    <string name="io_error_too_large">File lebih besar daripada yang dapat diimpor Ortix Tastiera dengan aman.</string>
     <string name="io_error_wrong_password_or_corrupt">Kata sandi cadangan salah, atau file rusak atau telah diubah.</string>
     <string name="io_error_no_backup_password">Cadangan ini terenkripsi dan tidak ada kata sandi cadangan yang tersedia.</string>
     <string name="io_error_backup_password_unreadable">Kata sandi cadangan yang tersimpan tidak dapat dibaca lagi di perangkat ini. Setel ulang di Pengaturan → Cadangkan &amp; Pulihkan.</string>
@@ -2047,7 +2045,7 @@
     <string name="cmd_copy">Salin</string>
     <string name="cmd_copy_desc">Salin teks yang dipilih ke clipboard</string>
     <string name="cmd_copy_private">Salinan pribadi</string>
-    <string name="cmd_copy_private_desc">Salin pilihan hanya ke CleverKeys, tidak pernah ke clipboard sistem</string>
+    <string name="cmd_copy_private_desc">Salin pilihan hanya ke Ortix Tastiera, tidak pernah ke clipboard sistem</string>
     <string name="cmd_paste">Tempel</string>
     <string name="cmd_paste_desc">Tempel dari clipboard</string>
     <string name="cmd_cut">Potong</string>
@@ -2725,7 +2723,7 @@
     <string name="key_descr_voice_input">Input suara</string>
     <string name="voice_status_loading">Memuat model suara…</string>
     <string name="voice_status_listening">Mendengarkan…</string>
-    <string name="voice_chooser_builtin">Suara CleverKeys (offline)</string>
+    <string name="voice_chooser_builtin">Suara Ortix Tastiera (offline)</string>
     <string name="bar_quote_open">“</string>
     <string name="bar_quote_close">”</string>
     <string name="voice_stop_descr">Hentikan input suara dan simpan teks</string>
@@ -2737,7 +2735,7 @@
     <string name="voice_msg_need_pack">Tidak ada paket suara terpasang. Impor satu paket di Pengaturan → Input suara.</string>
     <string name="voice_msg_tap_again">Ketuk tombol lagi untuk membuka pengaturan.</string>
     <string name="voice_msg_permission">Input suara memerlukan akses ke mikrofon.</string>
-    <string name="voice_msg_blocked">Akses mikrofon diblokir. Izinkan untuk CleverKeys di setelan sistem.</string>
+    <string name="voice_msg_blocked">Akses mikrofon diblokir. Izinkan untuk Ortix Tastiera di setelan sistem.</string>
     <string name="voice_msg_password">Input suara tidak tersedia di kolom kata sandi.</string>
     <string name="voice_msg_mic_unavailable">Mikrofon sedang tidak tersedia.</string>
     <string name="voice_msg_engine_error">Input suara berhenti: model ucapan gagal.</string>
@@ -2762,16 +2760,16 @@
     <string name="voice_pack_remove_title">Hapus %1$s?</string>
     <string name="voice_pack_remove_body">File paket ini akan dihapus dari perangkat ini. Input suara memerlukan paket suara. Paket ini dapat diimpor lagi nanti.</string>
     <string name="voice_pack_busy">Impor atau penghapusan paket suara lain masih berjalan. Coba lagi setelah selesai.</string>
-    <string name="voice_pack_unsupported">%1$s memerlukan versi CleverKeys yang lebih baru dan tidak dapat digunakan.</string>
-    <string name="voice_permission_blocked_desc">Akses mikrofon diblokir untuk CleverKeys. Izinkan di setelan sistem untuk menggunakan input suara.</string>
+    <string name="voice_pack_unsupported">%1$s memerlukan versi Ortix Tastiera yang lebih baru dan tidak dapat digunakan.</string>
+    <string name="voice_permission_blocked_desc">Akses mikrofon diblokir untuk Ortix Tastiera. Izinkan di setelan sistem untuk menggunakan input suara.</string>
     <string name="voice_open_app_settings">Buka pengaturan aplikasi</string>
     <string name="voice_permission_blocked_title">Akses mikrofon diblokir</string>
-    <string name="voice_permission_blocked_steps">Android tidak lagi menampilkan permintaan mikrofon untuk CleverKeys. Di Info aplikasi, buka Izin → Mikrofon dan pilih Izinkan. Input suara akan aktif saat Anda kembali.</string>
+    <string name="voice_permission_blocked_steps">Android tidak lagi menampilkan permintaan mikrofon untuk Ortix Tastiera. Di Info aplikasi, buka Izin → Mikrofon dan pilih Izinkan. Input suara akan aktif saat Anda kembali.</string>
     <string name="voice_pack_error_not_voice_pack">File ini bukan paket suara.</string>
     <string name="voice_pack_error_invalid_manifest">Manifes paket suara rusak atau tidak valid.</string>
     <string name="voice_pack_error_invalid_id">Paket suara menyatakan id yang tidak valid: %1$s</string>
     <string name="voice_pack_error_sample_rate">Paket suara merekam pada %1$d Hz; hanya 16000 Hz yang didukung.</string>
-    <string name="voice_pack_error_needs_newer_app">Paket suara ini memerlukan versi CleverKeys yang lebih baru.</string>
+    <string name="voice_pack_error_needs_newer_app">Paket suara ini memerlukan versi Ortix Tastiera yang lebih baru.</string>
     <string name="voice_pack_error_too_many_entries">Paket suara berisi lebih dari %1$d file.</string>
     <string name="settings_support_title">Dukung CleverKeys</string>
     <string name="settings_support_body">CleverKeys gratis, sumber terbuka, tanpa iklan, dan mengutamakan privasi. Bantu dukung pengembangannya.</string>

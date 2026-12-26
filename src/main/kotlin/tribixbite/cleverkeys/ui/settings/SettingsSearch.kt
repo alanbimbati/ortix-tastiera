@@ -51,6 +51,7 @@ internal fun SettingsActivity.expandAndScrollTo(
 ) {
     val self = this
     val watched = listOf(settingId) + gates
+    tutteLeFunzioni = true // la riga cercata può stare fra le funzioni nascoste all'inizio
     watched.forEach { settingPositions.remove(it) }
     expand()
     lifecycleScope.launch {
@@ -252,9 +253,6 @@ internal fun SettingsActivity.executeSearchAction(setting: SearchableSetting) {
         startActivity(Intent(this, setting.activityClass).apply {
             setting.activityExtras.forEach { (key, value) -> putExtra(key, value) }
         })
-    } else if (setting.settingId == "whats_new") {
-        // Special handling for What's New - opens external URL
-        openExternalUrl("https://github.com/tribixbite/CleverKeys/releases/latest")
     } else if (setting.settingId.isNotEmpty()) {
         expandAndScrollTo(setting.settingId, setting.gateIds) {
             collapseAllSections()

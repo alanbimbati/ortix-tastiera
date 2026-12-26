@@ -19,9 +19,9 @@ class ConfigDefaultsTest {
     // =========================================================================
 
     @Test
-    fun `theme default is the CleverKeys look`() {
-        // 2026-11-06: the CleverKeys look (follows light/dark) replaced "cleverkeysdark".
-        assertThat(Defaults.THEME).isEqualTo("look_cleverkeys")
+    fun `theme default is the plain look`() {
+        // Ortix: the plain look (follows light/dark) instead of the CleverKeys one.
+        assertThat(Defaults.THEME).isEqualTo(tribixbite.cleverkeys.theme.KeyboardLooks.GBOARD)
     }
 
     @Test
@@ -377,8 +377,8 @@ class ConfigDefaultsTest {
     }
 
     @Test
-    fun `swipe trail effect default is sparkle`() {
-        assertThat(Defaults.SWIPE_TRAIL_EFFECT).isEqualTo("sparkle")
+    fun `swipe trail effect default is solid`() {
+        assertThat(Defaults.SWIPE_TRAIL_EFFECT).isEqualTo("solid")
     }
 
     @Test
@@ -675,13 +675,14 @@ class ConfigDefaultsTest {
     // =========================================================================
 
     @Test
-    fun `multilang disabled by default`() {
-        assertThat(Defaults.ENABLE_MULTILANG).isFalse()
+    fun `multilang enabled by default, Italian with English`() {
+        assertThat(Defaults.ENABLE_MULTILANG).isTrue()
+        assertThat(Defaults.SECONDARY_LANGUAGE).isEqualTo("en")
     }
 
     @Test
-    fun `primary language default is en`() {
-        assertThat(Defaults.PRIMARY_LANGUAGE).isEqualTo("en")
+    fun `primary language default is it`() {
+        assertThat(Defaults.PRIMARY_LANGUAGE).isEqualTo("it")
     }
 
     @Test

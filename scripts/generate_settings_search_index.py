@@ -36,6 +36,7 @@ import sys
 ACTIVITY = "src/main/kotlin/tribixbite/cleverkeys/activities/SettingsActivity.kt"
 SECTIONS_DIR = "src/main/kotlin/tribixbite/cleverkeys/ui/settings/sections"
 STRINGS = "res/values/strings.xml"
+STRINGS_ORTIX = "res/values/ortix.xml"  # testi di Ortix Tastiera
 DEFAULT_OUT = "build/generated/search/kotlin/tribixbite/cleverkeys/SettingsSearchIndex.kt"
 
 # Filler words that carry no search intent (mirrors SettingsSearchCoverageTest).
@@ -276,7 +277,7 @@ def scan_file(text, strings, entries, seen, default_key="advanced"):
 
 def main():
     out_path = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_OUT
-    strings = load_strings(STRINGS)
+    strings = {**load_strings(STRINGS), **load_strings(STRINGS_ORTIX)}
 
     entries = []  # (title, keywords, sectionKey, titleResName or None, gateIds)
     seen = set()

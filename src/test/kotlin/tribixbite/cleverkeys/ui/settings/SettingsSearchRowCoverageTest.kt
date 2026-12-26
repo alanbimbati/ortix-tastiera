@@ -182,6 +182,7 @@ class SettingsSearchRowCoverageTest {
 
     /** Action rows search deliberately does not reach, with the reason. */
     private val excluded = mapOf(
+        "OrtixSections.kt/avanzate_nascondi" to "shows or hides the fine-tuning sections; search opens them by itself",
         "TestKeyboardSection.kt/common_clear" to "clears the test field; not a setting",
         "VoiceInputSection.kt/voice_open_app_settings" to
             "shown only while the microphone permission is blocked; the Voice input switch result lands above it",
@@ -306,7 +307,7 @@ class SettingsSearchRowCoverageTest {
                 Regex("""highlightId\s*=\s*"(\w+)"""").findAll(ui) +
                 Regex("""FAQItem\([^)]*"(\w+)"\)""").findAll(ui)
             ).map { it.groupValues[1] }.toSet()
-        val inPage = handEntries.filter { it.activityClass == null && it.settingId != null && it.settingId != "whats_new" }
+        val inPage = handEntries.filter { it.activityClass == null && it.settingId != null }
         check(inPage.size > 20) { "only ${inPage.size} in-page entries — the scanner is broken" }
         val unmarked = inPage.mapNotNull { it.settingId }.filter { it !in highlighted }
         assertWithMessage("in-page entries whose row is not highlighted").that(unmarked).isEmpty()

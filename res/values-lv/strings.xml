@@ -30,7 +30,7 @@
     <string name="key_descr_change_method">Pārslēgt tastatūru</string>
     <string name="key_descr_voice_typing">Rakstīšana ar balsi</string>
     <string name="key_descr_copy">Kopēt</string>
-    <string name="key_descr_copy_private">Privāta kopēšana (tikai CleverKeys, nevis sistēmas starpliktuvē)</string>
+    <string name="key_descr_copy_private">Privāta kopēšana (tikai Ortix Tastiera, nevis sistēmas starpliktuvē)</string>
     <string name="key_descr_paste">Ielīmēt</string>
     <string name="key_descr_cut">Izgriezt</string>
     <string name="key_descr_selectAll">Atlasīt visu</string>
@@ -100,8 +100,8 @@
     <string name="clipboard_edit_error">Neizdevās atjaunināt ierakstu</string>
 
     <!-- #156 Private copy -->
-    <string name="private_copy_toolbar_label">CleverKeys: Privāta kopēšana</string>
-    <string name="private_copy_toast">Privāti nokopēts uz CleverKeys</string>
+    <string name="private_copy_toolbar_label">Ortix Tastiera: Privāta kopēšana</string>
+    <string name="private_copy_toast">Privāti nokopēts uz Ortix Tastiera</string>
     <string name="private_copy_expose_dialog_title">Kopēt uz sistēmas starpliktuvi?</string>
     <string name="private_copy_expose_dialog_message">Šis ieraksts tika nokopēts privāti. Tā kopēšana uz sistēmas starpliktuvi atklās tekstu priekšplāna lietotnei un citiem starpliktuves pārvaldniekiem. Vai tomēr kopēt?</string>
     <string name="private_copy_expose_dialog_confirm">Tomēr kopēt</string>
@@ -115,7 +115,7 @@
     <string name="clipboard_filter_private_only_hint">Rādīt tikai privāti nokopētos ierakstus (🔒)</string>
 
     <!-- Settings Activity (Material 3) -->
-    <string name="settings_title">⚙️ CleverKeys iestatījumi</string>
+    <string name="settings_title">⚙️ Ortix Tastiera iestatījumi</string>
     <string name="settings_description">Konfigurējiet tastatūras iestatījumus optimālai rakstīšanai.</string>
 
     <!-- Swipe Typing Section -->
@@ -321,7 +321,7 @@
     <string name="short_swipe_reset_all_undo">Atsaukt</string>
     <string name="short_swipe_tap_hint">Pieskarieties jebkuram taustiņam zemāk, lai pielāgotu īso vilkumu žestus</string>
     <string name="short_swipe_instruction_title">Pieskarieties jebkuram taustiņam, lai to pielāgotu</string>
-    <string name="short_swipe_instruction_body">Zemāk redzamā tastatūra ir jūsu īstā CleverKeys tastatūra.\nPieskarieties taustiņam, lai pievienotu īso vilkumu darbības.</string>
+    <string name="short_swipe_instruction_body">Zemāk redzamā tastatūra ir jūsu īstā Ortix Tastiera tastatūra.\nPieskarieties taustiņam, lai pievienotu īso vilkumu darbības.</string>
 
     <!-- Theme Settings (wp8 batch) -->
     <string name="theme_settings_title">Tastatūras tēmas</string>
@@ -382,8 +382,6 @@
     <string name="activities_layout_desc">QWERTY, Dvorak, Colemak un citi</string>
     <string name="activities_calibration_title">Īso vilkumu kalibrēšana</string>
     <string name="activities_calibration_desc">Praktizējiet un pielāgojiet žestu jutīgumu</string>
-    <string name="activities_whats_new_title">Jaunumi</string>
-    <string name="activities_whats_new_desc">Skatiet jaunākās funkcijas un izmaiņu žurnālu</string>
 
     <!-- Test keyboard (wp8 batch) -->
     <string name="test_keyboard_section_title">⌨️ Tastatūras pārbaude</string>
@@ -414,7 +412,7 @@
     <string name="accessibility_swipe_complete_title">Vilkums pabeigts</string>
     <string name="accessibility_swipe_complete_desc">Vibrēt, kad vilkuma žests beidzies</string>
     <string name="advanced_ime_prompt_title">Noklusējuma tastatūras atgādinājums</string>
-    <string name="advanced_ime_prompt_desc">Vienreiz katrā palaišanas reizē atgādināt iestatīt CleverKeys kā noklusējuma tastatūru. Izslēdziet, lai vairs nejautātu.</string>
+    <string name="advanced_ime_prompt_desc">Vienreiz katrā palaišanas reizē atgādināt iestatīt Ortix Tastiera kā noklusējuma tastatūru. Izslēdziet, lai vairs nejautātu.</string>
     <string name="advanced_swipe_debug_log_title">Vilkumu atkļūdošanas žurnāls</string>
     <string name="advanced_swipe_debug_log_desc">Reāllaikā analizē vilkuma žestu konveijeru (nepieciešams logcat)</string>
     <string name="advanced_detailed_logging_title">Detalizēta žurnālošana</string>
@@ -464,11 +462,11 @@
     <string name="appearance_look_show_hints_title">Rādīt žestu norādes pazīstamiem izskatiem</string>
     <string name="appearance_look_show_hints_desc">iOS, Gboard, SwiftKey un Samsung stila izskati slēpj stūru norādes tāpat kā šīs tastatūras; ieslēdziet, lai rādītu visas. Žesti darbojas jebkurā gadījumā.</string>
     <string name="appearance_look_key_preview_title">Nospiestā taustiņa priekšskatījums</string>
-    <string name="appearance_look_key_preview_desc">CleverKeys izskats un iOS, Gboard, SwiftKey un Samsung stila izskati parāda nospiesto rakstzīmi uznirstošā logā virs taustiņa.</string>
+    <string name="appearance_look_key_preview_desc">Ortix Tastiera izskats un iOS, Gboard, SwiftKey un Samsung stila izskati parāda nospiesto rakstzīmi uznirstošā logā virs taustiņa.</string>
     <string name="appearance_look_space_language_title">Valodas nosaukums uz atstarpes taustiņa</string>
     <string name="appearance_look_space_language_desc">Samsung izskats rāda pašreizējo valodu uz atstarpes taustiņa, tāpat kā Samsung tastatūra.</string>
     <string name="appearance_look_backdrop_motion_title">Animētas ainas</string>
-    <string name="appearance_look_backdrop_motion_desc">Ainu tēmas (CleverKeys Aurora, Pļava, Strauts, Upes oļi, Mežs, Sniegs, Pludmale) maigi kustas: ziemeļblāzma un ūdens slīd, zāle un lapas šūpojas, krīt sniegs un lietus. Rakstīšanas laikā tās apstājas un pēc 20 sekundēm bez rakstīšanas norimst; enerģijas taupīšanas režīmā, sakarsušā tālrunī vai pie zema akumulatora līmeņa tās paliek nekustīgas. Kustoties patērē nedaudz vairāk akumulatora. Android 10 vai jaunāka versija.</string>
+    <string name="appearance_look_backdrop_motion_desc">Ainu tēmas (Ortix Tastiera Aurora, Pļava, Strauts, Upes oļi, Mežs, Sniegs, Pludmale) maigi kustas: ziemeļblāzma un ūdens slīd, zāle un lapas šūpojas, krīt sniegs un lietus. Rakstīšanas laikā tās apstājas un pēc 20 sekundēm bez rakstīšanas norimst; enerģijas taupīšanas režīmā, sakarsušā tālrunī vai pie zema akumulatora līmeņa tās paliek nekustīgas. Kustoties patērē nedaudz vairāk akumulatora. Android 10 vai jaunāka versija.</string>
     <string name="appearance_look_motion_speed_title">Ainu ātrums</string>
     <string name="appearance_look_motion_speed_desc">Cik ātri ainas kustas</string>
     <string name="appearance_look_motion_intensity_title">Ainu kustības stiprums</string>
@@ -556,11 +554,11 @@
     <string name="clipboard_reorder_unavailable">Lai pārkārtotu, notīriet meklēšanu un filtrus</string>
     <string name="clipboard_reorder_moved">Pārvietots uz %1$d. vietu no %2$d</string>
     <string name="clipboard_private_copy_other_apps_title">Privāta kopēšana citās lietotnēs</string>
-    <string name="clipboard_private_copy_other_apps_desc">Pievienot “Privāta kopēšana” citu lietotņu teksta atlases izvēlnēm. Kopē atlasīto tekstu tikai CleverKeys — nekad sistēmas starpliktuvē. Ieslēdzot tiek pievienots lietotnes ieraksts, ko var redzēt citas lietotnes.</string>
+    <string name="clipboard_private_copy_other_apps_desc">Pievienot “Privāta kopēšana” citu lietotņu teksta atlases izvēlnēm. Kopē atlasīto tekstu tikai Ortix Tastiera — nekad sistēmas starpliktuvē. Ieslēdzot tiek pievienots lietotnes ieraksts, ko var redzēt citas lietotnes.</string>
     <string name="clipboard_sanitize_links_title">Attīrīt izsekošanas parametrus</string>
     <string name="clipboard_sanitize_links_desc">Noņemt utm_*, fbclid u.c. no kopētajiem URL. Izmanto ClearURLs.</string>
     <string name="clipboard_sanitize_system_title">Attīrīt arī sistēmas starpliktuvi</string>
-    <string name="clipboard_sanitize_system_desc">Kad kopēts URL tiek attīrīts, pārrakstīt arī sistēmas starpliktuvi, lai ielīmēšana jebkurā lietotnē būtu attīrīta — ne tikai CleverKeys panelī.</string>
+    <string name="clipboard_sanitize_system_desc">Kad kopēts URL tiek attīrīts, pārrakstīt arī sistēmas starpliktuvi, lai ielīmēšana jebkurā lietotnē būtu attīrīta — ne tikai Ortix Tastiera panelī.</string>
     <string name="clipboard_embed_enrich_title">Bagātināt iegultnes kopīgošanai</string>
     <string name="clipboard_embed_enrich_desc">Aizstāt x.com → fxtwitter.com, reddit.com → rxddit.com u.c.</string>
     <string name="clipboard_custom_rules_title">Izmantot pielāgotus noteikumus</string>
@@ -911,7 +909,7 @@
     <string name="gif_remove_all_body">Tiks dzēstas visas importētās GIF pakotnes, sīktēli un datubāze. To nevar atsaukt.</string>
     <string name="gif_remove_all_confirm">Noņemt visu</string>
     <string name="gif_remove_pack_body">Tiks dzēsti visi šīs pakotnes GIF un atbrīvota krātuves vieta.</string>
-    <string name="privacy_section_intro">CleverKeys darbojas pilnībā bezsaistē — nekādi dati nekad neatstāj jūsu ierīci. Šie neobligātie iestatījumi glabā datus lokāli, lai jūs varētu tos apskatīt, eksportēt vai dzēst; eksportētos vilkšanas datus var izmantot modeļu apmācībai citur.</string>
+    <string name="privacy_section_intro">Ortix Tastiera darbojas pilnībā bezsaistē — nekādi dati nekad neatstāj jūsu ierīci. Šie neobligātie iestatījumi glabā datus lokāli, lai jūs varētu tos apskatīt, eksportēt vai dzēst; eksportētos vilkšanas datus var izmantot modeļu apmācībai citur.</string>
     <string name="privacy_on_device_learning_header">Mācīšanās ierīcē</string>
     <string name="privacy_forget_learned_title">Aizmirst arī apgūtos datus?</string>
     <string name="privacy_forget_learned_body">Mācīšanās tagad ir izslēgta — nekas jauns netiks ierakstīts. Vai vēlaties dzēst arī visu jau apgūto (frāžu modeļus, vārdu lietojumu, ieteikumu izvēles vēsturi un vilkšanas labojumus)? To nevar atsaukt.</string>
@@ -956,7 +954,7 @@
     <string name="help_open_wiki">Atvērt pilno wiki</string>
     <string name="help_third_party_data">Trešo pušu dati: vārdu saraksti iegūti no wordfreq (CC BY-SA 4.0), OpenSubtitles ar FrequencyWords starpniecību (CC BY-SA 4.0), AOSP LatinIME (Apache-2.0) un Swwiki (CC BY-SA 3.0); angļu, vācu, franču, itāļu, portugāļu un zviedru vārdu konteksts iegūts no Leipzig Corpora Collection (CC BY 4.0) un Tatoeba (CC BY 2.0 FR). Pilna atsauce ir pirmkoda failā NOTICE.</string>
     <string name="licenses_title">Atvērtā pirmkoda licences</string>
-    <string name="licenses_intro">CleverKeys ir brīva programmatūra saskaņā ar GNU General Public License v3.0. Tā ietver tālāk uzskaitītos trešo pušu komponentus un datus; pēc paziņojumiem seko katras to izmantotās licences pilns teksts.</string>
+    <string name="licenses_intro">Ortix Tastiera ir brīva programmatūra saskaņā ar GNU General Public License v3.0. Tā ietver tālāk uzskaitītos trešo pušu komponentus un datus; pēc paziņojumiem seko katras to izmantotās licences pilns teksts.</string>
     <string name="licenses_notices_header">Paziņojumi</string>
     <string name="licenses_texts_header">Licenču teksti</string>
     <string name="licenses_text_missing">Šī teksta lietotnes pakotnē nav.</string>
@@ -1188,7 +1186,7 @@
     <string name="calibration_touch_here">👆 Pieskarieties šeit</string>
     <string name="calibration_min_readout">Min.: %1$d%%</string>
     <string name="calibration_max_readout">Maks.: %1$d%%</string>
-    <string name="launcher_logo_desc">CleverKeys logotips</string>
+    <string name="launcher_logo_desc">Ortix Tastiera logotips</string>
     <string name="launcher_tagline">Privātums, jauda un kontrole — ar smadzenēm.</string>
     <string name="launcher_step_enable">Iespējot tastatūru</string>
     <string name="launcher_step_select">Atlasīt tastatūru</string>
@@ -1402,11 +1400,11 @@
     <string name="clipboard_entry_duration_desc_default">Cik ilgi ieraksti tiek glabāti pirms automātiskas dzēšanas (-1 = nekad)</string>
     <string name="clipboard_entry_duration_never">Nekad nebeidzas</string>
     <string name="clipboard_private_copy_header">🔒 Privāta kopēšana</string>
-    <string name="clipboard_private_copy_in_app_note">Lietotnē: rediģēšanas darbību “Privāta kopēšana” var piesaistīt īsam vilkumam vai papildu taustiņam (Īso vilkumu pielāgošana). Tā saglabā pašreizējo atlasi CleverKeys privātajā starpliktuvē, neskarot sistēmas starpliktuvi. Privātajiem ierakstiem ir 🔒 emblēma; pirms šāda ieraksta eksportēšanas uz sistēmas starpliktuvi vienmēr tiek prasīts apstiprinājums, un nešifrētos dublējumos tie netiek iekļauti (šifrētos dublējumos tie tiek iekļauti).</string>
+    <string name="clipboard_private_copy_in_app_note">Lietotnē: rediģēšanas darbību “Privāta kopēšana” var piesaistīt īsam vilkumam vai papildu taustiņam (Īso vilkumu pielāgošana). Tā saglabā pašreizējo atlasi Ortix Tastiera privātajā starpliktuvē, neskarot sistēmas starpliktuvi. Privātajiem ierakstiem ir 🔒 emblēma; pirms šāda ieraksta eksportēšanas uz sistēmas starpliktuvi vienmēr tiek prasīts apstiprinājums, un nešifrētos dublējumos tie netiek iekļauti (šifrētos dublējumos tie tiek iekļauti).</string>
     <string name="clipboard_url_handling_header">URL apstrāde</string>
     <string name="clipboard_custom_rules_browse">Pārlūkot custom.substitutions.json</string>
     <string name="clipboard_custom_rules_replace">Aizstāt pielāgotās kārtulas</string>
-    <string name="clipboard_url_handling_note">Piezīme: attīrīšana notiek, kad CleverKeys saglabā fragmentu savā vēsturē, tāpēc ielīmēšana no CleverKeys paneļa vienmēr ir attīrīta. Ja ir ieslēgts “Attīrīt arī sistēmas starpliktuvi”, arī Android sistēmas starpliktuve tiek pārrakstīta ar attīrīto URL, tāpēc attīrīta ir arī ielīmēšana citās lietotnēs (bez garantijas — tikai tad, kad tastatūrai ir piekļuve starpliktuvei). Ja tas ir izslēgts, citas lietotnes joprojām redz sākotnējo URL.</string>
+    <string name="clipboard_url_handling_note">Piezīme: attīrīšana notiek, kad Ortix Tastiera saglabā fragmentu savā vēsturē, tāpēc ielīmēšana no Ortix Tastiera paneļa vienmēr ir attīrīta. Ja ir ieslēgts “Attīrīt arī sistēmas starpliktuvi”, arī Android sistēmas starpliktuve tiek pārrakstīta ar attīrīto URL, tāpēc attīrīta ir arī ielīmēšana citās lietotnēs (bez garantijas — tikai tad, kad tastatūrai ir piekļuve starpliktuvei). Ja tas ir izslēgts, citas lietotnes joprojām redz sākotnējo URL.</string>
     <string name="input_context_source_both">Iebūvētās + apgūtās</string>
     <string name="input_context_source_learned_only">Tikai apgūtās</string>
     <string name="input_context_source_static_only">Tikai iebūvētās</string>
@@ -1508,7 +1506,7 @@
     <string name="backup_section_label_learned_data">apgūtie valodas dati</string>
     <string name="backup_result_oversized_excluded">• Starpliktuves ieraksti, kas ir pārāk lieli nolasīšanai, nav šajā dublējumā: %1$d</string>
     <string name="backup_result_source_oversized">• Starpliktuves ieraksti, ko šis dublējums izlaida kā pārāk lielus nolasīšanai: %1$d</string>
-    <string name="backup_headless_private_target_refused">Atteikts: šī vieta ir CleverKeys privātajā krātuvē. Izmantojiet koplietotu mapi, piemēram, /sdcard/Download.</string>
+    <string name="backup_headless_private_target_refused">Atteikts: šī vieta ir Ortix Tastiera privātajā krātuvē. Izmantojiet koplietotu mapi, piemēram, /sdcard/Download.</string>
     <string name="backup_result_full_clipboard_imported">• Importēti starpliktuves ieraksti: %1$d</string>
     <string name="backup_result_full_clipboard_skipped">• Izlaisti starpliktuves ieraksti: %1$d (dublikāti)</string>
     <string name="backup_result_media_restored">• Atjaunoti multivides faili: %1$d</string>
@@ -1528,7 +1526,7 @@
     <string name="clipboard_backup_import_completed">Starpliktuves importēšana pabeigta.</string>
     <string name="clipboard_backup_import_merge_note">Importētie ieraksti tiek apvienoti ar esošo vēsturi, neko nepārrakstot.</string>
     <string name="clipboard_backup_import_failed_title">Starpliktuves importēšana neizdevās</string>
-    <string name="clipboard_backup_import_failed">Neizdevās importēt starpliktuves vēsturi:\n\n%1$s\n\nPārliecinieties, ka fails ir derīgs CleverKeys starpliktuves dublējums.</string>
+    <string name="clipboard_backup_import_failed">Neizdevās importēt starpliktuves vēsturi:\n\n%1$s\n\nPārliecinieties, ka fails ir derīgs Ortix Tastiera starpliktuves dublējums.</string>
     <string name="clipboard_backup_zip_export_success_title">Pilna starpliktuves eksportēšana veiksmīga</string>
     <string name="clipboard_backup_zip_saved">Starpliktuves dublējums ar multividi saglabāts.</string>
     <string name="clipboard_backup_zip_restore_hint">Lai atgūtu visus ierakstus, tostarp attēlus, video un citu multividi, atjaunojiet ar pogu Importēt ZIP.</string>
@@ -1538,7 +1536,7 @@
     <string name="clipboard_backup_zip_import_completed">Pilnā starpliktuves importēšana pabeigta.</string>
     <string name="clipboard_backup_zip_media_restored_note">Visi multivides faili un sīktēli ir atjaunoti.</string>
     <string name="clipboard_backup_zip_import_failed_title">Starpliktuves ZIP importēšana neizdevās</string>
-    <string name="clipboard_backup_zip_import_failed">Neizdevās importēt starpliktuves ZIP:\n\n%1$s\n\nPārliecinieties, ka fails ir derīgs CleverKeys starpliktuves ZIP dublējums.</string>
+    <string name="clipboard_backup_zip_import_failed">Neizdevās importēt starpliktuves ZIP:\n\n%1$s\n\nPārliecinieties, ka fails ir derīgs Ortix Tastiera starpliktuves ZIP dublējums.</string>
     <string name="dictionary_backup_export_success_title">Vārdnīcas eksportēšana veiksmīga</string>
     <string name="dictionary_backup_export_disabled_words">Atspējotie vārdi: %1$d</string>
     <string name="dictionary_backup_export_failed_title">Vārdnīcas eksportēšana neizdevās</string>
@@ -1554,9 +1552,9 @@
     <string name="gif_replace_dialog_body">“%1$s” jau ir instalēta. Vai aizstāt to ar atlasīto failu? (Atkārtoti importējot pārbūvētu pakotni, tiek atjaunināti tās GIF.)</string>
     <string name="gif_replace_dialog_confirm">Aizstāt</string>
     <string name="pack_share_confirm_title">Vai importēt šo pakotni?</string>
-    <string name="pack_share_confirm_body_language">Cita lietotne nosūtīja CleverKeys valodas pakotni: %1$s. Importējiet to tikai tad, ja uzticaties tās avotam.</string>
-    <string name="pack_share_confirm_body_voice">Cita lietotne nosūtīja CleverKeys balss pakotni: %1$s. Importējiet to tikai tad, ja uzticaties tās avotam.</string>
-    <string name="pack_share_confirm_body_gif">Cita lietotne nosūtīja CleverKeys GIF pakotni: %1$s. Importējiet to tikai tad, ja uzticaties tās avotam.</string>
+    <string name="pack_share_confirm_body_language">Cita lietotne nosūtīja Ortix Tastiera valodas pakotni: %1$s. Importējiet to tikai tad, ja uzticaties tās avotam.</string>
+    <string name="pack_share_confirm_body_voice">Cita lietotne nosūtīja Ortix Tastiera balss pakotni: %1$s. Importējiet to tikai tad, ja uzticaties tās avotam.</string>
+    <string name="pack_share_confirm_body_gif">Cita lietotne nosūtīja Ortix Tastiera GIF pakotni: %1$s. Importējiet to tikai tad, ja uzticaties tās avotam.</string>
     <string name="pack_share_confirm_replaces">Tā aizstāj instalēto pakotni %1$s.</string>
     <string name="pack_share_confirm_import">Importēt</string>
     <string name="gif_toast_pack_removed">GIF pakotne noņemta</string>
@@ -1715,7 +1713,7 @@
     </plurals>
 
     <!-- 2026-09-29 hardcoded-UI sweep (activities): launcher, dictionary, layouts, short swipes, themes, playground, manifest labels (reviewer=model) -->
-    <string name="launcher_step_enable_desc">Ieslēdziet CleverKeys sistēmas iestatījumos</string>
+    <string name="launcher_step_enable_desc">Ieslēdziet Ortix Tastiera sistēmas iestatījumos</string>
     <string name="launcher_step_select_desc">Mainiet noklusējuma ievades metodi</string>
     <string name="launcher_step_calibrate_desc">Konfigurējiet līdz 8 apakštaustiņu darbībām katram taustiņam</string>
     <string name="dict_tab_active">Aktīvie</string>
@@ -1790,9 +1788,9 @@
     <string name="calibration_legend_short_range">Min. - Maks.</string>
     <string name="calibration_legend_long_range">&gt; Maks.</string>
     <string name="calibration_percent_value">%1$d%%</string>
-    <string name="theme_builtin_cleverkeysdark_name">CleverKeys tumšā</string>
+    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera tumšā</string>
     <string name="theme_builtin_cleverkeysdark_desc">Tumši violeta ar sudraba akcentiem</string>
-    <string name="theme_builtin_cleverkeyslight_name">CleverKeys gaišā</string>
+    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera gaišā</string>
     <string name="theme_builtin_cleverkeyslight_desc">Sudraba taustiņi ar violetiem akcentiem</string>
     <string name="theme_builtin_dark_name">Tumšā</string>
     <string name="theme_builtin_dark_desc">Klasiska tumšā tēma ar ziliem akcentiem</string>
@@ -1829,7 +1827,7 @@
     <string name="theme_section_looks">Pazīstami izskati</string>
     <string name="theme_looks_desc">Pazīstamu tālruņa tastatūru krāsas un taustiņu formas; gaišais vai tumšais režīms seko sistēmai. Nav saistīts ar Apple, Google, Microsoft vai Samsung.</string>
     <string name="theme_section_scenes">Ainas</string>
-    <string name="theme_scenes_desc">CleverKeys taustiņi virs gleznotas ainas, kas spīd tiem cauri. Tā maigi kustas; to var izslēgt sadaļā Izskats → Animētas ainas.</string>
+    <string name="theme_scenes_desc">Ortix Tastiera taustiņi virs gleznotas ainas, kas spīd tiem cauri. Tā maigi kustas; to var izslēgt sadaļā Izskats → Animētas ainas.</string>
     <string name="theme_look_aurora_desc">Ziemeļblāzmas aizkari un mirdzošas zvaigznes aiz taustiņiem, ko zīmē tikai to kontūra</string>
     <string name="theme_look_meadow_name">Pļava</string>
     <string name="theme_look_meadow_desc">Saulaina pļava zelta stundā: šūpojoša zāle, pļavas puķes un lidojoši ziedputekšņi</string>
@@ -1852,7 +1850,7 @@
     <string name="theme_toast_applying">Lieto tēmu: %1$s</string>
     <string name="theme_default_custom_name">Mana tēma</string>
     <string name="theme_save_failed">Neizdevās saglabāt tēmu. Jūsu izmaiņas joprojām ir atvērtas.</string>
-    <string name="theme_limit_reached">Jums jau ir lielākais pielāgoto tēmu skaits, ko CleverKeys glabā. Izdzēsiet vienu, lai saglabātu jaunu tēmu.</string>
+    <string name="theme_limit_reached">Jums jau ir lielākais pielāgoto tēmu skaits, ko Ortix Tastiera glabā. Izdzēsiet vienu, lai saglabātu jaunu tēmu.</string>
     <string name="swipe_debug_session_intro">=== Swipe Playground sesija sākta ===\nVelciet teksta laukā augstāk. Katrs vilkums parāda savu kandidātu rangu\nun tiek ierakstīts (punkti + taustiņu ģeometrija + rangs + apstiprinātais vārds).</string>
     <string name="swipe_debug_log_cleared_banner">Žurnāli notīrīti. Gaida vilkumu...</string>
     <string name="swipe_debug_toast_logs_cleared">Žurnāli notīrīti</string>
@@ -1867,7 +1865,7 @@
     <string name="swipe_debug_clear_traces_playground">Tikai Playground</string>
     <string name="swipe_debug_clear_traces_all">Visi vilkumu dati</string>
     <string name="swipe_debug_clear_traces_message">Vai dzēst ierakstītās vilkumu trajektorijas no šīs ierīces?\n\n“%1$s” noņem šajā ekrānā ierakstītās trajektorijas; “%2$s” noņem arī trajektorijas no globālās ML kolekcijas.</string>
-    <string name="manifest_ime_service_label">CleverKeys tastatūra</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera tastatūra</string>
     <string name="manifest_backup_restore_label">Dublēšana un atjaunošana</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="zero">Notīrīts %1$d trajektoriju</item>
@@ -1902,9 +1900,9 @@
     <string name="short_swipe_intent_no_app">Nav atrasta lietotne darbībai: %1$s</string>
     <string name="short_swipe_intent_app_not_found">Nolūkam (intent) nav atrasta lietotne</string>
     <string name="short_swipe_intent_permission_denied">Nolūkam (intent) liegta atļauja</string>
-    <string name="short_swipe_intent_termux_refused">Termux noraidīja: CleverKeys nav Termux atļaujas RUN_COMMAND</string>
+    <string name="short_swipe_intent_termux_refused">Termux noraidīja: Ortix Tastiera nav Termux atļaujas RUN_COMMAND</string>
     <string name="short_swipe_intent_missing_target">Nolūkam (intent) jābūt norādītai darbībai vai pakotnes nosaukumam</string>
-    <string name="short_swipe_intent_own_app">Nolūks (intent) nevar atvērt pašu CleverKeys vai tā iekšējās darbības. Tā vietā piešķiriet atbilstošo komandu.</string>
+    <string name="short_swipe_intent_own_app">Nolūks (intent) nevar atvērt pašu Ortix Tastiera vai tā iekšējās darbības. Tā vietā piešķiriet atbilstošo komandu.</string>
     <string name="short_swipe_intent_uri_no_scheme">Nederīgs URI (trūkst shēmas): %1$s</string>
     <string name="short_swipe_pinned_read_failed">Neizdevās nolasīt piesprausto ierakstu</string>
     <string name="intent_preset_open_browser">Atvērt pārlūku</string>
@@ -2087,11 +2085,11 @@
     </plurals>
     <!-- 2026-09-30 i18n: typed import/export/backup failure reasons and settings-import skip kinds (reviewer=model) -->
     <string name="io_error_file_not_found">Failu neizdevās atrast vai atvērt.</string>
-    <string name="io_error_permission_denied">CleverKeys nav atļauts piekļūt šim failam.</string>
+    <string name="io_error_permission_denied">Ortix Tastiera nav atļauts piekļūt šim failam.</string>
     <string name="io_error_invalid_format">Faila formāts nav tāds, kāds gaidīts, vai fails ir bojāts.</string>
-    <string name="io_error_newer_version">Fails ir izveidots ar jaunāku CleverKeys versiju. Atjauniniet lietotni un mēģiniet vēlreiz.</string>
+    <string name="io_error_newer_version">Fails ir izveidots ar jaunāku Ortix Tastiera versiju. Atjauniniet lietotni un mēģiniet vēlreiz.</string>
     <string name="io_error_out_of_space">Nepietiek krātuves vietas.</string>
-    <string name="io_error_too_large">Fails ir lielāks, nekā CleverKeys var droši importēt.</string>
+    <string name="io_error_too_large">Fails ir lielāks, nekā Ortix Tastiera var droši importēt.</string>
     <string name="io_error_wrong_password_or_corrupt">Nepareiza dublējuma parole, vai fails ir bojāts vai mainīts.</string>
     <string name="io_error_no_backup_password">Šis dublējums ir šifrēts, un dublējuma parole nav pieejama.</string>
     <string name="io_error_backup_password_unreadable">Saglabāto dublējuma paroli šajā ierīcē vairs nevar nolasīt. Iestatiet to vēlreiz sadaļā Iestatījumi → Dublēšana un atjaunošana.</string>
@@ -2138,7 +2136,7 @@
     <string name="cmd_copy">Kopēt</string>
     <string name="cmd_copy_desc">Kopēt atlasīto tekstu starpliktuvē</string>
     <string name="cmd_copy_private">Privāta kopēšana</string>
-    <string name="cmd_copy_private_desc">Kopēt atlasi tikai CleverKeys — nekad sistēmas starpliktuvē</string>
+    <string name="cmd_copy_private_desc">Kopēt atlasi tikai Ortix Tastiera — nekad sistēmas starpliktuvē</string>
     <string name="cmd_paste">Ielīmēt</string>
     <string name="cmd_paste_desc">Ielīmēt no starpliktuves</string>
     <string name="cmd_cut">Izgriezt</string>
@@ -2816,7 +2814,7 @@
     <string name="key_descr_voice_input">Balss ievade</string>
     <string name="voice_status_loading">Notiek balss modeļa ielāde…</string>
     <string name="voice_status_listening">Klausās…</string>
-    <string name="voice_chooser_builtin">CleverKeys balss ievade (bezsaistē)</string>
+    <string name="voice_chooser_builtin">Ortix Tastiera balss ievade (bezsaistē)</string>
     <string name="bar_quote_open">“</string>
     <string name="bar_quote_close">”</string>
     <string name="voice_stop_descr">Apturēt diktēšanu un saglabāt tekstu</string>
@@ -2828,7 +2826,7 @@
     <string name="voice_msg_need_pack">Nav instalēta neviena balss pakotne. Importējiet to sadaļā Iestatījumi → Balss ievade.</string>
     <string name="voice_msg_tap_again">Vēlreiz pieskarieties taustiņam, lai atvērtu iestatījumus.</string>
     <string name="voice_msg_permission">Balss ievadei nepieciešama piekļuve mikrofonam.</string>
-    <string name="voice_msg_blocked">Piekļuve mikrofonam ir bloķēta. Atļaujiet to lietotnei CleverKeys sistēmas iestatījumos.</string>
+    <string name="voice_msg_blocked">Piekļuve mikrofonam ir bloķēta. Atļaujiet to lietotnei Ortix Tastiera sistēmas iestatījumos.</string>
     <string name="voice_msg_password">Balss ievade nav pieejama paroļu laukos.</string>
     <string name="voice_msg_mic_unavailable">Mikrofons pašlaik nav pieejams.</string>
     <string name="voice_msg_engine_error">Balss ievade apturēta: runas modelim radās kļūda.</string>
@@ -2853,16 +2851,16 @@
     <string name="voice_pack_remove_title">Noņemt %1$s?</string>
     <string name="voice_pack_remove_body">Pakotnes faili tiks noņemti no šīs ierīces. Balss ievadei ir nepieciešama balss pakotne. Šo pakotni vēlāk var importēt atkārtoti.</string>
     <string name="voice_pack_busy">Joprojām notiek citas balss pakotnes importēšana vai noņemšana. Mēģiniet vēlreiz, kad tā būs pabeigta.</string>
-    <string name="voice_pack_unsupported">Pakotnei %1$s nepieciešama jaunāka CleverKeys versija, un to nevar izmantot.</string>
-    <string name="voice_permission_blocked_desc">Piekļuve mikrofonam ir bloķēta lietotnei CleverKeys. Atļaujiet to sistēmas iestatījumos, lai izmantotu balss ievades funkciju.</string>
+    <string name="voice_pack_unsupported">Pakotnei %1$s nepieciešama jaunāka Ortix Tastiera versija, un to nevar izmantot.</string>
+    <string name="voice_permission_blocked_desc">Piekļuve mikrofonam ir bloķēta lietotnei Ortix Tastiera. Atļaujiet to sistēmas iestatījumos, lai izmantotu balss ievades funkciju.</string>
     <string name="voice_open_app_settings">Atvērt lietotnes iestatījumus</string>
     <string name="voice_permission_blocked_title">Piekļuve mikrofonam ir bloķēta</string>
-    <string name="voice_permission_blocked_steps">Android vairs nerāda mikrofona pieprasījumu lietotnei CleverKeys. Lietotnes informācijā atveriet Atļaujas → Mikrofons un izvēlieties Atļaut. Balss ievade ieslēgsies, kad atgriezīsieties.</string>
+    <string name="voice_permission_blocked_steps">Android vairs nerāda mikrofona pieprasījumu lietotnei Ortix Tastiera. Lietotnes informācijā atveriet Atļaujas → Mikrofons un izvēlieties Atļaut. Balss ievade ieslēgsies, kad atgriezīsieties.</string>
     <string name="voice_pack_error_not_voice_pack">Šis fails nav balss pakotne.</string>
     <string name="voice_pack_error_invalid_manifest">Balss pakotnes manifests ir bojāts vai nederīgs.</string>
     <string name="voice_pack_error_invalid_id">Balss pakotne norāda nederīgu ID: %1$s</string>
     <string name="voice_pack_error_sample_rate">Balss pakotne ieraksta ar %1$d Hz; tiek atbalstīts tikai 16000 Hz.</string>
-    <string name="voice_pack_error_needs_newer_app">Šai balss pakotnei nepieciešama jaunāka CleverKeys versija.</string>
+    <string name="voice_pack_error_needs_newer_app">Šai balss pakotnei nepieciešama jaunāka Ortix Tastiera versija.</string>
     <string name="voice_pack_error_too_many_entries">Balss pakotnē ir vairāk nekā %1$d failu.</string>
     <string name="settings_support_title">Atbalstīt CleverKeys</string>
     <string name="settings_support_body">CleverKeys ir bezmaksas, atvērtā koda, bez reklāmām un sargā privātumu. Palīdziet atbalstīt tā turpmāko izstrādi.</string>

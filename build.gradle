@@ -146,8 +146,8 @@ dependencies {
 // VERSIONING - F-Droid compatible (checkupdates does not parse ext values)
 // =============================================================================
 // UPDATE ONLY THESE THREE VALUES FOR A NEW RELEASE:
-ext.VERSION_MAJOR = 2
-ext.VERSION_MINOR = 0
+ext.VERSION_MAJOR = 0
+ext.VERSION_MINOR = 1
 ext.VERSION_PATCH = 0
 // =============================================================================
 // DERIVED VALUES (auto-calculated, do not edit):
@@ -230,7 +230,7 @@ android {
   // Removed explicit buildToolsVersion - both GitHub and F-Droid use AGP 8.8.2 default
 
   defaultConfig {
-    applicationId "tribixbite.cleverkeys"
+    applicationId "it.ortix.tastiera"
     // ARC-113 (2026-09-03): maintainer approved 21 → 24 to unblock the 16 KB-page-
     // aligned onnxruntime upgrade (see the dependency-line note above). README /
     // fastlane "Android 5.0+" claims become "Android 7.0+" — tracked as follow-up.
@@ -513,7 +513,7 @@ android {
       shrinkResources true
       debuggable false
       proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
-      resValue "string", "app_name", "CleverKeys"
+      resValue "string", "app_name", "Ortix Tastiera"
       // Verbose logging: enabled for local builds, disabled for CI/production
       buildConfigField "boolean", "ENABLE_VERBOSE_LOGGING", isLocalBuild ? "true" : "false"
       // REPRODUCIBILITY: Only sign during build if non-empty keystore provided
@@ -534,7 +534,7 @@ android {
       // Translation QA (2026-09-29): generate en-XA (accented, ~30% longer) and ar-XB (RTL)
       // pseudolocales for visual long-text/RTL checks. DEBUG ONLY — release stays false.
       pseudoLocalesEnabled true
-      resValue "string", "app_name", "CleverKeys (Debug)"
+      resValue "string", "app_name", "Ortix Tastiera (prova)"
       resValue "bool", "debug_logs", "true"
       buildConfigField "boolean", "ENABLE_VERBOSE_LOGGING", "true"
       signingConfig signingConfigs.debug
@@ -558,9 +558,9 @@ android {
       if (abi != null) {
         def abiCode = rootProject.ext.abiCodes.get(abi, 0)
         output.versionCodeOverride = variant.versionCode * 10 + abiCode
-        output.outputFileName = "CleverKeys-v${variant.versionName}-${abi}.apk"
+        output.outputFileName = "OrtixTastiera-v${variant.versionName}-${abi}.apk"
       } else {
-        output.outputFileName = "CleverKeys-v${variant.versionName}-universal.apk"
+        output.outputFileName = "OrtixTastiera-v${variant.versionName}-universal.apk"
       }
     }
   }
@@ -725,6 +725,12 @@ tasks.register('runPureTests', JavaExec) {
   description = 'Run pure JVM tests via JUnitCore (works on ARM64)'
 
   def pureTestClasses = [
+    // Ortix Tastiera: cartella condivisa
+    'it.ortix.tastiera.sync.FormatoTest',
+    'it.ortix.tastiera.sync.SincronizzatoreTest',
+    'it.ortix.tastiera.sync.PoliticaChiaviTest',
+    'it.ortix.tastiera.sync.SegnaleSyncthingTest',
+    'it.ortix.tastiera.RiservatezzaTest',
     // 2026-12-03 (audit H10): the runner of both tiers prints the skip count and the skipped tests.
     'tribixbite.cleverkeys.testsupport.SkipReportingRunnerTest',
     // 2026-12-03: on CI, ONNX Runtime must load, or the CTC swipe replay tests skip silently.
@@ -1609,6 +1615,7 @@ tasks.register('runPureTests', JavaExec) {
     'tribixbite.cleverkeys.swipe.CtcSwissFrenchLayoutReplayTest',
     // 2026-10-25 maintainer report: bépo `été` over the é key decoded `tp` — accented TOP-LEVEL
     // keys get CTC alias slots folded into their base letter (bépo, QWERTZ de, se, es, fr_ch).
+    'it.ortix.tastiera.SwipeItalianoTest',
     'tribixbite.cleverkeys.swipe.CtcAccentKeyLayoutReplayTest',
     'tribixbite.cleverkeys.swipe.ContractionCollisionDataTest',
     // ARC-010 (2026-08-28): the six shipped assets/bigrams/*.json tables were read by
@@ -1702,7 +1709,7 @@ tasks.register('runPureTests', JavaExec) {
   // Allow single test via -PtestClass=ClassName (or several: -PtestClass=A,sub.B)
   if (project.hasProperty('testClass')) {
     def cls = project.property('testClass')
-    args = cls.toString().split(',').collect { "tribixbite.cleverkeys.${it.trim()}" }
+    args = cls.toString().split(",").collect { it.trim().startsWith("it.ortix.") ? it.trim() : "tribixbite.cleverkeys.${it.trim()}" }
   } else {
     args = pureTestClasses
   }
@@ -2509,7 +2516,7 @@ tasks.register('runMockTests', JavaExec) {
   // Allow single test via -PtestClass=ClassName (or several: -PtestClass=A,sub.B)
   if (project.hasProperty('testClass')) {
     def cls = project.property('testClass')
-    args = cls.toString().split(',').collect { "tribixbite.cleverkeys.${it.trim()}" }
+    args = cls.toString().split(",").collect { it.trim().startsWith("it.ortix.") ? it.trim() : "tribixbite.cleverkeys.${it.trim()}" }
   } else if (project.hasProperty('mockShard')) {
     // -PmockShard=<index>/<count>: every count-th class from index (round robin), so the shards
     // partition the tier exactly. CI runs the shards as parallel jobs (the tier was 14 of the
@@ -2657,7 +2664,7 @@ tasks.named("preBuild") {
 tasks.register('generateSettingsSearchIndex') {
   def src = file("src/main/kotlin/tribixbite/cleverkeys/activities/SettingsActivity.kt")
   def sectionsDir = fileTree("src/main/kotlin/tribixbite/cleverkeys/ui/settings/sections") { include "*.kt" }
-  def strings = file("res/values/strings.xml")
+  def strings = files("res/values/strings.xml", "res/values/ortix.xml")
   def script = file("scripts/generate_settings_search_index.py")
   def outKt = file("build/generated/search/kotlin/tribixbite/cleverkeys/SettingsSearchIndex.kt")
   inputs.files(src, strings, script)

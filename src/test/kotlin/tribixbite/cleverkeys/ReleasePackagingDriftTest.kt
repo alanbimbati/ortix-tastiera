@@ -106,7 +106,7 @@ class ReleasePackagingDriftTest {
                 .containsMatchIn(buildGradle)
         ).isTrue()
         assertWithMessage("per-ABI outputs must carry the ABI in the filename (release assets)")
-            .that(buildGradle).contains("CleverKeys-v\${variant.versionName}-\${abi}.apk")
+            .that(buildGradle).contains("OrtixTastiera-v\${variant.versionName}-\${abi}.apk")
     }
 
     @Test
@@ -331,7 +331,7 @@ class ReleasePackagingDriftTest {
 
         // Release resolution: defaultConfig applicationId with no release suffix.
         val appId = Regex("""applicationId\s+"([^"]+)"""").find(buildGradle)?.groupValues?.get(1)
-        assertThat(appId).isEqualTo("tribixbite.cleverkeys")
+        assertThat(appId).isEqualTo("it.ortix.tastiera")
         // Inside buildTypes: signingConfigs has release/debug blocks of its own.
         val buildTypes = buildGradle.substringAfter("  buildTypes {")
         assertThat(buildTypes).isNotEqualTo(buildGradle)
@@ -339,7 +339,7 @@ class ReleasePackagingDriftTest {
         assertWithMessage("release must keep the bare applicationId (v1.5.0 permission name)")
             .that(releaseBlock).doesNotContain("applicationIdSuffix")
         assertThat("$appId.permission.SET_DEBUG_MODE")
-            .isEqualTo("tribixbite.cleverkeys.permission.SET_DEBUG_MODE")
+            .isEqualTo("it.ortix.tastiera.permission.SET_DEBUG_MODE")
         val debugBlock = buildTypes.substringAfter("    debug {").substringBefore("\n    }")
         assertWithMessage("debug needs its own applicationId to coexist")
             .that(debugBlock).contains("applicationIdSuffix '.debug'")

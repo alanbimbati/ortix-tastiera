@@ -165,13 +165,13 @@ class LayoutCatalogueTest {
     }
 
     @Test
-    fun catalogue_defaultLayoutIsUsQwertyAtIndexOne() {
+    fun catalogue_defaultLayoutIsItalianQwertyAtIndexOne() {
         val values = stringArray("pref_layout_values")
         val entries = stringArray("pref_layout_entries")
         // Index 1 is the first concrete layout after the `system` sentinel — the one a user
         // lands on when they pick a layout explicitly for the first time.
-        assertThat(values[1]).isEqualTo("latn_qwerty_us")
-        assertThat(entries[1]).isEqualTo("QWERTY (US)")
+        assertThat(values[1]).isEqualTo("latn_qwerty_it")
+        assertThat(entries[1]).isEqualTo("QWERTY (Italiano)")
     }
 
     // =========================================================================

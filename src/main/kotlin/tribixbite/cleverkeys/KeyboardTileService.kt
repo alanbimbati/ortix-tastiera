@@ -174,7 +174,7 @@ class KeyboardTileService : TileService() {
 
         tile.state = if (isCurrent) Tile.STATE_ACTIVE else Tile.STATE_INACTIVE
         tile.label = appName
-        // The monochrome raccoon mask; the shade tints it (a colour icon renders as a solid shape).
+        // The monochrome sprout mark; the shade tints it (a colour icon renders as a solid shape).
         tile.icon = Icon.createWithResource(this, R.drawable.ic_qs_tile)
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
             tile.subtitle = getString(KeyboardTileDecision.subtitleFor(action))

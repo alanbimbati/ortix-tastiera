@@ -210,9 +210,8 @@ internal val SETTINGS_DEFAULTS: Map<String, PrefValue> = mapOf(
     // NOTE (F-7, 2026-09-06): the five cgr_* keys that sat here are now in
     // SettingsValidation.DEPRECATED_KEYS — their SwipeCalibrationActivity died
     // with the neural engine (2026-08-18) and NO reader or writer remained, yet
-    // they were being seeded into every settings export. Only
-    // has_visited_calibration in that block is still live (LauncherActivity).
-    "has_visited_calibration" to PrefValue.Bool(false),
+    // they were being seeded into every settings export. Ortix: has_visited_calibration
+    // joined them when the start screen's third step became the shared folder.
 
     // NOTE (F-6, 2026-09-06): pin_entry_enabled moved to DEPRECATED_KEYS. The
     // Pin Entry Layout switch now writes `number_entry_layout` (above) directly;
@@ -261,6 +260,7 @@ internal val SETTINGS_DEFAULTS: Map<String, PrefValue> = mapOf(
     // ── Privacy / debug / accessibility ──────────────────────────────
     "debug_enabled" to PrefValue.Bool(Defaults.DEBUG_ENABLED),
     // MASTER on-device learning gate (Task A 2026-08-06) — opt-OUT, default ON
+    "ortix_incognito" to PrefValue.Bool(false),
     "on_device_learning_enabled" to PrefValue.Bool(Defaults.ON_DEVICE_LEARNING_ENABLED),
     // Use of already-learned data (G3, 2026-11-29): Booleans, exported and imported like any setting.
     "next_word_use_learned" to PrefValue.Bool(Defaults.NEXT_WORD_USE_LEARNED),

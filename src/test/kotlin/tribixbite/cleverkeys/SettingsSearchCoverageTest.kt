@@ -43,7 +43,7 @@ class SettingsSearchCoverageTest {
     // name -> text map from res/values/strings.xml, mirroring the generator's resolution
     // (after the 2026-07-20 WP8 extraction, control titles are stringResource refs).
     private val stringResources: Map<String, String> by lazy {
-        val xml = File("res/values/strings.xml").readText()
+        val xml = File("res/values/strings.xml").readText() + File("res/values/ortix.xml").readText()
         Regex("""<string name="([^"]+)"[^>]*>([^<]*)</string>""")
             .findAll(xml)
             .associate { it.groupValues[1] to it.groupValues[2].replace("\\'", "'").replace("&amp;", "&") }
@@ -267,7 +267,7 @@ class SettingsSearchCoverageTest {
      * Before 2026-09-30 only `backup_restore` did: "Help & FAQ", every FAQ question, Privacy and
      * GIF import expanded their section and never scrolled (device check, fa UI). The id must
      * appear as a string literal somewhere under ui/settings (a `sectionId = "…"`, a FAQ item's
-     * id, a control's highlight id). `whats_new` opens a URL instead and is exempt.
+     * id, a control's highlight id).
      */
     /**
      * Pixel 2026-11-24: Settings search for "language pack" found nothing. The generator indexes
@@ -292,7 +292,6 @@ class SettingsSearchCoverageTest {
             .map { it.substringBefore("\n        )") }
             .filterNot { "::class.java" in it }
             .mapNotNull { Regex("""settingId\s*=\s*"([a-z0-9_]+)"""").find(it)?.groupValues?.get(1) }
-            .filterNot { it == "whats_new" }
             .toSortedSet()
         check(inPageIds.size >= 5) { "Found only $inPageIds — the searchEntry scanner is broken, not a real pass." }
 

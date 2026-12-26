@@ -619,6 +619,9 @@ class SettingsActivity : ComponentActivity(), SharedPreferences.OnSharedPreferen
     internal var wordPredictionAdvancedExpanded: Boolean
         get() = settingsViewModel.wordPredictionAdvancedExpanded
         set(value) { settingsViewModel.wordPredictionAdvancedExpanded = value }
+    internal var tutteLeFunzioni: Boolean
+        get() = settingsViewModel.tutteLeFunzioni
+        set(value) { settingsViewModel.tutteLeFunzioni = value }
     internal var activitiesSectionExpanded: Boolean  // Activities at top, default expanded
         get() = settingsViewModel.activitiesSectionExpanded
         set(value) { settingsViewModel.activitiesSectionExpanded = value }
@@ -827,6 +830,7 @@ class SettingsActivity : ComponentActivity(), SharedPreferences.OnSharedPreferen
             searchEntry(R.string.advanced_custom_terminal_title, listOf("terminal", "packages", "whitelist", "allowlist", "ssh", "remote", "desktop", "rustdesk", "vnc"), "advanced", expandSection = { advancedSectionExpanded = true }, settingId = "custom_terminal_packages"),
             // Titles are the screens' own string resources, so they read exactly like the
             // screen they open, in the UI language.
+            searchEntry(R.string.sync_titolo, listOf("syncthing", "sync", "sincronizza", "conflict", "conflitti", "folder", "cartella", "undo"), "activities", it.ortix.tastiera.sync.SyncActivity::class.java),
             searchEntry(R.string.activities_theme_title, listOf("color", "dark mode", "light", "appearance", "theme"), "activities", ThemeSettingsActivity::class.java),
             searchEntry(R.string.activities_dictionary_title, listOf("words", "custom", "disabled", "vocabulary"), "activities", DictionaryManagerActivity::class.java),
             searchEntry(R.string.activities_layout_title, listOf("keyboard layout", "qwerty", "azerty"), "activities", LayoutManagerActivity::class.java),
@@ -836,7 +840,6 @@ class SettingsActivity : ComponentActivity(), SharedPreferences.OnSharedPreferen
             searchEntry(R.string.activities_calibration_title, listOf("calibrate", "practice", "tutorial", "test"), "gestureTuning", ShortSwipeCalibrationActivity::class.java, gatedBy = "short_gestures", settingId = "short_swipe_calibration"),
             searchEntry(R.string.activities_extra_keys_title, listOf("toolbar", "arrows", "numbers", "accent", "dead key"), "activities", ExtraKeysConfigActivity::class.java),
             searchEntry(R.string.settings_section_backup_restore, listOf("backup", "export", "import", "restore", "zip", "preview", "deselect"), "backupRestore", expandSection = { backupRestoreSectionExpanded = true }, settingId = "backup_restore"),
-            searchEntry(R.string.activities_whats_new_title, listOf("changelog", "release", "update", "features", "version"), "activities", settingId = "whats_new"),
             searchEntry(R.string.swipe_full_geometric_settings, listOf("geometric", "shape", "shark", "swipe engine", "tolerance"), "swipeTyping", GeometricSettingsActivity::class.java),
             // The Geometric screen's own sliders open that screen (three rows, all on screen).
             searchEntry(R.string.geo_settings_max_suggestions_title, listOf("geometric", "suggestions", "candidates"), "swipeTyping", GeometricSettingsActivity::class.java),

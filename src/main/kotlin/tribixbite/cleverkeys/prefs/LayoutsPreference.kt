@@ -421,7 +421,8 @@ class LayoutsPreference(ctx: Context, attrs: AttributeSet?) : ListGroupPreferenc
         private const val THEME_FIELD = "theme"
         /** JSON field of a modified copy's built-in origin ([CustomLayout.origin]). */
         private const val ORIGIN_FIELD = "origin"
-        val DEFAULT: List<Layout> = listOf(SystemLayout())
+        // Ortix: italiano predefinito, qualunque sia la lingua del telefono.
+        val DEFAULT: List<Layout> = listOf(NamedLayout("latn_qwerty_it"))
         val SERIALIZER: ListGroupPreference.Serializer<Layout> = Serializer()
 
         /** Obtained from [res/values/layouts.xml]. */

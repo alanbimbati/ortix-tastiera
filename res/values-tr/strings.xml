@@ -30,7 +30,7 @@
     <string name="key_descr_change_method">Klavye değiştir</string>
     <string name="key_descr_voice_typing">Sesle yazma</string>
     <string name="key_descr_copy">Kopyala</string>
-    <string name="key_descr_copy_private">Özel kopyala (yalnızca CleverKeys içine, sistem panosuna değil)</string>
+    <string name="key_descr_copy_private">Özel kopyala (yalnızca Ortix Tastiera içine, sistem panosuna değil)</string>
     <string name="key_descr_paste">Yapıştır</string>
     <string name="key_descr_cut">Kes</string>
     <string name="key_descr_selectAll">Tümünü seç</string>
@@ -100,8 +100,8 @@
     <string name="clipboard_edit_error">Kayıt güncellenemedi</string>
 
     <!-- #156 Private copy -->
-    <string name="private_copy_toolbar_label">CleverKeys: Özel kopya</string>
-    <string name="private_copy_toast">Gizli olarak CleverKeys\'e kopyalandı</string>
+    <string name="private_copy_toolbar_label">Ortix Tastiera: Özel kopya</string>
+    <string name="private_copy_toast">Gizli olarak Ortix Tastiera\'e kopyalandı</string>
     <string name="private_copy_expose_dialog_title">Sistem panosuna kopyalansın mı?</string>
     <string name="private_copy_expose_dialog_message">Bu kayıt gizli olarak kopyalanmıştı. Sistem panosuna kopyalamak, metni ön plandaki uygulamaya ve diğer pano yöneticilerine açık hale getirir. Yine de kopyalansın mı?</string>
     <string name="private_copy_expose_dialog_confirm">Yine de kopyala</string>
@@ -115,7 +115,7 @@
     <string name="clipboard_filter_private_only_hint">Yalnızca gizli olarak kopyalanan kayıtları göster (🔒)</string>
 
     <!-- Settings Activity (Material 3) -->
-    <string name="settings_title">⚙️ CleverKeys Ayarları</string>
+    <string name="settings_title">⚙️ Ortix Tastiera Ayarları</string>
     <string name="settings_description">En iyi yazma deneyimi için klavye ayarlarınızı yapılandırın.</string>
 
     <!-- Swipe Typing Section -->
@@ -317,7 +317,7 @@
     <string name="short_swipe_reset_all_undo">Geri al</string>
     <string name="short_swipe_tap_hint">Kısa kaydırma hareketini özelleştirmek için aşağıdaki herhangi bir tuşa dokunun</string>
     <string name="short_swipe_instruction_title">Özelleştirmek için herhangi bir tuşa basın</string>
-    <string name="short_swipe_instruction_body">Aşağıdaki klavye gerçek CleverKeys klavyenizdir.\nBir tuşa kısa kaydırma eylemleri eklemek için ona dokunun.</string>
+    <string name="short_swipe_instruction_body">Aşağıdaki klavye gerçek Ortix Tastiera klavyenizdir.\nBir tuşa kısa kaydırma eylemleri eklemek için ona dokunun.</string>
 
     <!-- Tema ayarları / Theme Settings -->
     <string name="theme_settings_title">Klavye Temaları</string>
@@ -378,8 +378,6 @@
     <string name="activities_layout_desc">QWERTY, Dvorak, Colemak ve daha fazlası</string>
     <string name="activities_calibration_title">Kısa Kaydırma Kalibrasyonu</string>
     <string name="activities_calibration_desc">Hareket hassasiyetini pratik yaparak ayarla</string>
-    <string name="activities_whats_new_title">Yenilikler</string>
-    <string name="activities_whats_new_desc">En son özellikler ve değişiklik günlüğünü gör</string>
 
     <!-- Klavye testi / Test Keyboard -->
     <string name="test_keyboard_section_title">⌨️ Klavyeyi Test Et</string>
@@ -409,7 +407,7 @@
     <string name="accessibility_swipe_complete_title">Kaydırma Tamamlandı</string>
     <string name="accessibility_swipe_complete_desc">Kaydırma hareketi bittiğinde titreşim</string>
     <string name="advanced_ime_prompt_title">Varsayılan klavye hatırlatıcısı</string>
-    <string name="advanced_ime_prompt_desc">Her açılışta bir kez CleverKeys\'i varsayılan klavye yapmayı hatırlat. Bir daha sorulmaması için kapatın.</string>
+    <string name="advanced_ime_prompt_desc">Her açılışta bir kez Ortix Tastiera\'i varsayılan klavye yapmayı hatırlat. Bir daha sorulmaması için kapatın.</string>
     <string name="advanced_swipe_debug_log_title">Kaydırma Hata Ayıklama Günlüğü</string>
     <string name="advanced_swipe_debug_log_desc">Kaydırma hareketleri için gerçek zamanlı ardışık düzen analizi (logcat gerektirir)</string>
     <string name="advanced_detailed_logging_title">Ayrıntılı Günlük Kaydı</string>
@@ -459,11 +457,11 @@
     <string name="appearance_look_show_hints_title">Tanıdık görünümlerde hareket ipuçlarını göster</string>
     <string name="appearance_look_show_hints_desc">iOS, Gboard, SwiftKey ve Samsung tarzı görünümler köşe ipuçlarını bu klavyeler gibi gizler; tümünü göstermek için açın. Hareketler her iki durumda da çalışır.</string>
     <string name="appearance_look_key_preview_title">Tuş önizlemesi</string>
-    <string name="appearance_look_key_preview_desc">CleverKeys görünümü ile iOS, Gboard, SwiftKey ve Samsung tarzı görünümler basılan karakteri tuşun üstünde bir balonda gösterir.</string>
+    <string name="appearance_look_key_preview_desc">Ortix Tastiera görünümü ile iOS, Gboard, SwiftKey ve Samsung tarzı görünümler basılan karakteri tuşun üstünde bir balonda gösterir.</string>
     <string name="appearance_look_space_language_title">Boşluk tuşunda dil adı</string>
     <string name="appearance_look_space_language_desc">Samsung tarzı görünüm, Samsung Klavye gibi boşluk tuşunda geçerli dili gösterir.</string>
     <string name="appearance_look_backdrop_motion_title">Hareketli sahneler</string>
-    <string name="appearance_look_backdrop_motion_desc">Sahneler temaları (CleverKeys Aurora, Çayır, Dere, Dere taşları, Orman, Kar, Plaj) yavaşça hareket eder: kutup ışığı ve su süzülür, çimen ve yapraklar salınır, kar ve yağmur yağar. Yazarken duraklar, 20 saniye yazılmayınca durur; pil tasarrufunda, telefon ısındığında veya pil azaldığında hareketsiz kalır. Hareket ederken biraz daha fazla pil kullanır. Android 10 veya üstü.</string>
+    <string name="appearance_look_backdrop_motion_desc">Sahneler temaları (Ortix Tastiera Aurora, Çayır, Dere, Dere taşları, Orman, Kar, Plaj) yavaşça hareket eder: kutup ışığı ve su süzülür, çimen ve yapraklar salınır, kar ve yağmur yağar. Yazarken duraklar, 20 saniye yazılmayınca durur; pil tasarrufunda, telefon ısındığında veya pil azaldığında hareketsiz kalır. Hareket ederken biraz daha fazla pil kullanır. Android 10 veya üstü.</string>
     <string name="appearance_look_motion_speed_title">Sahne hızı</string>
     <string name="appearance_look_motion_speed_desc">Sahnelerin ne kadar hızlı hareket ettiği</string>
     <string name="appearance_look_motion_intensity_title">Sahne hareketi yoğunluğu</string>
@@ -551,11 +549,11 @@
     <string name="clipboard_reorder_unavailable">Yeniden sıralamak için aramayı ve filtreleri temizleyin</string>
     <string name="clipboard_reorder_moved">%2$d öğe içinde %1$d. konuma taşındı</string>
     <string name="clipboard_private_copy_other_apps_title">Diğer uygulamalarda özel kopyalama</string>
-    <string name="clipboard_private_copy_other_apps_desc">Diğer uygulamaların metin seçim menülerine \"Özel kopyala\" ekle. Seçili metni yalnızca CleverKeys\'e kopyalar — sistem panosuna asla. Etkinleştirmek diğer uygulamaların görebileceği bir uygulama girişi ekler.</string>
+    <string name="clipboard_private_copy_other_apps_desc">Diğer uygulamaların metin seçim menülerine \"Özel kopyala\" ekle. Seçili metni yalnızca Ortix Tastiera\'e kopyalar — sistem panosuna asla. Etkinleştirmek diğer uygulamaların görebileceği bir uygulama girişi ekler.</string>
     <string name="clipboard_sanitize_links_title">İzleme parametrelerini temizle</string>
     <string name="clipboard_sanitize_links_desc">Kopyaladığınız URL\'lerden utm_*, fbclid vb.\'yi kaldır. ClearURLs tarafından desteklenir.</string>
     <string name="clipboard_sanitize_system_title">Sistem panosunu da temizle</string>
-    <string name="clipboard_sanitize_system_desc">Kopyalanan bir URL temizlendiğinde sistem panosunun üzerine yaz, böylece herhangi bir uygulamaya yapıştırma işlemi — yalnızca CleverKeys paneli değil — temizlenmiş olur.</string>
+    <string name="clipboard_sanitize_system_desc">Kopyalanan bir URL temizlendiğinde sistem panosunun üzerine yaz, böylece herhangi bir uygulamaya yapıştırma işlemi — yalnızca Ortix Tastiera paneli değil — temizlenmiş olur.</string>
     <string name="clipboard_embed_enrich_title">Paylaşım için yerleştirmeleri zenginleştir</string>
     <string name="clipboard_embed_enrich_desc">x.com → fxtwitter.com, reddit.com → rxddit.com vb. olarak yeniden yaz.</string>
     <string name="clipboard_custom_rules_title">Özel kuralları kullan</string>
@@ -906,7 +904,7 @@
     <string name="gif_remove_all_body">Bu, içe aktarılan tüm GIF paketlerini, küçük resimleri ve veritabanını siler. Bu işlem geri alınamaz.</string>
     <string name="gif_remove_all_confirm">Tümünü Kaldır</string>
     <string name="gif_remove_pack_body">Bu, bu paketteki tüm GIF\'leri siler ve depolama alanını geri kazanır.</string>
-    <string name="privacy_section_intro">CleverKeys tamamen çevrimdışıdır — hiçbir veri cihazınızdan çıkmaz. Bu isteğe bağlı ayarlar verileri yerel olarak saklar; böylece inceleyebilir, dışa aktarabilir veya silebilirsiniz. Dışa aktarılan kaydırma verileri başka bir yerde model eğitmek için kullanılabilir.</string>
+    <string name="privacy_section_intro">Ortix Tastiera tamamen çevrimdışıdır — hiçbir veri cihazınızdan çıkmaz. Bu isteğe bağlı ayarlar verileri yerel olarak saklar; böylece inceleyebilir, dışa aktarabilir veya silebilirsiniz. Dışa aktarılan kaydırma verileri başka bir yerde model eğitmek için kullanılabilir.</string>
     <string name="privacy_on_device_learning_header">Cihaz Üzerinde Öğrenme</string>
     <string name="privacy_forget_learned_title">Öğrenilen veriler de unutulsun mu?</string>
     <string name="privacy_forget_learned_body">Öğrenme artık kapalı — yeni hiçbir şey kaydedilmeyecek. Zaten öğrenilmiş her şeyi de (ifade kalıpları, kelime kullanımı, öneri seçim geçmişi ve kaydırma düzeltmeleri) silmek ister misiniz? Bu işlem geri alınamaz.</string>
@@ -951,7 +949,7 @@
     <string name="help_open_wiki">Tam Wiki\'yi Aç</string>
     <string name="help_third_party_data">Üçüncü taraf verileri: Kelime listeleri wordfreq (CC BY-SA 4.0), FrequencyWords aracılığıyla OpenSubtitles (CC BY-SA 4.0), AOSP LatinIME (Apache-2.0) ve Swwiki (CC BY-SA 3.0) kaynaklıdır; İngilizce, Almanca, Fransızca, İtalyanca, Portekizce ve İsveççe kelime bağlamı Leipzig Corpora Collection (CC BY 4.0) ve Tatoeba (CC BY 2.0 FR) kaynaklıdır. Tam atıf, kaynak kodundaki NOTICE dosyasındadır.</string>
     <string name="licenses_title">Açık kaynak lisansları</string>
-    <string name="licenses_intro">CleverKeys, GNU General Public License v3.0 kapsamında özgür bir yazılımdır. Aşağıda listelenen üçüncü taraf bileşenleri ve verileri içerir; bildirimlerin ardından bunların kullandığı her lisansın tam metni yer alır.</string>
+    <string name="licenses_intro">Ortix Tastiera, GNU General Public License v3.0 kapsamında özgür bir yazılımdır. Aşağıda listelenen üçüncü taraf bileşenleri ve verileri içerir; bildirimlerin ardından bunların kullandığı her lisansın tam metni yer alır.</string>
     <string name="licenses_notices_header">Bildirimler</string>
     <string name="licenses_texts_header">Lisans metinleri</string>
     <string name="licenses_text_missing">Bu metin uygulama paketinde yok.</string>
@@ -1187,7 +1185,7 @@
     <string name="calibration_touch_here">👆 Buraya dokunun</string>
     <string name="calibration_min_readout">Min: %%%1$d</string>
     <string name="calibration_max_readout">Maks: %%%1$d</string>
-    <string name="launcher_logo_desc">CleverKeys Logosu</string>
+    <string name="launcher_logo_desc">Ortix Tastiera Logosu</string>
     <string name="launcher_tagline">Gizlilik, güç ve kontrol — beyinle birlikte.</string>
     <string name="launcher_step_enable">Klavyeyi Etkinleştir</string>
     <string name="launcher_step_select">Klavyeyi Seç</string>
@@ -1397,11 +1395,11 @@
     <string name="clipboard_entry_duration_desc_default">Kayıtların otomatik silinmeden önce ne kadar süre kalacağı (-1 = asla)</string>
     <string name="clipboard_entry_duration_never">Süresi dolmaz</string>
     <string name="clipboard_private_copy_header">🔒 Özel kopya</string>
-    <string name="clipboard_private_copy_in_app_note">Uygulama içinde: \"Özel kopya\" düzenleme eylemi bir kısa kaydırmaya veya ek tuşa atanabilir (Kısa Kaydırma Özelleştirmesi). Geçerli seçimi, sistem panosuna dokunmadan CleverKeys\'in özel panosuna kaydeder. Özel kayıtlar 🔒 rozetiyle gösterilir; birini sistem panosuna aktarmak her zaman önce onay ister ve düz metin yedekler bunları hariç tutar (şifreli yedekler dahil eder).</string>
+    <string name="clipboard_private_copy_in_app_note">Uygulama içinde: \"Özel kopya\" düzenleme eylemi bir kısa kaydırmaya veya ek tuşa atanabilir (Kısa Kaydırma Özelleştirmesi). Geçerli seçimi, sistem panosuna dokunmadan Ortix Tastiera\'in özel panosuna kaydeder. Özel kayıtlar 🔒 rozetiyle gösterilir; birini sistem panosuna aktarmak her zaman önce onay ister ve düz metin yedekler bunları hariç tutar (şifreli yedekler dahil eder).</string>
     <string name="clipboard_url_handling_header">URL işleme</string>
     <string name="clipboard_custom_rules_browse">custom.substitutions.json dosyasını seç</string>
     <string name="clipboard_custom_rules_replace">Özel kuralları değiştir</string>
-    <string name="clipboard_url_handling_note">Not: temizleme, CleverKeys bir kırpmayı geçmişine kaydettiğinde çalışır; bu nedenle CleverKeys panelinden yapılan yapıştırmalar her zaman temizlenmiş olur. \"Sistem panosunu da temizle\" açıkken Android sistem panosunun üzerine de temizlenmiş URL yazılır, böylece diğer uygulamalardaki yapıştırmalar da temizlenir (en iyi çaba ile — yalnızca klavyenin pano erişimi varken). Kapalıyken diğer uygulamalar orijinal URL\'yi görmeye devam eder.</string>
+    <string name="clipboard_url_handling_note">Not: temizleme, Ortix Tastiera bir kırpmayı geçmişine kaydettiğinde çalışır; bu nedenle Ortix Tastiera panelinden yapılan yapıştırmalar her zaman temizlenmiş olur. \"Sistem panosunu da temizle\" açıkken Android sistem panosunun üzerine de temizlenmiş URL yazılır, böylece diğer uygulamalardaki yapıştırmalar da temizlenir (en iyi çaba ile — yalnızca klavyenin pano erişimi varken). Kapalıyken diğer uygulamalar orijinal URL\'yi görmeye devam eder.</string>
     <string name="input_context_source_both">Yerleşik + Öğrenilen</string>
     <string name="input_context_source_learned_only">Yalnızca Öğrenilen</string>
     <string name="input_context_source_static_only">Yalnızca Yerleşik</string>
@@ -1495,7 +1493,7 @@
     <string name="backup_section_label_learned_data">öğrenilmiş dil verileri</string>
     <string name="backup_result_oversized_excluded">• Okunamayacak kadar büyük pano girdileri, bu yedekte yok: %1$d</string>
     <string name="backup_result_source_oversized">• Bu yedeğin okunamayacak kadar büyük olduğu için dışarıda bıraktığı pano girdileri: %1$d</string>
-    <string name="backup_headless_private_target_refused">Reddedildi: bu konum CleverKeys özel depolama alanının içinde. /sdcard/Download gibi paylaşılan bir klasör kullanın.</string>
+    <string name="backup_headless_private_target_refused">Reddedildi: bu konum Ortix Tastiera özel depolama alanının içinde. /sdcard/Download gibi paylaşılan bir klasör kullanın.</string>
     <string name="backup_result_full_clipboard_imported">• İçe aktarılan pano kaydı: %1$d</string>
     <string name="backup_result_full_clipboard_skipped">• Atlanan pano kaydı: %1$d (yinelenen)</string>
     <string name="backup_result_media_restored">• Geri yüklenen medya dosyası: %1$d</string>
@@ -1515,7 +1513,7 @@
     <string name="clipboard_backup_import_completed">Pano içe aktarma tamamlandı.</string>
     <string name="clipboard_backup_import_merge_note">İçe aktarmalar mevcut geçmişin üzerine yazmadan onunla birleştirilir.</string>
     <string name="clipboard_backup_import_failed_title">Pano İçe Aktarma Başarısız</string>
-    <string name="clipboard_backup_import_failed">Pano geçmişi içe aktarılamadı:\n\n%1$s\n\nDosyanın geçerli bir CleverKeys pano yedeği olduğundan emin olun.</string>
+    <string name="clipboard_backup_import_failed">Pano geçmişi içe aktarılamadı:\n\n%1$s\n\nDosyanın geçerli bir Ortix Tastiera pano yedeği olduğundan emin olun.</string>
     <string name="clipboard_backup_zip_export_success_title">Tam Pano Dışa Aktarma Başarılı</string>
     <string name="clipboard_backup_zip_saved">Medya içeren pano yedeği kaydedildi.</string>
     <string name="clipboard_backup_zip_restore_hint">Resimler, videolar ve diğer medya dahil tüm kayıtları kurtarmak için ZIP İçe Aktar ile geri yükleyin.</string>
@@ -1525,7 +1523,7 @@
     <string name="clipboard_backup_zip_import_completed">Tam pano içe aktarma tamamlandı.</string>
     <string name="clipboard_backup_zip_media_restored_note">Tüm medya dosyaları ve küçük resimler geri yüklendi.</string>
     <string name="clipboard_backup_zip_import_failed_title">Pano ZIP İçe Aktarma Başarısız</string>
-    <string name="clipboard_backup_zip_import_failed">Pano ZIP\'i içe aktarılamadı:\n\n%1$s\n\nDosyanın geçerli bir CleverKeys pano ZIP yedeği olduğundan emin olun.</string>
+    <string name="clipboard_backup_zip_import_failed">Pano ZIP\'i içe aktarılamadı:\n\n%1$s\n\nDosyanın geçerli bir Ortix Tastiera pano ZIP yedeği olduğundan emin olun.</string>
     <string name="dictionary_backup_export_success_title">Sözlük Dışa Aktarma Başarılı</string>
     <string name="dictionary_backup_export_disabled_words">Devre dışı kelimeler: %1$d</string>
     <string name="dictionary_backup_export_failed_title">Sözlük Dışa Aktarma Başarısız</string>
@@ -1541,9 +1539,9 @@
     <string name="gif_replace_dialog_body">\'%1$s\' zaten yüklü. Seçilen dosyayla değiştirilsin mi? (Yeniden oluşturulmuş bir paketi tekrar içe aktarmak GIF\'lerini günceller.)</string>
     <string name="gif_replace_dialog_confirm">Değiştir</string>
     <string name="pack_share_confirm_title">Bu paket içe aktarılsın mı?</string>
-    <string name="pack_share_confirm_body_language">Başka bir uygulama CleverKeys\'e bir dil paketi gönderdi: %1$s. Yalnızca kaynağına güveniyorsanız içe aktarın.</string>
-    <string name="pack_share_confirm_body_voice">Başka bir uygulama CleverKeys\'e bir ses paketi gönderdi: %1$s. Yalnızca kaynağına güveniyorsanız içe aktarın.</string>
-    <string name="pack_share_confirm_body_gif">Başka bir uygulama CleverKeys\'e bir GIF paketi gönderdi: %1$s. Yalnızca kaynağına güveniyorsanız içe aktarın.</string>
+    <string name="pack_share_confirm_body_language">Başka bir uygulama Ortix Tastiera\'e bir dil paketi gönderdi: %1$s. Yalnızca kaynağına güveniyorsanız içe aktarın.</string>
+    <string name="pack_share_confirm_body_voice">Başka bir uygulama Ortix Tastiera\'e bir ses paketi gönderdi: %1$s. Yalnızca kaynağına güveniyorsanız içe aktarın.</string>
+    <string name="pack_share_confirm_body_gif">Başka bir uygulama Ortix Tastiera\'e bir GIF paketi gönderdi: %1$s. Yalnızca kaynağına güveniyorsanız içe aktarın.</string>
     <string name="pack_share_confirm_replaces">Yüklü %1$s paketinin yerini alır.</string>
     <string name="pack_share_confirm_import">İçe Aktar</string>
     <string name="gif_toast_pack_removed">GIF paketi kaldırıldı</string>
@@ -1678,7 +1676,7 @@
     </plurals>
 
     <!-- 2026-09-29 hardcoded-UI sweep (activities): launcher, dictionary, layouts, short swipes, themes, playground, manifest labels (reviewer=model) -->
-    <string name="launcher_step_enable_desc">Sistem ayarlarında CleverKeys\'i açın</string>
+    <string name="launcher_step_enable_desc">Sistem ayarlarında Ortix Tastiera\'i açın</string>
     <string name="launcher_step_select_desc">Varsayılan giriş yönteminizi değiştirin</string>
     <string name="launcher_step_calibrate_desc">Tuş başına en fazla 8 alt tuş eylemi yapılandırın</string>
     <string name="dict_tab_active">Etkin</string>
@@ -1753,9 +1751,9 @@
     <string name="calibration_legend_short_range">Min - Maks</string>
     <string name="calibration_legend_long_range">&gt; Maks</string>
     <string name="calibration_percent_value">%%%1$d</string>
-    <string name="theme_builtin_cleverkeysdark_name">CleverKeys Koyu</string>
+    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera Koyu</string>
     <string name="theme_builtin_cleverkeysdark_desc">Gümüş vurgulu koyu mor</string>
-    <string name="theme_builtin_cleverkeyslight_name">CleverKeys Açık</string>
+    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera Açık</string>
     <string name="theme_builtin_cleverkeyslight_desc">Mor vurgulu gümüş tuşlar</string>
     <string name="theme_builtin_dark_name">Koyu</string>
     <string name="theme_builtin_dark_desc">Mavi vurgulu klasik koyu tema</string>
@@ -1792,7 +1790,7 @@
     <string name="theme_section_looks">Tanıdık görünümler</string>
     <string name="theme_looks_desc">Bilinen telefon klavyelerinin renkleri ve tuş şekilleri; açık veya koyu mod sistemi izler. Apple, Google, Microsoft veya Samsung ile bağlantılı değildir.</string>
     <string name="theme_section_scenes">Sahneler</string>
-    <string name="theme_scenes_desc">CleverKeys tuşları, içlerinden görünen boyanmış bir sahnenin üzerinde. Yavaşça hareket eder; Görünüm → Hareketli sahneler ile kapatılır.</string>
+    <string name="theme_scenes_desc">Ortix Tastiera tuşları, içlerinden görünen boyanmış bir sahnenin üzerinde. Yavaşça hareket eder; Görünüm → Hareketli sahneler ile kapatılır.</string>
     <string name="theme_look_aurora_desc">Yalnızca dış çizgisiyle çizilen tuşların ardında kutup ışığı perdeleri ve parıldayan yıldızlar</string>
     <string name="theme_look_meadow_name">Çayır</string>
     <string name="theme_look_meadow_desc">Altın saatte güneşli bir çayır: salınan çimen, kır çiçekleri ve uçuşan polen</string>
@@ -1815,7 +1813,7 @@
     <string name="theme_toast_applying">Tema uygulanıyor: %1$s</string>
     <string name="theme_default_custom_name">Temam</string>
     <string name="theme_save_failed">Tema kaydedilemedi. Değişiklikleriniz düzenleyicide açık kalır.</string>
-    <string name="theme_limit_reached">CleverKeys\'in sakladığı en fazla özel tema sayısına ulaştınız. Yeni bir tema kaydetmek için birini silin.</string>
+    <string name="theme_limit_reached">Ortix Tastiera\'in sakladığı en fazla özel tema sayısına ulaştınız. Yeni bir tema kaydetmek için birini silin.</string>
     <string name="swipe_debug_session_intro">=== Kaydırma Deneme Alanı Oturumu Başladı ===\nYukarıdaki metin alanında kaydırın. Her kaydırma aday sıralamasını gösterir\nve kaydedilir (noktalar + tuş geometrisi + sıralama + onaylanan kelime).</string>
     <string name="swipe_debug_log_cleared_banner">Günlükler temizlendi. Kaydırma girişi bekleniyor...</string>
     <string name="swipe_debug_toast_logs_cleared">Günlükler temizlendi</string>
@@ -1830,7 +1828,7 @@
     <string name="swipe_debug_clear_traces_playground">Yalnızca deneme alanı</string>
     <string name="swipe_debug_clear_traces_all">Tüm kaydırma verileri</string>
     <string name="swipe_debug_clear_traces_message">Kaydedilen kaydırma izleri bu cihazdan silinsin mi?\n\n“%1$s” bu ekranda kaydedilen izleri kaldırır; “%2$s” ayrıca genel ML koleksiyonundaki izleri de kaldırır.</string>
-    <string name="manifest_ime_service_label">CleverKeys Klavye</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera Klavye</string>
     <string name="manifest_backup_restore_label">Yedekle &amp; Geri Yükle</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">%1$d iz temizlendi</item>
@@ -1863,9 +1861,9 @@
     <string name="short_swipe_intent_no_app">Şunun için uygulama bulunamadı: %1$s</string>
     <string name="short_swipe_intent_app_not_found">Intent için uygulama bulunamadı</string>
     <string name="short_swipe_intent_permission_denied">Intent için izin reddedildi</string>
-    <string name="short_swipe_intent_termux_refused">Termux reddetti: CleverKeys, Termux\'un RUN_COMMAND iznine sahip değil</string>
+    <string name="short_swipe_intent_termux_refused">Termux reddetti: Ortix Tastiera, Termux\'un RUN_COMMAND iznine sahip değil</string>
     <string name="short_swipe_intent_missing_target">Intent\'in bir eylemi veya paket adı olmalıdır</string>
-    <string name="short_swipe_intent_own_app">Bir intent CleverKeys\'in kendisini veya dahili eylemlerini açamaz. Bunun yerine ilgili komutu atayın.</string>
+    <string name="short_swipe_intent_own_app">Bir intent Ortix Tastiera\'in kendisini veya dahili eylemlerini açamaz. Bunun yerine ilgili komutu atayın.</string>
     <string name="short_swipe_intent_uri_no_scheme">Geçersiz URI (şema eksik): %1$s</string>
     <string name="short_swipe_pinned_read_failed">Sabitlenmiş kayıt okunamadı</string>
     <string name="intent_preset_open_browser">Tarayıcıyı Aç</string>
@@ -2041,11 +2039,11 @@
     </plurals>
     <!-- 2026-09-30 i18n: typed import/export/backup failure reasons and settings-import skip kinds (reviewer=model) -->
     <string name="io_error_file_not_found">Dosya bulunamadı veya açılamadı.</string>
-    <string name="io_error_permission_denied">CleverKeys\'in bu dosyaya erişim izni yok.</string>
+    <string name="io_error_permission_denied">Ortix Tastiera\'in bu dosyaya erişim izni yok.</string>
     <string name="io_error_invalid_format">Dosya beklenen biçimde değil veya hasarlı.</string>
-    <string name="io_error_newer_version">Dosya, CleverKeys\'in daha yeni bir sürümüyle oluşturulmuş. Uygulamayı güncelleyip tekrar deneyin.</string>
+    <string name="io_error_newer_version">Dosya, Ortix Tastiera\'in daha yeni bir sürümüyle oluşturulmuş. Uygulamayı güncelleyip tekrar deneyin.</string>
     <string name="io_error_out_of_space">Yeterli depolama alanı yok.</string>
-    <string name="io_error_too_large">Dosya, CleverKeys\'in güvenle içe aktarabileceğinden daha büyük.</string>
+    <string name="io_error_too_large">Dosya, Ortix Tastiera\'in güvenle içe aktarabileceğinden daha büyük.</string>
     <string name="io_error_wrong_password_or_corrupt">Yedek parolası yanlış veya dosya hasarlı ya da değiştirilmiş.</string>
     <string name="io_error_no_backup_password">Bu yedek şifreli ve kullanılabilir bir yedek parolası yok.</string>
     <string name="io_error_backup_password_unreadable">Kayıtlı yedek parolası artık bu cihazda okunamıyor. Ayarlar → Yedekle &amp; Geri Yükle bölümünden yeniden belirleyin.</string>
@@ -2092,7 +2090,7 @@
     <string name="cmd_copy">Kopyala</string>
     <string name="cmd_copy_desc">Seçili metni panoya kopyala</string>
     <string name="cmd_copy_private">Özel Kopyala</string>
-    <string name="cmd_copy_private_desc">Yalnızca CleverKeys\'e kopyala, asla sistem panosuna değil</string>
+    <string name="cmd_copy_private_desc">Yalnızca Ortix Tastiera\'e kopyala, asla sistem panosuna değil</string>
     <string name="cmd_paste">Yapıştır</string>
     <string name="cmd_paste_desc">Panodan yapıştır</string>
     <string name="cmd_cut">Kes</string>
@@ -2770,7 +2768,7 @@
     <string name="key_descr_voice_input">Sesle giriş</string>
     <string name="voice_status_loading">Ses modeli yükleniyor…</string>
     <string name="voice_status_listening">Dinleniyor…</string>
-    <string name="voice_chooser_builtin">CleverKeys sesli giriş (çevrimdışı)</string>
+    <string name="voice_chooser_builtin">Ortix Tastiera sesli giriş (çevrimdışı)</string>
     <string name="bar_quote_open">“</string>
     <string name="bar_quote_close">”</string>
     <string name="voice_stop_descr">Sesle girişi durdur ve metni koru</string>
@@ -2782,7 +2780,7 @@
     <string name="voice_msg_need_pack">Yüklü ses paketi yok. Ayarlar → Sesle giriş bölümünden bir paket içe aktarın.</string>
     <string name="voice_msg_tap_again">Ayarları açmak için tuşa tekrar dokunun.</string>
     <string name="voice_msg_permission">Sesle giriş için mikrofon erişimi gerekir.</string>
-    <string name="voice_msg_blocked">Mikrofon erişimi engellendi. Sistem ayarlarından CleverKeys\'e izin verin.</string>
+    <string name="voice_msg_blocked">Mikrofon erişimi engellendi. Sistem ayarlarından Ortix Tastiera\'e izin verin.</string>
     <string name="voice_msg_password">Sesle giriş parola alanlarında kullanılamaz.</string>
     <string name="voice_msg_mic_unavailable">Mikrofon şu anda kullanılamıyor.</string>
     <string name="voice_msg_engine_error">Sesle giriş durdu: konuşma modeli başarısız oldu.</string>
@@ -2807,16 +2805,16 @@
     <string name="voice_pack_remove_title">%1$s kaldırılsın mı?</string>
     <string name="voice_pack_remove_body">Paketin dosyaları bu cihazdan kaldırılır. Sesli giriş için bir ses paketi gerekir. Bu paket daha sonra yeniden içe aktarılabilir.</string>
     <string name="voice_pack_busy">Başka bir ses paketi içe aktarma veya kaldırma işlemi hâlâ sürüyor. Bittiğinde yeniden deneyin.</string>
-    <string name="voice_pack_unsupported">%1$s, CleverKeys\'in daha yeni bir sürümünü gerektiriyor ve kullanılamaz.</string>
-    <string name="voice_permission_blocked_desc">CleverKeys için mikrofon erişimi engellendi. Sesle girişi kullanmak için sistem ayarlarından izin verin.</string>
+    <string name="voice_pack_unsupported">%1$s, Ortix Tastiera\'in daha yeni bir sürümünü gerektiriyor ve kullanılamaz.</string>
+    <string name="voice_permission_blocked_desc">Ortix Tastiera için mikrofon erişimi engellendi. Sesle girişi kullanmak için sistem ayarlarından izin verin.</string>
     <string name="voice_open_app_settings">Uygulama ayarlarını aç</string>
     <string name="voice_permission_blocked_title">Mikrofon erişimi engellendi</string>
-    <string name="voice_permission_blocked_steps">Android artık CleverKeys için mikrofon isteğini göstermiyor. Uygulama bilgilerinde İzinler → Mikrofon bölümünü açın ve İzin ver seçeneğini seçin. Geri döndüğünüzde sesle giriş açılır.</string>
+    <string name="voice_permission_blocked_steps">Android artık Ortix Tastiera için mikrofon isteğini göstermiyor. Uygulama bilgilerinde İzinler → Mikrofon bölümünü açın ve İzin ver seçeneğini seçin. Geri döndüğünüzde sesle giriş açılır.</string>
     <string name="voice_pack_error_not_voice_pack">Bu dosya bir ses paketi değil.</string>
     <string name="voice_pack_error_invalid_manifest">Ses paketinin manifest dosyası bozuk veya geçersiz.</string>
     <string name="voice_pack_error_invalid_id">Ses paketi geçersiz bir kimlik bildiriyor: %1$s</string>
     <string name="voice_pack_error_sample_rate">Ses paketi %1$d Hz ile kayıt yapıyor; yalnızca 16000 Hz desteklenir.</string>
-    <string name="voice_pack_error_needs_newer_app">Bu ses paketi CleverKeys\'in daha yeni bir sürümünü gerektiriyor.</string>
+    <string name="voice_pack_error_needs_newer_app">Bu ses paketi Ortix Tastiera\'in daha yeni bir sürümünü gerektiriyor.</string>
     <string name="voice_pack_error_too_many_entries">Ses paketi %1$d dosyadan fazlasını içeriyor.</string>
     <string name="settings_support_title">CleverKeys\'i destekleyin</string>
     <string name="settings_support_body">CleverKeys ücretsiz, açık kaynaklı, reklamsız ve gizlilik odaklıdır. Süren geliştirmeyi desteklemeye yardım edin.</string>

@@ -284,8 +284,9 @@ class LayoutThemeBindingConfigTest {
         assertThat(ThemeSettingsActivity.SCENE_THEMES.map { it.id })
             .containsExactlyElementsIn(looks.SCENE_IDS).inOrder()
         assertThat(ThemeSettingsActivity.DEFAULT_LOOK_THEME.id).isEqualTo(looks.CLEVERKEYS)
-        assertWithMessage("the built-in default card is the default theme")
-            .that(ThemeSettingsActivity.DEFAULT_LOOK_THEME.id).isEqualTo(Defaults.THEME)
+        // Ortix: the default is the plain look, which has its own card in the same list.
+        assertWithMessage("the default theme has a card")
+            .that(ThemeSettingsActivity.LOOK_THEMES.map { it.id }).contains(Defaults.THEME)
         assertThat(
             (ThemeSettingsActivity.LOOK_THEMES + ThemeSettingsActivity.SCENE_THEMES + ThemeSettingsActivity.DEFAULT_LOOK_THEME)
                 .map { it.id },

@@ -1356,8 +1356,8 @@ class SettingsImportPlanBuilderTest {
     fun absentLanguageSlots_importingLiveDefaults_areNotPreviewedAsAdditions() {
         val plan = SettingsImportPlanBuilder.fromJson(
             """{"preferences":{
-                "pref_primary_language_alt":"es",
-                "pref_secondary_language":"none",
+                "pref_primary_language_alt":"en",
+                "pref_secondary_language":"en",
                 "pref_secondary_language_alt":"none"
             }}""".trimIndent(),
             currentSnapshot = emptyMap(),
@@ -1378,7 +1378,7 @@ class SettingsImportPlanBuilderTest {
         )
 
         val change = plan.changes.single()
-        assertThat(change.current).isEqualTo(PrefValue.Str("none"))
+        assertThat(change.current).isEqualTo(PrefValue.Str("en"))
         assertThat(change.proposed).isEqualTo(PrefValue.Str("fr"))
         assertThat(change.type).isEqualTo(ChangeType.ADDED)
     }

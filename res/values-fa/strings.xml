@@ -54,7 +54,7 @@
     <string name="key_descr_change_method">تعویض صفحه‌کلید</string>
     <string name="key_descr_voice_typing">تایپ صوتی</string>
     <string name="key_descr_copy">کپی</string>
-    <string name="key_descr_copy_private">کپی خصوصی (فقط داخل CleverKeys، نه در بریده‌دان سامانه)</string>
+    <string name="key_descr_copy_private">کپی خصوصی (فقط داخل Ortix Tastiera، نه در بریده‌دان سامانه)</string>
     <string name="key_descr_paste">چسباندن</string>
     <string name="key_descr_cut">بریدن</string>
     <string name="key_descr_selectAll">انتخاب همه</string>
@@ -126,8 +126,8 @@
     <string name="clipboard_edit_error">به‌روزرسانی مورد ناموفق بود</string>
 
     <!-- #156 Private copy -->
-    <string name="private_copy_toolbar_label">CleverKeys: کپی خصوصی</string>
-    <string name="private_copy_toast">به‌صورت خصوصی در CleverKeys کپی شد</string>
+    <string name="private_copy_toolbar_label">Ortix Tastiera: کپی خصوصی</string>
+    <string name="private_copy_toast">به‌صورت خصوصی در Ortix Tastiera کپی شد</string>
     <string name="private_copy_expose_dialog_title">در بریده‌دان سامانه کپی شود؟</string>
     <string name="private_copy_expose_dialog_message">این مورد به‌صورت خصوصی کپی شده بود. کپی آن در بریده‌دان سامانه، متن را در معرض برنامه پیش‌زمینه و دیگر مدیران بریده‌دان قرار می‌دهد. با این حال کپی شود؟</string>
     <string name="private_copy_expose_dialog_confirm">به هر حال کپی شود</string>
@@ -141,7 +141,7 @@
     <string name="clipboard_filter_private_only_hint">فقط موارد کپی‌شده به‌صورت خصوصی را نشان دهید (🔒)</string>
 
     <!-- Settings Activity (Material 3) -->
-    <string name="settings_title">⚙️ تنظیمات CleverKeys</string>
+    <string name="settings_title">⚙️ تنظیمات Ortix Tastiera</string>
     <string name="settings_description">تنظیمات صفحه‌کلید خود را برای بهترین تجربه تایپ پیکربندی کنید.</string>
 
     <!-- Swipe Typing Section -->
@@ -343,7 +343,7 @@
     <string name="short_swipe_reset_all_undo">واگرد</string>
     <string name="short_swipe_tap_hint">برای سفارشی‌سازی اشاره کشیدن کوتاه، روی هر کلید زیر ضربه بزنید</string>
     <string name="short_swipe_instruction_title">برای سفارشی‌سازی یک کلید، آن را تایپ کنید</string>
-    <string name="short_swipe_instruction_body">صفحه‌کلید زیر همان صفحه‌کلید واقعی CleverKeys شماست.\nبرای افزودن اشاره کشیدن کوتاه، روی یک کلید ضربه بزنید.</string>
+    <string name="short_swipe_instruction_body">صفحه‌کلید زیر همان صفحه‌کلید واقعی Ortix Tastiera شماست.\nبرای افزودن اشاره کشیدن کوتاه، روی یک کلید ضربه بزنید.</string>
 
     <!-- تنظیمات تم / Theme Settings -->
     <string name="theme_settings_title">تم‌های صفحه‌کلید</string>
@@ -404,8 +404,6 @@
     <string name="activities_layout_desc">QWERTY، Dvorak، Colemak و بیشتر</string>
     <string name="activities_calibration_title">واسنجی کشیدن کوتاه</string>
     <string name="activities_calibration_desc">تمرین و تنظیم دقیق حساسیت اشاره</string>
-    <string name="activities_whats_new_title">چه چیزی جدید است</string>
-    <string name="activities_whats_new_desc">آخرین ویژگی‌ها و گزارش تغییرات را ببینید</string>
 
     <!-- آزمایش صفحه‌کلید / Test Keyboard -->
     <string name="test_keyboard_section_title">⌨️ آزمایش صفحه‌کلید</string>
@@ -436,7 +434,7 @@
     <string name="accessibility_swipe_complete_title">اتمام کشیدن</string>
     <string name="accessibility_swipe_complete_desc">هنگام پایان اشاره کشیدن لرزش ایجاد شود</string>
     <string name="advanced_ime_prompt_title">یادآور صفحه‌کلید پیش‌فرض</string>
-    <string name="advanced_ime_prompt_desc">در هر بار روشن‌شدن دستگاه یک بار یادآوری می‌کند CleverKeys را صفحه‌کلید پیش‌فرض کنید. برای اینکه دیگر پرسیده نشود خاموش کنید.</string>
+    <string name="advanced_ime_prompt_desc">در هر بار روشن‌شدن دستگاه یک بار یادآوری می‌کند Ortix Tastiera را صفحه‌کلید پیش‌فرض کنید. برای اینکه دیگر پرسیده نشود خاموش کنید.</string>
     <string name="advanced_swipe_debug_log_title">گزارش اشکال‌زدایی کشیدن</string>
     <string name="advanced_swipe_debug_log_desc">تجزیه‌وتحلیل خط لوله بلادرنگ برای اشاره‌های کشیدن (نیاز به logcat دارد)</string>
     <string name="advanced_detailed_logging_title">گزارش‌گیری دقیق</string>
@@ -486,11 +484,11 @@
     <string name="appearance_look_show_hints_title">نمایش راهنمای اشاره‌ها در ظاهرهای آشنا</string>
     <string name="appearance_look_show_hints_desc">ظاهرهای سبک iOS، Gboard، SwiftKey و Samsung مانند همان صفحه‌کلیدها راهنماهای گوشه را پنهان می‌کنند؛ برای نمایش همه روشن کنید. اشاره‌ها در هر حالت کار می‌کنند.</string>
     <string name="appearance_look_key_preview_title">پیش‌نمایش کلید فشرده‌شده</string>
-    <string name="appearance_look_key_preview_desc">ظاهر CleverKeys و ظاهرهای به سبک iOS، Gboard، SwiftKey و Samsung نویسهٔ فشرده‌شده را در حبابی بالای کلید نشان می‌دهند.</string>
+    <string name="appearance_look_key_preview_desc">ظاهر Ortix Tastiera و ظاهرهای به سبک iOS، Gboard، SwiftKey و Samsung نویسهٔ فشرده‌شده را در حبابی بالای کلید نشان می‌دهند.</string>
     <string name="appearance_look_space_language_title">نام زبان روی کلید فاصله</string>
     <string name="appearance_look_space_language_desc">ظاهر سامسونگ زبان فعلی را روی کلید فاصله نشان می‌دهد، مانند صفحه‌کلید سامسونگ.</string>
     <string name="appearance_look_backdrop_motion_title">صحنه‌های متحرک</string>
-    <string name="appearance_look_backdrop_motion_desc">تم‌های صحنه (CleverKeys Aurora، چمنزار، جویبار، سنگ‌های رود، جنگل، برف، ساحل) آرام حرکت می‌کنند: شفق و آب شناورند، چمن و برگ تاب می‌خورند، برف و باران می‌بارد. هنگام تایپ مکث می‌کنند و پس از ۲۰ ثانیه بدون تایپ می‌ایستند؛ در حالت صرفه‌جویی باتری، وقتی گوشی داغ است یا باتری کم است ساکن می‌مانند. هنگام حرکت کمی باتری بیشتری مصرف می‌کنند. Android 10 یا جدیدتر.</string>
+    <string name="appearance_look_backdrop_motion_desc">تم‌های صحنه (Ortix Tastiera Aurora، چمنزار، جویبار، سنگ‌های رود، جنگل، برف، ساحل) آرام حرکت می‌کنند: شفق و آب شناورند، چمن و برگ تاب می‌خورند، برف و باران می‌بارد. هنگام تایپ مکث می‌کنند و پس از ۲۰ ثانیه بدون تایپ می‌ایستند؛ در حالت صرفه‌جویی باتری، وقتی گوشی داغ است یا باتری کم است ساکن می‌مانند. هنگام حرکت کمی باتری بیشتری مصرف می‌کنند. Android 10 یا جدیدتر.</string>
     <string name="appearance_look_motion_speed_title">سرعت صحنه</string>
     <string name="appearance_look_motion_speed_desc">سرعت حرکت صحنه‌ها</string>
     <string name="appearance_look_motion_intensity_title">شدت حرکت صحنه</string>
@@ -578,11 +576,11 @@
     <string name="clipboard_reorder_unavailable">برای تغییر ترتیب، جستجو و فیلترها را پاک کنید</string>
     <string name="clipboard_reorder_moved">به جایگاه %1$d از %2$d منتقل شد</string>
     <string name="clipboard_private_copy_other_apps_title">کپی خصوصی در برنامه‌های دیگر</string>
-    <string name="clipboard_private_copy_other_apps_desc">«کپی خصوصی» را به منوهای انتخاب متن برنامه‌های دیگر اضافه کنید. متن انتخاب‌شده را فقط در CleverKeys کپی می‌کند — هرگز در بریده‌دان سامانه. فعال‌سازی یک ورودی برنامه اضافه می‌کند که برنامه‌های دیگر می‌توانند ببینند.</string>
+    <string name="clipboard_private_copy_other_apps_desc">«کپی خصوصی» را به منوهای انتخاب متن برنامه‌های دیگر اضافه کنید. متن انتخاب‌شده را فقط در Ortix Tastiera کپی می‌کند — هرگز در بریده‌دان سامانه. فعال‌سازی یک ورودی برنامه اضافه می‌کند که برنامه‌های دیگر می‌توانند ببینند.</string>
     <string name="clipboard_sanitize_links_title">پاک‌سازی پارامترهای ردگیری</string>
     <string name="clipboard_sanitize_links_desc">utm_*، fbclid و غیره را از URLهایی که کپی می‌کنید حذف کنید. با ClearURLs.</string>
     <string name="clipboard_sanitize_system_title">بریده‌دان سامانه هم پاک‌سازی شود</string>
-    <string name="clipboard_sanitize_system_desc">وقتی یک URL کپی‌شده پاک می‌شود، بریده‌دان سامانه را هم بازنویسی کنید تا الصاق در هر برنامه‌ای پاک‌سازی‌شده باشد — نه فقط پنل CleverKeys.</string>
+    <string name="clipboard_sanitize_system_desc">وقتی یک URL کپی‌شده پاک می‌شود، بریده‌دان سامانه را هم بازنویسی کنید تا الصاق در هر برنامه‌ای پاک‌سازی‌شده باشد — نه فقط پنل Ortix Tastiera.</string>
     <string name="clipboard_embed_enrich_title">غنی‌سازی جاسازی‌ها برای اشتراک‌گذاری</string>
     <string name="clipboard_embed_enrich_desc">x.com را به fxtwitter.com، reddit.com را به rxddit.com و غیره بازنویسی کنید.</string>
     <string name="clipboard_custom_rules_title">استفاده از قوانین سفارشی</string>
@@ -933,7 +931,7 @@
     <string name="gif_remove_all_body">این کار همهٔ بسته‌های گیف واردشده، بندانگشتی‌ها و پایگاه داده را حذف می‌کند. قابل بازگشت نیست.</string>
     <string name="gif_remove_all_confirm">حذف همه</string>
     <string name="gif_remove_pack_body">این کار همهٔ گیف‌های این بسته را حذف و فضای ذخیره‌سازی را آزاد می‌کند.</string>
-    <string name="privacy_section_intro">CleverKeys کاملاً آفلاین است — هیچ داده‌ای هرگز از دستگاه شما بیرون نمی‌رود. این تنظیمات اختیاری داده‌ها را به‌صورت محلی نگه می‌دارند تا بتوانید آن‌ها را ببینید، برون‌بری یا حذف کنید؛ داده‌های کشیدنِ برون‌بری‌شده را می‌توان برای آموزش مدل‌ها در جای دیگر به کار برد.</string>
+    <string name="privacy_section_intro">Ortix Tastiera کاملاً آفلاین است — هیچ داده‌ای هرگز از دستگاه شما بیرون نمی‌رود. این تنظیمات اختیاری داده‌ها را به‌صورت محلی نگه می‌دارند تا بتوانید آن‌ها را ببینید، برون‌بری یا حذف کنید؛ داده‌های کشیدنِ برون‌بری‌شده را می‌توان برای آموزش مدل‌ها در جای دیگر به کار برد.</string>
     <string name="privacy_on_device_learning_header">یادگیری روی دستگاه</string>
     <string name="privacy_forget_learned_title">داده‌های آموخته‌شده هم فراموش شوند؟</string>
     <string name="privacy_forget_learned_body">یادگیری اکنون خاموش است — چیز جدیدی ضبط نمی‌شود. آیا می‌خواهید هر آنچه تاکنون آموخته شده (الگوهای عبارت، کاربرد واژه‌ها، تاریخچهٔ انتخاب پیشنهادها و تصحیح‌های کشیدن) نیز حذف شود؟ قابل بازگشت نیست.</string>
@@ -978,7 +976,7 @@
     <string name="help_open_wiki">باز کردن ویکی کامل</string>
     <string name="help_third_party_data">داده‌های شخص ثالث: فهرست‌های واژه از wordfreq (CC BY-SA 4.0)، OpenSubtitles از طریق FrequencyWords (CC BY-SA 4.0)، AOSP LatinIME (Apache-2.0) و Swwiki (CC BY-SA 3.0) گرفته شده‌اند؛ بافت واژه‌های انگلیسی، آلمانی، فرانسوی، ایتالیایی، پرتغالی و سوئدی از Leipzig Corpora Collection (CC BY 4.0) و Tatoeba (CC BY 2.0 FR) گرفته شده است. انتساب کامل در فایل NOTICE کد منبع آمده است.</string>
     <string name="licenses_title">مجوزهای متن‌باز</string>
-    <string name="licenses_intro">CleverKeys نرم‌افزار آزاد تحت مجوز GNU General Public License v3.0 است. این برنامه اجزا و داده‌های شخص ثالث فهرست‌شده در زیر را در بر دارد؛ متن کامل هر مجوزی که به کار می‌برند پس از اعلامیه‌ها آمده است.</string>
+    <string name="licenses_intro">Ortix Tastiera نرم‌افزار آزاد تحت مجوز GNU General Public License v3.0 است. این برنامه اجزا و داده‌های شخص ثالث فهرست‌شده در زیر را در بر دارد؛ متن کامل هر مجوزی که به کار می‌برند پس از اعلامیه‌ها آمده است.</string>
     <string name="licenses_notices_header">اعلامیه‌ها</string>
     <string name="licenses_texts_header">متن مجوزها</string>
     <string name="licenses_text_missing">این متن در بستهٔ برنامه وجود ندارد.</string>
@@ -1214,7 +1212,7 @@
     <string name="calibration_touch_here">👆 اینجا لمس کنید</string>
     <string name="calibration_min_readout">حداقل: %1$d%%</string>
     <string name="calibration_max_readout">حداکثر: %1$d%%</string>
-    <string name="launcher_logo_desc">نشان‌وارهٔ CleverKeys</string>
+    <string name="launcher_logo_desc">نشان‌وارهٔ Ortix Tastiera</string>
     <string name="launcher_tagline">حریم خصوصی، قدرت و کنترل — با یک مغز.</string>
     <string name="launcher_step_enable">فعال‌سازی صفحه‌کلید</string>
     <string name="launcher_step_select">انتخاب صفحه‌کلید</string>
@@ -1424,11 +1422,11 @@
     <string name="clipboard_entry_duration_desc_default">مدت نگه‌داری موارد پیش از حذف خودکار (‎-1 = هرگز)</string>
     <string name="clipboard_entry_duration_never">بدون انقضا</string>
     <string name="clipboard_private_copy_header">🔒 کپی خصوصی</string>
-    <string name="clipboard_private_copy_in_app_note">درون برنامه: کنش ویرایشی «کپی خصوصی» را می‌توان به یک کشیدن کوتاه یا کلید اضافی اختصاص داد (سفارشی‌سازی کشیدن کوتاه). این کنش انتخاب کنونی را بدون دست زدن به بریده‌دان سامانه، در بریده‌دان خصوصی CleverKeys ذخیره می‌کند. موارد خصوصی نشان 🔒 دارند؛ برون‌بری هر یک از آن‌ها به بریده‌دان سامانه همیشه ابتدا تأیید می‌خواهد، و پشتیبان‌های متن ساده آن‌ها را شامل نمی‌شوند (پشتیبان‌های رمزگذاری‌شده آن‌ها را شامل می‌شوند).</string>
+    <string name="clipboard_private_copy_in_app_note">درون برنامه: کنش ویرایشی «کپی خصوصی» را می‌توان به یک کشیدن کوتاه یا کلید اضافی اختصاص داد (سفارشی‌سازی کشیدن کوتاه). این کنش انتخاب کنونی را بدون دست زدن به بریده‌دان سامانه، در بریده‌دان خصوصی Ortix Tastiera ذخیره می‌کند. موارد خصوصی نشان 🔒 دارند؛ برون‌بری هر یک از آن‌ها به بریده‌دان سامانه همیشه ابتدا تأیید می‌خواهد، و پشتیبان‌های متن ساده آن‌ها را شامل نمی‌شوند (پشتیبان‌های رمزگذاری‌شده آن‌ها را شامل می‌شوند).</string>
     <string name="clipboard_url_handling_header">مدیریت URL</string>
     <string name="clipboard_custom_rules_browse">انتخاب فایل custom.substitutions.json</string>
     <string name="clipboard_custom_rules_replace">جایگزینی قواعد سفارشی</string>
-    <string name="clipboard_url_handling_note">توجه: پاک‌سازی هنگامی انجام می‌شود که CleverKeys یک بریده را در تاریخچهٔ خود ذخیره می‌کند، بنابراین چسباندن از پنل CleverKeys همیشه پاک‌سازی‌شده است. وقتی «بریده‌دان سامانه هم پاک‌سازی شود» روشن باشد، بریده‌دان سامانهٔ اندروید نیز با URL پاک‌سازی‌شده بازنویسی می‌شود، بنابراین چسباندن در برنامه‌های دیگر هم پاک‌سازی‌شده است (در حد امکان — فقط تا زمانی که صفحه‌کلید به بریده‌دان دسترسی دارد). وقتی خاموش باشد، برنامه‌های دیگر همچنان URL اصلی را می‌بینند.</string>
+    <string name="clipboard_url_handling_note">توجه: پاک‌سازی هنگامی انجام می‌شود که Ortix Tastiera یک بریده را در تاریخچهٔ خود ذخیره می‌کند، بنابراین چسباندن از پنل Ortix Tastiera همیشه پاک‌سازی‌شده است. وقتی «بریده‌دان سامانه هم پاک‌سازی شود» روشن باشد، بریده‌دان سامانهٔ اندروید نیز با URL پاک‌سازی‌شده بازنویسی می‌شود، بنابراین چسباندن در برنامه‌های دیگر هم پاک‌سازی‌شده است (در حد امکان — فقط تا زمانی که صفحه‌کلید به بریده‌دان دسترسی دارد). وقتی خاموش باشد، برنامه‌های دیگر همچنان URL اصلی را می‌بینند.</string>
     <string name="input_context_source_both">داخلی + آموخته</string>
     <string name="input_context_source_learned_only">فقط آموخته</string>
     <string name="input_context_source_static_only">فقط داخلی</string>
@@ -1522,7 +1520,7 @@
     <string name="backup_section_label_learned_data">داده‌های زبانی آموخته‌شده</string>
     <string name="backup_result_oversized_excluded">• موارد بریده‌دان که برای خواندن بیش از حد بزرگ‌اند، در این پشتیبان نیستند: %1$d</string>
     <string name="backup_result_source_oversized">• موارد بریده‌دان که این پشتیبان به‌دلیل بزرگی بیش از حد کنار گذاشته است: %1$d</string>
-    <string name="backup_headless_private_target_refused">رد شد: این مکان درون فضای ذخیره‌سازی خصوصی CleverKeys است. از یک پوشهٔ مشترک مانند /sdcard/Download استفاده کنید.</string>
+    <string name="backup_headless_private_target_refused">رد شد: این مکان درون فضای ذخیره‌سازی خصوصی Ortix Tastiera است. از یک پوشهٔ مشترک مانند /sdcard/Download استفاده کنید.</string>
     <string name="backup_result_full_clipboard_imported">• موارد بریده‌دانِ واردشده: %1$d</string>
     <string name="backup_result_full_clipboard_skipped">• موارد بریده‌دانِ ردشده: %1$d (تکراری)</string>
     <string name="backup_result_media_restored">• فایل‌های رسانهٔ بازیابی‌شده: %1$d</string>
@@ -1542,7 +1540,7 @@
     <string name="clipboard_backup_import_completed">وارد کردن بریده‌دان کامل شد.</string>
     <string name="clipboard_backup_import_merge_note">موارد واردشده بدون بازنویسی با تاریخچهٔ موجود ادغام می‌شوند.</string>
     <string name="clipboard_backup_import_failed_title">وارد کردن بریده‌دان ناموفق بود</string>
-    <string name="clipboard_backup_import_failed">وارد کردن تاریخچهٔ بریده‌دان ناموفق بود:\n\n%1$s\n\nمطمئن شوید فایل یک پشتیبان معتبر بریده‌دان CleverKeys است.</string>
+    <string name="clipboard_backup_import_failed">وارد کردن تاریخچهٔ بریده‌دان ناموفق بود:\n\n%1$s\n\nمطمئن شوید فایل یک پشتیبان معتبر بریده‌دان Ortix Tastiera است.</string>
     <string name="clipboard_backup_zip_export_success_title">برون‌بری کامل بریده‌دان موفق بود</string>
     <string name="clipboard_backup_zip_saved">پشتیبان بریده‌دان همراه با رسانه ذخیره شد.</string>
     <string name="clipboard_backup_zip_restore_hint">برای بازیابی همهٔ موارد، از جمله تصاویر، ویدیوها و دیگر رسانه‌ها، از «وارد کردن ZIP» استفاده کنید.</string>
@@ -1552,7 +1550,7 @@
     <string name="clipboard_backup_zip_import_completed">وارد کردن کامل بریده‌دان کامل شد.</string>
     <string name="clipboard_backup_zip_media_restored_note">همهٔ فایل‌های رسانه و تصاویر بندانگشتی بازیابی شدند.</string>
     <string name="clipboard_backup_zip_import_failed_title">وارد کردن ZIP بریده‌دان ناموفق بود</string>
-    <string name="clipboard_backup_zip_import_failed">وارد کردن ZIP بریده‌دان ناموفق بود:\n\n%1$s\n\nمطمئن شوید فایل یک پشتیبان ZIP معتبر بریده‌دان CleverKeys است.</string>
+    <string name="clipboard_backup_zip_import_failed">وارد کردن ZIP بریده‌دان ناموفق بود:\n\n%1$s\n\nمطمئن شوید فایل یک پشتیبان ZIP معتبر بریده‌دان Ortix Tastiera است.</string>
     <string name="dictionary_backup_export_success_title">برون‌بری واژه‌نامه موفق بود</string>
     <string name="dictionary_backup_export_disabled_words">واژه‌های غیرفعال: %1$d</string>
     <string name="dictionary_backup_export_failed_title">برون‌بری واژه‌نامه ناموفق بود</string>
@@ -1568,9 +1566,9 @@
     <string name="gif_replace_dialog_body">«%1$s» از قبل نصب شده است. با فایل انتخاب‌شده جایگزین شود؟ (وارد کردن دوبارهٔ بسته‌ای که از نو ساخته شده، گیف‌های آن را به‌روز می‌کند.)</string>
     <string name="gif_replace_dialog_confirm">جایگزینی</string>
     <string name="pack_share_confirm_title">این بسته وارد شود؟</string>
-    <string name="pack_share_confirm_body_language">برنامهٔ دیگری یک بستهٔ زبان به CleverKeys فرستاده است: %1$s. فقط اگر به منبع آن اعتماد دارید واردش کنید.</string>
-    <string name="pack_share_confirm_body_voice">برنامهٔ دیگری یک بستهٔ صوتی به CleverKeys فرستاده است: %1$s. فقط اگر به منبع آن اعتماد دارید واردش کنید.</string>
-    <string name="pack_share_confirm_body_gif">برنامهٔ دیگری یک بستهٔ گیف به CleverKeys فرستاده است: %1$s. فقط اگر به منبع آن اعتماد دارید واردش کنید.</string>
+    <string name="pack_share_confirm_body_language">برنامهٔ دیگری یک بستهٔ زبان به Ortix Tastiera فرستاده است: %1$s. فقط اگر به منبع آن اعتماد دارید واردش کنید.</string>
+    <string name="pack_share_confirm_body_voice">برنامهٔ دیگری یک بستهٔ صوتی به Ortix Tastiera فرستاده است: %1$s. فقط اگر به منبع آن اعتماد دارید واردش کنید.</string>
+    <string name="pack_share_confirm_body_gif">برنامهٔ دیگری یک بستهٔ گیف به Ortix Tastiera فرستاده است: %1$s. فقط اگر به منبع آن اعتماد دارید واردش کنید.</string>
     <string name="pack_share_confirm_replaces">جایگزین بستهٔ نصب‌شدهٔ %1$s می‌شود.</string>
     <string name="pack_share_confirm_import">وارد کردن</string>
     <string name="gif_toast_pack_removed">بستهٔ گیف برداشته شد</string>
@@ -1705,7 +1703,7 @@
     </plurals>
 
     <!-- 2026-09-29 hardcoded-UI sweep (activities): launcher, dictionary, layouts, short swipes, themes, playground, manifest labels (reviewer=model) -->
-    <string name="launcher_step_enable_desc">CleverKeys را در تنظیمات سامانه روشن کنید</string>
+    <string name="launcher_step_enable_desc">Ortix Tastiera را در تنظیمات سامانه روشن کنید</string>
     <string name="launcher_step_select_desc">روش ورودی پیش‌فرض خود را تغییر دهید</string>
     <string name="launcher_step_calibrate_desc">تا ۸ کنش زیرکلید برای هر کلید پیکربندی کنید</string>
     <string name="dict_tab_active">فعال</string>
@@ -1780,9 +1778,9 @@
     <string name="calibration_legend_short_range">کمینه - بیشینه</string>
     <string name="calibration_legend_long_range">&gt; بیشینه</string>
     <string name="calibration_percent_value">%1$d%%</string>
-    <string name="theme_builtin_cleverkeysdark_name">CleverKeys تیره</string>
+    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera تیره</string>
     <string name="theme_builtin_cleverkeysdark_desc">بنفش تیره با جزئیات نقره‌ای</string>
-    <string name="theme_builtin_cleverkeyslight_name">CleverKeys روشن</string>
+    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera روشن</string>
     <string name="theme_builtin_cleverkeyslight_desc">کلیدهای نقره‌ای با جزئیات بنفش</string>
     <string name="theme_builtin_dark_name">تیره</string>
     <string name="theme_builtin_dark_desc">تم تیرهٔ کلاسیک با جزئیات آبی</string>
@@ -1819,7 +1817,7 @@
     <string name="theme_section_looks">ظاهرهای آشنا</string>
     <string name="theme_looks_desc">رنگ‌ها و شکل کلیدهای صفحه‌کلیدهای آشنای تلفن؛ روشن یا تیره مطابق سیستم. وابسته به Apple، Google، Microsoft یا Samsung نیست.</string>
     <string name="theme_section_scenes">صحنه‌ها</string>
-    <string name="theme_scenes_desc">کلیدهای CleverKeys روی صحنه‌ای نقاشی‌شده که از میانشان دیده می‌شود. آرام حرکت می‌کند؛ با ظاهر ← صحنه‌های متحرک می‌توانید آن را خاموش کنید.</string>
+    <string name="theme_scenes_desc">کلیدهای Ortix Tastiera روی صحنه‌ای نقاشی‌شده که از میانشان دیده می‌شود. آرام حرکت می‌کند؛ با ظاهر ← صحنه‌های متحرک می‌توانید آن را خاموش کنید.</string>
     <string name="theme_look_aurora_desc">پرده‌های شفق و ستاره‌های چشمک‌زن پشت کلیدهایی که فقط با خط دورشان کشیده شده‌اند</string>
     <string name="theme_look_meadow_name">چمنزار</string>
     <string name="theme_look_meadow_desc">چمنزاری آفتابی در ساعت طلایی: علف‌های موّاج، گل‌های وحشی و گرده‌های شناور</string>
@@ -1842,7 +1840,7 @@
     <string name="theme_toast_applying">در حال اعمال تم: %1$s</string>
     <string name="theme_default_custom_name">تم من</string>
     <string name="theme_save_failed">تم ذخیره نشد. تغییرات شما همچنان باز است.</string>
-    <string name="theme_limit_reached">به بیشترین تعداد تم سفارشی که CleverKeys نگه می‌دارد رسیده‌اید. برای ذخیرهٔ تم جدید، یکی را حذف کنید.</string>
+    <string name="theme_limit_reached">به بیشترین تعداد تم سفارشی که Ortix Tastiera نگه می‌دارد رسیده‌اید. برای ذخیرهٔ تم جدید، یکی را حذف کنید.</string>
     <string name="swipe_debug_session_intro">=== جلسهٔ زمین بازی کشیدن آغاز شد ===\nدر کادر متن بالا بکشید. هر کشیدن رتبه‌بندی نامزدهای خود را نشان می‌دهد\nو ضبط می‌شود (نقاط + هندسهٔ کلیدها + رتبه‌بندی + واژهٔ ثبت‌شده).</string>
     <string name="swipe_debug_log_cleared_banner">گزارش‌ها پاک شد. در انتظار ورودی کشیدن...</string>
     <string name="swipe_debug_toast_logs_cleared">گزارش‌ها پاک شد</string>
@@ -1857,7 +1855,7 @@
     <string name="swipe_debug_clear_traces_playground">فقط زمین بازی</string>
     <string name="swipe_debug_clear_traces_all">همهٔ داده‌های کشیدن</string>
     <string name="swipe_debug_clear_traces_message">ردهای کشیدن ضبط‌شده از این دستگاه حذف شوند؟\n\n«%1$s» ردهای ضبط‌شده در این صفحه را حذف می‌کند؛ «%2$s» ردهای مجموعهٔ سراسری یادگیری ماشین را نیز حذف می‌کند.</string>
-    <string name="manifest_ime_service_label">صفحه‌کلید CleverKeys</string>
+    <string name="manifest_ime_service_label">صفحه‌کلید Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">پشتیبان‌گیری و بازیابی</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">%1$d رد پاک شد</item>
@@ -1890,9 +1888,9 @@
     <string name="short_swipe_intent_no_app">برنامه‌ای برای این مورد یافت نشد: %1$s</string>
     <string name="short_swipe_intent_app_not_found">برنامهٔ مقصد اینتنت یافت نشد</string>
     <string name="short_swipe_intent_permission_denied">اجازهٔ اجرای اینتنت داده نشد</string>
-    <string name="short_swipe_intent_termux_refused">Termux نپذیرفت: CleverKeys اجازهٔ RUN_COMMAND برنامهٔ Termux را ندارد</string>
+    <string name="short_swipe_intent_termux_refused">Termux نپذیرفت: Ortix Tastiera اجازهٔ RUN_COMMAND برنامهٔ Termux را ندارد</string>
     <string name="short_swipe_intent_missing_target">اینتنت باید یک action یا یک package name داشته باشد</string>
-    <string name="short_swipe_intent_own_app">اینتنت نمی‌تواند خود CleverKeys یا کنش‌های داخلی آن را باز کند. به‌جای آن فرمان مربوط را اختصاص دهید.</string>
+    <string name="short_swipe_intent_own_app">اینتنت نمی‌تواند خود Ortix Tastiera یا کنش‌های داخلی آن را باز کند. به‌جای آن فرمان مربوط را اختصاص دهید.</string>
     <string name="short_swipe_intent_uri_no_scheme">URI نامعتبر (بدون scheme): %1$s</string>
     <string name="short_swipe_pinned_read_failed">خواندن مورد سنجاق‌شده ناموفق بود</string>
     <string name="intent_preset_open_browser">باز کردن مرورگر</string>
@@ -2068,11 +2066,11 @@
     </plurals>
     <!-- 2026-09-30 i18n: typed import/export/backup failure reasons and settings-import skip kinds (reviewer=model) -->
     <string name="io_error_file_not_found">فایل پیدا نشد یا باز نشد.</string>
-    <string name="io_error_permission_denied">CleverKeys اجازهٔ دسترسی به این فایل را ندارد.</string>
+    <string name="io_error_permission_denied">Ortix Tastiera اجازهٔ دسترسی به این فایل را ندارد.</string>
     <string name="io_error_invalid_format">قالب فایل آن چیزی نیست که انتظار می‌رفت، یا فایل آسیب دیده است.</string>
-    <string name="io_error_newer_version">این فایل با نسخهٔ جدیدتری از CleverKeys ساخته شده است. برنامه را به‌روزرسانی کنید و دوباره امتحان کنید.</string>
+    <string name="io_error_newer_version">این فایل با نسخهٔ جدیدتری از Ortix Tastiera ساخته شده است. برنامه را به‌روزرسانی کنید و دوباره امتحان کنید.</string>
     <string name="io_error_out_of_space">فضای ذخیره‌سازی کافی نیست.</string>
-    <string name="io_error_too_large">فایل بزرگ‌تر از آن است که CleverKeys بتواند آن را با اطمینان وارد کند.</string>
+    <string name="io_error_too_large">فایل بزرگ‌تر از آن است که Ortix Tastiera بتواند آن را با اطمینان وارد کند.</string>
     <string name="io_error_wrong_password_or_corrupt">گذرواژهٔ پشتیبان نادرست است، یا فایل آسیب دیده یا تغییر کرده است.</string>
     <string name="io_error_no_backup_password">این پشتیبان رمزگذاری شده است و هیچ گذرواژهٔ پشتیبانی در دسترس نیست.</string>
     <string name="io_error_backup_password_unreadable">گذرواژهٔ پشتیبانِ ذخیره‌شده دیگر در این دستگاه خواندنی نیست. آن را دوباره در تنظیمات ← پشتیبان‌گیری و بازیابی تعیین کنید.</string>
@@ -2119,7 +2117,7 @@
     <string name="cmd_copy">کپی</string>
     <string name="cmd_copy_desc">کپی متن انتخاب‌شده در بریده‌دان</string>
     <string name="cmd_copy_private">کپی خصوصی</string>
-    <string name="cmd_copy_private_desc">کپی فقط در CleverKeys، هرگز در بریده‌دان سامانه</string>
+    <string name="cmd_copy_private_desc">کپی فقط در Ortix Tastiera، هرگز در بریده‌دان سامانه</string>
     <string name="cmd_paste">چسباندن</string>
     <string name="cmd_paste_desc">چسباندن از بریده‌دان</string>
     <string name="cmd_cut">بریدن</string>
@@ -2797,7 +2795,7 @@
     <string name="key_descr_voice_input">ورودی صوتی</string>
     <string name="voice_status_loading">در حال بارگذاری مدل صوتی…</string>
     <string name="voice_status_listening">در حال گوش دادن…</string>
-    <string name="voice_chooser_builtin">گفتار CleverKeys (آفلاین)</string>
+    <string name="voice_chooser_builtin">گفتار Ortix Tastiera (آفلاین)</string>
     <string name="bar_quote_open">«</string>
     <string name="bar_quote_close">»</string>
     <string name="voice_stop_descr">توقف ورودی صوتی و حفظ متن</string>
@@ -2809,7 +2807,7 @@
     <string name="voice_msg_need_pack">هیچ بستهٔ صوتی نصب نشده است. یکی را در تنظیمات ← ورودی صوتی وارد کنید.</string>
     <string name="voice_msg_tap_again">برای باز کردن تنظیمات، دوباره روی کلید ضربه بزنید.</string>
     <string name="voice_msg_permission">ورودی صوتی به دسترسی به میکروفون نیاز دارد.</string>
-    <string name="voice_msg_blocked">دسترسی به میکروفون مسدود است. آن را در تنظیمات سیستم برای CleverKeys مجاز کنید.</string>
+    <string name="voice_msg_blocked">دسترسی به میکروفون مسدود است. آن را در تنظیمات سیستم برای Ortix Tastiera مجاز کنید.</string>
     <string name="voice_msg_password">ورودی صوتی در فیلدهای گذرواژه در دسترس نیست.</string>
     <string name="voice_msg_mic_unavailable">میکروفون در حال حاضر در دسترس نیست.</string>
     <string name="voice_msg_engine_error">ورودی صوتی متوقف شد: مدل گفتار با خطا مواجه شد.</string>
@@ -2834,16 +2832,16 @@
     <string name="voice_pack_remove_title">حذف %1$s؟</string>
     <string name="voice_pack_remove_body">پرونده‌های این بسته از این دستگاه حذف می‌شوند. ورودی صوتی به یک بستهٔ صوتی نیاز دارد. می‌توانید بعداً این بسته را دوباره وارد کنید.</string>
     <string name="voice_pack_busy">وارد کردن یا حذف یک بستهٔ صوتی دیگر هنوز در حال انجام است. پس از پایان آن دوباره امتحان کنید.</string>
-    <string name="voice_pack_unsupported">%1$s به نسخهٔ جدیدتری از CleverKeys نیاز دارد و قابل استفاده نیست.</string>
-    <string name="voice_permission_blocked_desc">دسترسی به میکروفون برای CleverKeys مسدود است. برای استفاده از ورودی صوتی، آن را در تنظیمات سیستم مجاز کنید.</string>
+    <string name="voice_pack_unsupported">%1$s به نسخهٔ جدیدتری از Ortix Tastiera نیاز دارد و قابل استفاده نیست.</string>
+    <string name="voice_permission_blocked_desc">دسترسی به میکروفون برای Ortix Tastiera مسدود است. برای استفاده از ورودی صوتی، آن را در تنظیمات سیستم مجاز کنید.</string>
     <string name="voice_open_app_settings">باز کردن تنظیمات برنامه</string>
     <string name="voice_permission_blocked_title">دسترسی به میکروفون مسدود است</string>
-    <string name="voice_permission_blocked_steps">Android دیگر درخواست میکروفون را برای CleverKeys نشان نمی‌دهد. در «اطلاعات برنامه»، «مجوزها ← میکروفون» را باز کنید و «اجازه دادن» را انتخاب کنید. ورودی صوتی پس از بازگشت شما روشن می‌شود.</string>
+    <string name="voice_permission_blocked_steps">Android دیگر درخواست میکروفون را برای Ortix Tastiera نشان نمی‌دهد. در «اطلاعات برنامه»، «مجوزها ← میکروفون» را باز کنید و «اجازه دادن» را انتخاب کنید. ورودی صوتی پس از بازگشت شما روشن می‌شود.</string>
     <string name="voice_pack_error_not_voice_pack">این فایل بستهٔ صوتی نیست.</string>
     <string name="voice_pack_error_invalid_manifest">مانیفست بستهٔ صوتی آسیب دیده یا نامعتبر است.</string>
     <string name="voice_pack_error_invalid_id">بستهٔ صوتی شناسهٔ نامعتبری اعلام می‌کند: %1$s</string>
     <string name="voice_pack_error_sample_rate">بستهٔ صوتی با %1$d Hz ضبط می‌کند؛ فقط 16000 Hz پشتیبانی می‌شود.</string>
-    <string name="voice_pack_error_needs_newer_app">این بستهٔ صوتی به نسخهٔ جدیدتری از CleverKeys نیاز دارد.</string>
+    <string name="voice_pack_error_needs_newer_app">این بستهٔ صوتی به نسخهٔ جدیدتری از Ortix Tastiera نیاز دارد.</string>
     <string name="voice_pack_error_too_many_entries">بستهٔ صوتی بیش از %1$d فایل دارد.</string>
     <string name="settings_support_title">حمایت از CleverKeys</string>
     <string name="settings_support_body">CleverKeys رایگان، متن‌باز، بدون تبلیغات و حافظ حریم خصوصی است. به ادامهٔ توسعهٔ آن کمک کنید.</string>

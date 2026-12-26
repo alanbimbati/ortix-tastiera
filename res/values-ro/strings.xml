@@ -52,7 +52,7 @@
     <string name="key_descr_change_method">Schimbă tastatura</string>
     <string name="key_descr_voice_typing">Dictare vocală</string>
     <string name="key_descr_copy">Copiază</string>
-    <string name="key_descr_copy_private">Copie privată (doar în CleverKeys, nu în clipboardul sistemului)</string>
+    <string name="key_descr_copy_private">Copie privată (doar în Ortix Tastiera, nu în clipboardul sistemului)</string>
     <string name="key_descr_paste">Lipește</string>
     <string name="key_descr_cut">Decupează</string>
     <string name="key_descr_selectAll">Selectează tot</string>
@@ -125,8 +125,8 @@
     <string name="clipboard_edit_error">Actualizarea intrării a eșuat</string>
 
     <!-- #156 Private copy -->
-    <string name="private_copy_toolbar_label">CleverKeys: Copie privată</string>
-    <string name="private_copy_toast">Copiat privat în CleverKeys</string>
+    <string name="private_copy_toolbar_label">Ortix Tastiera: Copie privată</string>
+    <string name="private_copy_toast">Copiat privat în Ortix Tastiera</string>
     <string name="private_copy_expose_dialog_title">Copiați în clipboard-ul sistemului?</string>
     <string name="private_copy_expose_dialog_message">Această intrare a fost copiată privat. Copierea ei în clipboard-ul sistemului expune textul aplicației din prim-plan și altor manageri de clipboard. Copiați oricum?</string>
     <string name="private_copy_expose_dialog_confirm">Copiază oricum</string>
@@ -141,7 +141,7 @@
     <string name="clipboard_filter_private_only_hint">Arată doar intrările copiate privat (🔒)</string>
 
     <!-- Settings Activity (Material 3) -->
-    <string name="settings_title">⚙️ Setări CleverKeys</string>
+    <string name="settings_title">⚙️ Setări Ortix Tastiera</string>
     <string name="settings_description">Configurați setările tastaturii pentru o experiență de scriere optimă.</string>
 
     <!-- Swipe Typing Section -->
@@ -341,7 +341,7 @@
     <string name="short_swipe_reset_all_undo">Anulează</string>
     <string name="short_swipe_tap_hint">Atingeți orice tastă de mai jos pentru a-i personaliza gesturile de glisare scurtă</string>
     <string name="short_swipe_instruction_title">Atingeți orice tastă pentru a o personaliza</string>
-    <string name="short_swipe_instruction_body">Tastatura de mai jos este tastatura dvs. CleverKeys.\nAtingeți o tastă pentru a adăuga acțiuni de glisare scurtă.</string>
+    <string name="short_swipe_instruction_body">Tastatura de mai jos este tastatura dvs. Ortix Tastiera.\nAtingeți o tastă pentru a adăuga acțiuni de glisare scurtă.</string>
     <string name="theme_settings_title">Teme pentru tastatură</string>
     <string name="theme_restart_keyboard">Repornește tastatura</string>
     <string name="theme_create">Creează temă</string>
@@ -396,8 +396,6 @@
     <string name="activities_layout_desc">QWERTY, Dvorak, Colemak &amp; altele</string>
     <string name="activities_calibration_title">Calibrare glisare scurtă</string>
     <string name="activities_calibration_desc">Exersează și reglează sensibilitatea gesturilor</string>
-    <string name="activities_whats_new_title">Noutăți</string>
-    <string name="activities_whats_new_desc">Vedeți cele mai recente funcții și jurnalul de modificări</string>
     <string name="test_keyboard_section_title">⌨️ Testează tastatura</string>
     <string name="test_keyboard_hint">Scrieți aici pentru a vă testa tastatura…</string>
     <!-- BEGIN auto-generated translations (wp8b) -->
@@ -425,7 +423,7 @@
     <string name="accessibility_swipe_complete_title">Glisare finalizată</string>
     <string name="accessibility_swipe_complete_desc">Vibrează când gestul de glisare se termină</string>
     <string name="advanced_ime_prompt_title">Memento tastatură implicită</string>
-    <string name="advanced_ime_prompt_desc">Amintește o dată la fiecare pornire să setați CleverKeys ca tastatură implicită. Dezactivați pentru a nu mai întreba niciodată.</string>
+    <string name="advanced_ime_prompt_desc">Amintește o dată la fiecare pornire să setați Ortix Tastiera ca tastatură implicită. Dezactivați pentru a nu mai întreba niciodată.</string>
     <string name="advanced_swipe_debug_log_title">Jurnal depanare glisare</string>
     <string name="advanced_swipe_debug_log_desc">Analiză în timp real a pipeline-ului pentru gesturile de glisare (necesită logcat)</string>
     <string name="advanced_detailed_logging_title">Jurnalizare detaliată</string>
@@ -475,11 +473,11 @@
     <string name="appearance_look_show_hints_title">Afișează indiciile gesturilor la aspectele cunoscute</string>
     <string name="appearance_look_show_hints_desc">Aspectele în stil iOS, Gboard, SwiftKey și Samsung ascund indiciile din colțuri ca acele tastaturi; activarea opțiunii le afișează pe toate. Gesturile funcționează oricum.</string>
     <string name="appearance_look_key_preview_title">Previzualizarea tastei</string>
-    <string name="appearance_look_key_preview_desc">Aspectul CleverKeys și aspectele în stil iOS, Gboard, SwiftKey și Samsung arată caracterul apăsat într-un balon deasupra tastei.</string>
+    <string name="appearance_look_key_preview_desc">Aspectul Ortix Tastiera și aspectele în stil iOS, Gboard, SwiftKey și Samsung arată caracterul apăsat într-un balon deasupra tastei.</string>
     <string name="appearance_look_space_language_title">Numele limbii pe bara de spațiu</string>
     <string name="appearance_look_space_language_desc">Aspectul Samsung afișează limba curentă pe bara de spațiu, ca tastatura Samsung.</string>
     <string name="appearance_look_backdrop_motion_title">Scene animate</string>
-    <string name="appearance_look_backdrop_motion_desc">Temele Scene (CleverKeys Aurora, Pajiște, Pârâu, Pietre de râu, Pădure, Zăpadă, Plajă) se mișcă lin: aurora și apa plutesc, iarba și frunzele se leagănă, cad zăpada și ploaia. Se întrerup cât tastați și se opresc după 20 de secunde fără tastare; stau nemișcate în modul de economisire, când telefonul e fierbinte sau bateria e descărcată. Consumă puțin mai multă baterie cât se mișcă. Android 10 sau mai nou.</string>
+    <string name="appearance_look_backdrop_motion_desc">Temele Scene (Ortix Tastiera Aurora, Pajiște, Pârâu, Pietre de râu, Pădure, Zăpadă, Plajă) se mișcă lin: aurora și apa plutesc, iarba și frunzele se leagănă, cad zăpada și ploaia. Se întrerup cât tastați și se opresc după 20 de secunde fără tastare; stau nemișcate în modul de economisire, când telefonul e fierbinte sau bateria e descărcată. Consumă puțin mai multă baterie cât se mișcă. Android 10 sau mai nou.</string>
     <string name="appearance_look_motion_speed_title">Viteza scenelor</string>
     <string name="appearance_look_motion_speed_desc">Cât de repede se mișcă scenele</string>
     <string name="appearance_look_motion_intensity_title">Intensitatea mișcării</string>
@@ -567,11 +565,11 @@
     <string name="clipboard_reorder_unavailable">Ștergeți căutarea și filtrele pentru a reordona</string>
     <string name="clipboard_reorder_moved">Mutat pe poziția %1$d din %2$d</string>
     <string name="clipboard_private_copy_other_apps_title">Copiere privată în alte aplicații</string>
-    <string name="clipboard_private_copy_other_apps_desc">Adaugă „Copie privată” la meniurile de selecție a textului ale altor aplicații. Copiază textul selectat doar în CleverKeys — niciodată în clipboard-ul sistemului. Activarea adaugă o intrare de aplicație pe care alte aplicații o pot vedea.</string>
+    <string name="clipboard_private_copy_other_apps_desc">Adaugă „Copie privată” la meniurile de selecție a textului ale altor aplicații. Copiază textul selectat doar în Ortix Tastiera — niciodată în clipboard-ul sistemului. Activarea adaugă o intrare de aplicație pe care alte aplicații o pot vedea.</string>
     <string name="clipboard_sanitize_links_title">Sanitizează parametrii de urmărire</string>
     <string name="clipboard_sanitize_links_desc">Elimină utm_*, fbclid etc. din URL-urile copiate. Bazat pe ClearURLs.</string>
     <string name="clipboard_sanitize_system_title">Curăță și clipboard-ul sistemului</string>
-    <string name="clipboard_sanitize_system_desc">Când un URL copiat este curățat, suprascrie și clipboard-ul sistemului, astfel încât lipirile în orice aplicație să fie sanitizate — nu doar în panoul CleverKeys.</string>
+    <string name="clipboard_sanitize_system_desc">Când un URL copiat este curățat, suprascrie și clipboard-ul sistemului, astfel încât lipirile în orice aplicație să fie sanitizate — nu doar în panoul Ortix Tastiera.</string>
     <string name="clipboard_embed_enrich_title">Îmbogățește embed-urile pentru partajare</string>
     <string name="clipboard_embed_enrich_desc">Rescrie x.com → fxtwitter.com, reddit.com → rxddit.com etc.</string>
     <string name="clipboard_custom_rules_title">Folosește reguli personalizate</string>
@@ -923,7 +921,7 @@
     <string name="gif_remove_all_body">Aceasta va șterge toate pachetele GIF importate, miniaturile și baza de date. Nu se poate anula.</string>
     <string name="gif_remove_all_confirm">Elimină tot</string>
     <string name="gif_remove_pack_body">Aceasta va șterge toate GIF-urile din acest pachet și va elibera spațiul de stocare.</string>
-    <string name="privacy_section_intro">CleverKeys funcționează complet offline — niciun fel de date nu părăsesc dispozitivul dvs. Aceste setări opționale păstrează datele local, ca să le puteți consulta, exporta sau șterge; datele de glisare exportate pot fi folosite pentru antrenarea modelelor în altă parte.</string>
+    <string name="privacy_section_intro">Ortix Tastiera funcționează complet offline — niciun fel de date nu părăsesc dispozitivul dvs. Aceste setări opționale păstrează datele local, ca să le puteți consulta, exporta sau șterge; datele de glisare exportate pot fi folosite pentru antrenarea modelelor în altă parte.</string>
     <string name="privacy_on_device_learning_header">Învățare pe dispozitiv</string>
     <string name="privacy_forget_learned_title">Uitați și datele învățate?</string>
     <string name="privacy_forget_learned_body">Învățarea este acum dezactivată — nu se va mai înregistra nimic nou. Doriți să ștergeți și tot ce a fost deja învățat (tipare de expresii, utilizarea cuvintelor, istoricul selectării sugestiilor și corecturile de glisare)? Nu se poate anula.</string>
@@ -968,7 +966,7 @@
     <string name="help_open_wiki">Deschide wiki-ul complet</string>
     <string name="help_third_party_data">Date de la terți: listele de cuvinte provin din wordfreq (CC BY-SA 4.0), OpenSubtitles prin FrequencyWords (CC BY-SA 4.0), AOSP LatinIME (Apache-2.0) și Swwiki (CC BY-SA 3.0); contextul cuvintelor în engleză, germană, franceză, italiană, portugheză și suedeză provine din Leipzig Corpora Collection (CC BY 4.0) și Tatoeba (CC BY 2.0 FR). Atribuirea completă se află în fișierul NOTICE din codul sursă.</string>
     <string name="licenses_title">Licențe open source</string>
-    <string name="licenses_intro">CleverKeys este software liber sub GNU General Public License v3.0. Include componentele și datele terțe enumerate mai jos; după mențiuni urmează textul complet al fiecărei licențe pe care o folosesc.</string>
+    <string name="licenses_intro">Ortix Tastiera este software liber sub GNU General Public License v3.0. Include componentele și datele terțe enumerate mai jos; după mențiuni urmează textul complet al fiecărei licențe pe care o folosesc.</string>
     <string name="licenses_notices_header">Mențiuni</string>
     <string name="licenses_texts_header">Textele licențelor</string>
     <string name="licenses_text_missing">Acest text lipsește din pachetul aplicației.</string>
@@ -1205,7 +1203,7 @@
     <string name="calibration_touch_here">👆 Atingeți aici</string>
     <string name="calibration_min_readout">Min: %1$d%%</string>
     <string name="calibration_max_readout">Max: %1$d%%</string>
-    <string name="launcher_logo_desc">Sigla CleverKeys</string>
+    <string name="launcher_logo_desc">Sigla Ortix Tastiera</string>
     <string name="launcher_tagline">Confidențialitate, putere și control — cu creier.</string>
     <string name="launcher_step_enable">Activează tastatura</string>
     <string name="launcher_step_select">Selectează tastatura</string>
@@ -1418,11 +1416,11 @@
     <string name="clipboard_entry_duration_desc_default">Cât timp rămân intrările înainte de ștergerea automată (-1 = niciodată)</string>
     <string name="clipboard_entry_duration_never">Nu expiră niciodată</string>
     <string name="clipboard_private_copy_header">🔒 Copie privată</string>
-    <string name="clipboard_private_copy_in_app_note">În aplicație: acțiunea de editare „Copie privată” poate fi asociată unei glisări scurte sau unei taste suplimentare (Personalizare glisare scurtă). Aceasta stochează selecția curentă în clipboardul privat al CleverKeys, fără a atinge clipboardul sistemului. Intrările private au o insignă 🔒; exportarea uneia în clipboardul sistemului cere întotdeauna confirmare mai întâi, iar backupurile în text simplu le exclud (backupurile criptate le includ).</string>
+    <string name="clipboard_private_copy_in_app_note">În aplicație: acțiunea de editare „Copie privată” poate fi asociată unei glisări scurte sau unei taste suplimentare (Personalizare glisare scurtă). Aceasta stochează selecția curentă în clipboardul privat al Ortix Tastiera, fără a atinge clipboardul sistemului. Intrările private au o insignă 🔒; exportarea uneia în clipboardul sistemului cere întotdeauna confirmare mai întâi, iar backupurile în text simplu le exclud (backupurile criptate le includ).</string>
     <string name="clipboard_url_handling_header">Gestionarea URL-urilor</string>
     <string name="clipboard_custom_rules_browse">Alegeți custom.substitutions.json</string>
     <string name="clipboard_custom_rules_replace">Înlocuiește regulile personalizate</string>
-    <string name="clipboard_url_handling_note">Notă: curățarea are loc când CleverKeys salvează un decupaj în istoric, deci lipirile din panoul CleverKeys sunt întotdeauna curățate. Cu „Curăță și clipboard-ul sistemului” activat, clipboardul de sistem Android este suprascris și el cu URL-ul curățat, astfel că și lipirile din alte aplicații sunt curățate (în măsura posibilului – doar cât timp tastatura are acces la clipboard). Cu opțiunea dezactivată, celelalte aplicații văd în continuare URL-ul original.</string>
+    <string name="clipboard_url_handling_note">Notă: curățarea are loc când Ortix Tastiera salvează un decupaj în istoric, deci lipirile din panoul Ortix Tastiera sunt întotdeauna curățate. Cu „Curăță și clipboard-ul sistemului” activat, clipboardul de sistem Android este suprascris și el cu URL-ul curățat, astfel că și lipirile din alte aplicații sunt curățate (în măsura posibilului – doar cât timp tastatura are acces la clipboard). Cu opțiunea dezactivată, celelalte aplicații văd în continuare URL-ul original.</string>
     <string name="input_context_source_both">Integrate + învățate</string>
     <string name="input_context_source_learned_only">Doar învățate</string>
     <string name="input_context_source_static_only">Doar integrate</string>
@@ -1524,7 +1522,7 @@
     <string name="backup_section_label_learned_data">datele lingvistice învățate</string>
     <string name="backup_result_oversized_excluded">• Intrări din clipboard prea mari pentru a fi citite, nu sunt în această copie: %1$d</string>
     <string name="backup_result_source_oversized">• Intrări din clipboard omise din această copie ca fiind prea mari pentru a fi citite: %1$d</string>
-    <string name="backup_headless_private_target_refused">Refuzat: acea locație se află în spațiul de stocare privat al CleverKeys. Folosiți un dosar partajat, de exemplu /sdcard/Download.</string>
+    <string name="backup_headless_private_target_refused">Refuzat: acea locație se află în spațiul de stocare privat al Ortix Tastiera. Folosiți un dosar partajat, de exemplu /sdcard/Download.</string>
     <string name="backup_result_full_clipboard_imported">• Clipboard importat: %1$d</string>
     <string name="backup_result_full_clipboard_skipped">• Clipboard omis: %1$d (duplicate)</string>
     <string name="backup_result_media_restored">• Fișiere media restaurate: %1$d</string>
@@ -1544,7 +1542,7 @@
     <string name="clipboard_backup_import_completed">Importul clipboardului a fost finalizat.</string>
     <string name="clipboard_backup_import_merge_note">Importurile se îmbină cu istoricul existent fără a suprascrie nimic.</string>
     <string name="clipboard_backup_import_failed_title">Import clipboard eșuat</string>
-    <string name="clipboard_backup_import_failed">Importul istoricului clipboardului a eșuat:\n\n%1$s\n\nAsigurați-vă că fișierul este un backup de clipboard CleverKeys valid.</string>
+    <string name="clipboard_backup_import_failed">Importul istoricului clipboardului a eșuat:\n\n%1$s\n\nAsigurați-vă că fișierul este un backup de clipboard Ortix Tastiera valid.</string>
     <string name="clipboard_backup_zip_export_success_title">Export complet clipboard reușit</string>
     <string name="clipboard_backup_zip_saved">Backupul clipboardului cu media a fost salvat.</string>
     <string name="clipboard_backup_zip_restore_hint">Restaurați prin Importă ZIP pentru a recupera toate intrările, inclusiv imagini, videoclipuri și alte fișiere media.</string>
@@ -1554,7 +1552,7 @@
     <string name="clipboard_backup_zip_import_completed">Importul complet al clipboardului a fost finalizat.</string>
     <string name="clipboard_backup_zip_media_restored_note">Toate fișierele media și miniaturile au fost restaurate.</string>
     <string name="clipboard_backup_zip_import_failed_title">Import ZIP clipboard eșuat</string>
-    <string name="clipboard_backup_zip_import_failed">Importul ZIP-ului de clipboard a eșuat:\n\n%1$s\n\nAsigurați-vă că fișierul este un backup ZIP de clipboard CleverKeys valid.</string>
+    <string name="clipboard_backup_zip_import_failed">Importul ZIP-ului de clipboard a eșuat:\n\n%1$s\n\nAsigurați-vă că fișierul este un backup ZIP de clipboard Ortix Tastiera valid.</string>
     <string name="dictionary_backup_export_success_title">Export dicționar reușit</string>
     <string name="dictionary_backup_export_disabled_words">Cuvinte dezactivate: %1$d</string>
     <string name="dictionary_backup_export_failed_title">Export dicționar eșuat</string>
@@ -1570,9 +1568,9 @@
     <string name="gif_replace_dialog_body">„%1$s” este deja instalat. Îl înlocuiți cu fișierul selectat? (Reimportarea unui pachet reconstruit îi actualizează GIF-urile.)</string>
     <string name="gif_replace_dialog_confirm">Înlocuiește</string>
     <string name="pack_share_confirm_title">Importați acest pachet?</string>
-    <string name="pack_share_confirm_body_language">Altă aplicație a trimis către CleverKeys un pachet de limbă: %1$s. Importați-l doar dacă aveți încredere în sursa lui.</string>
-    <string name="pack_share_confirm_body_voice">Altă aplicație a trimis către CleverKeys un pachet vocal: %1$s. Importați-l doar dacă aveți încredere în sursa lui.</string>
-    <string name="pack_share_confirm_body_gif">Altă aplicație a trimis către CleverKeys un pachet GIF: %1$s. Importați-l doar dacă aveți încredere în sursa lui.</string>
+    <string name="pack_share_confirm_body_language">Altă aplicație a trimis către Ortix Tastiera un pachet de limbă: %1$s. Importați-l doar dacă aveți încredere în sursa lui.</string>
+    <string name="pack_share_confirm_body_voice">Altă aplicație a trimis către Ortix Tastiera un pachet vocal: %1$s. Importați-l doar dacă aveți încredere în sursa lui.</string>
+    <string name="pack_share_confirm_body_gif">Altă aplicație a trimis către Ortix Tastiera un pachet GIF: %1$s. Importați-l doar dacă aveți încredere în sursa lui.</string>
     <string name="pack_share_confirm_replaces">Înlocuiește pachetul instalat %1$s.</string>
     <string name="pack_share_confirm_import">Importă</string>
     <string name="gif_toast_pack_removed">Pachet GIF eliminat</string>
@@ -1731,7 +1729,7 @@
     </plurals>
 
     <!-- 2026-09-29 hardcoded-UI sweep (activities): launcher, dictionary, layouts, short swipes, themes, playground, manifest labels (reviewer=model) -->
-    <string name="launcher_step_enable_desc">Activați CleverKeys în setările sistemului</string>
+    <string name="launcher_step_enable_desc">Activați Ortix Tastiera în setările sistemului</string>
     <string name="launcher_step_select_desc">Schimbați metoda de introducere implicită</string>
     <string name="launcher_step_calibrate_desc">Configurați până la 8 acțiuni de subtastă per tastă</string>
     <string name="dict_tab_active">Active</string>
@@ -1806,9 +1804,9 @@
     <string name="calibration_legend_short_range">Min - Max</string>
     <string name="calibration_legend_long_range">&gt; Max</string>
     <string name="calibration_percent_value">%1$d%%</string>
-    <string name="theme_builtin_cleverkeysdark_name">CleverKeys Întunecat</string>
+    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera Întunecat</string>
     <string name="theme_builtin_cleverkeysdark_desc">Violet închis cu accente argintii</string>
-    <string name="theme_builtin_cleverkeyslight_name">CleverKeys Luminos</string>
+    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera Luminos</string>
     <string name="theme_builtin_cleverkeyslight_desc">Taste argintii cu accente violet</string>
     <string name="theme_builtin_dark_name">Întunecat</string>
     <string name="theme_builtin_dark_desc">Temă întunecată clasică cu accente albastre</string>
@@ -1845,7 +1843,7 @@
     <string name="theme_section_looks">Aspecte cunoscute</string>
     <string name="theme_looks_desc">Culori și forme de taste ale tastaturilor de telefon cunoscute; luminos sau întunecat urmează sistemul. Fără afiliere cu Apple, Google, Microsoft sau Samsung.</string>
     <string name="theme_section_scenes">Scene</string>
-    <string name="theme_scenes_desc">Taste CleverKeys peste o scenă pictată care se vede prin ele. Se mișcă lin; Aspect → Scene animate dezactivează mișcarea.</string>
+    <string name="theme_scenes_desc">Taste Ortix Tastiera peste o scenă pictată care se vede prin ele. Se mișcă lin; Aspect → Scene animate dezactivează mișcarea.</string>
     <string name="theme_look_aurora_desc">Perdele de auroră și stele sclipitoare în spatele tastelor desenate doar prin contur</string>
     <string name="theme_look_meadow_name">Pajiște</string>
     <string name="theme_look_meadow_desc">O pajiște însorită la ora de aur: iarbă unduitoare, flori sălbatice și polen plutitor</string>
@@ -1868,7 +1866,7 @@
     <string name="theme_toast_applying">Se aplică tema: %1$s</string>
     <string name="theme_default_custom_name">Tema mea</string>
     <string name="theme_save_failed">Tema nu a putut fi salvată. Modificările dvs. rămân deschise în editor.</string>
-    <string name="theme_limit_reached">Aveți deja numărul maxim de teme personalizate pe care îl păstrează CleverKeys. Ștergeți una pentru a salva o temă nouă.</string>
+    <string name="theme_limit_reached">Aveți deja numărul maxim de teme personalizate pe care îl păstrează Ortix Tastiera. Ștergeți una pentru a salva o temă nouă.</string>
     <string name="swipe_debug_session_intro">=== Sesiune de test al glisării pornită ===\nGlisați în câmpul de text de mai sus. Fiecare glisare își afișează clasamentul candidaților\nși este înregistrată (puncte + geometria tastelor + clasament + cuvântul confirmat).</string>
     <string name="swipe_debug_log_cleared_banner">Jurnale golite. Se așteaptă o glisare...</string>
     <string name="swipe_debug_toast_logs_cleared">Jurnale golite</string>
@@ -1883,7 +1881,7 @@
     <string name="swipe_debug_clear_traces_playground">Doar zona de test</string>
     <string name="swipe_debug_clear_traces_all">Toate datele de glisare</string>
     <string name="swipe_debug_clear_traces_message">Ștergeți traseele de glisare înregistrate de pe acest dispozitiv?\n\n„%1$s” elimină traseele înregistrate pe acest ecran; „%2$s” elimină și traseele din colecția ML globală.</string>
-    <string name="manifest_ime_service_label">Tastatura CleverKeys</string>
+    <string name="manifest_ime_service_label">Tastatura Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Backup și restaurare</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">S-a șters %1$d traseu</item>
@@ -1918,9 +1916,9 @@
     <string name="short_swipe_intent_no_app">Nicio aplicație găsită pentru: %1$s</string>
     <string name="short_swipe_intent_app_not_found">Aplicația pentru intent nu a fost găsită</string>
     <string name="short_swipe_intent_permission_denied">Permisiune refuzată pentru intent</string>
-    <string name="short_swipe_intent_termux_refused">Refuzat de Termux: CleverKeys nu are permisiunea RUN_COMMAND a aplicației Termux</string>
+    <string name="short_swipe_intent_termux_refused">Refuzat de Termux: Ortix Tastiera nu are permisiunea RUN_COMMAND a aplicației Termux</string>
     <string name="short_swipe_intent_missing_target">Intentul trebuie să aibă fie o acțiune, fie un nume de pachet</string>
-    <string name="short_swipe_intent_own_app">Un intent nu poate deschide CleverKeys și nici acțiunile sale interne. Atribuiți în schimb comanda corespunzătoare.</string>
+    <string name="short_swipe_intent_own_app">Un intent nu poate deschide Ortix Tastiera și nici acțiunile sale interne. Atribuiți în schimb comanda corespunzătoare.</string>
     <string name="short_swipe_intent_uri_no_scheme">URI invalid (lipsește schema): %1$s</string>
     <string name="short_swipe_pinned_read_failed">Citirea intrării fixate a eșuat</string>
     <string name="intent_preset_open_browser">Deschide browserul</string>
@@ -2103,11 +2101,11 @@
     </plurals>
     <!-- 2026-09-30 i18n: typed import/export/backup failure reasons and settings-import skip kinds (reviewer=model) -->
     <string name="io_error_file_not_found">Fișierul nu a putut fi găsit sau deschis.</string>
-    <string name="io_error_permission_denied">CleverKeys nu are permisiunea de a accesa acest fișier.</string>
+    <string name="io_error_permission_denied">Ortix Tastiera nu are permisiunea de a accesa acest fișier.</string>
     <string name="io_error_invalid_format">Fișierul nu are formatul așteptat sau este deteriorat.</string>
-    <string name="io_error_newer_version">Fișierul a fost creat de o versiune mai nouă a CleverKeys. Actualizați aplicația și încercați din nou.</string>
+    <string name="io_error_newer_version">Fișierul a fost creat de o versiune mai nouă a Ortix Tastiera. Actualizați aplicația și încercați din nou.</string>
     <string name="io_error_out_of_space">Spațiu de stocare insuficient.</string>
-    <string name="io_error_too_large">Fișierul este mai mare decât poate importa CleverKeys în siguranță.</string>
+    <string name="io_error_too_large">Fișierul este mai mare decât poate importa Ortix Tastiera în siguranță.</string>
     <string name="io_error_wrong_password_or_corrupt">Parolă de backup greșită sau fișierul este deteriorat ori a fost modificat.</string>
     <string name="io_error_no_backup_password">Acest backup este criptat și nu este disponibilă nicio parolă de backup.</string>
     <string name="io_error_backup_password_unreadable">Parola de backup salvată nu mai poate fi citită pe acest dispozitiv. Setați-o din nou în Setări → Backup și restaurare.</string>
@@ -2154,7 +2152,7 @@
     <string name="cmd_copy">Copiază</string>
     <string name="cmd_copy_desc">Copiază textul selectat în clipboard</string>
     <string name="cmd_copy_private">Copie privată</string>
-    <string name="cmd_copy_private_desc">Copiază selecția doar în CleverKeys, niciodată în clipboardul sistemului</string>
+    <string name="cmd_copy_private_desc">Copiază selecția doar în Ortix Tastiera, niciodată în clipboardul sistemului</string>
     <string name="cmd_paste">Lipește</string>
     <string name="cmd_paste_desc">Lipește din clipboard</string>
     <string name="cmd_cut">Decupează</string>
@@ -2832,7 +2830,7 @@
     <string name="key_descr_voice_input">Introducere vocală</string>
     <string name="voice_status_loading">Se încarcă modelul vocal…</string>
     <string name="voice_status_listening">Se ascultă…</string>
-    <string name="voice_chooser_builtin">Voce CleverKeys (offline)</string>
+    <string name="voice_chooser_builtin">Voce Ortix Tastiera (offline)</string>
     <string name="bar_quote_open">„</string>
     <string name="bar_quote_close">”</string>
     <string name="voice_stop_descr">Oprește introducerea vocală și păstrează textul</string>
@@ -2844,7 +2842,7 @@
     <string name="voice_msg_need_pack">Niciun pachet vocal instalat. Importați unul în Setări → Introducere vocală.</string>
     <string name="voice_msg_tap_again">Atingeți din nou tasta pentru a deschide setările.</string>
     <string name="voice_msg_permission">Introducerea vocală necesită acces la microfon.</string>
-    <string name="voice_msg_blocked">Accesul la microfon este blocat. Permiteți-l pentru CleverKeys în setările sistemului.</string>
+    <string name="voice_msg_blocked">Accesul la microfon este blocat. Permiteți-l pentru Ortix Tastiera în setările sistemului.</string>
     <string name="voice_msg_password">Introducerea vocală nu este disponibilă în câmpurile de parolă.</string>
     <string name="voice_msg_mic_unavailable">Microfonul nu este disponibil momentan.</string>
     <string name="voice_msg_engine_error">Introducerea vocală s-a oprit: modelul de vorbire a eșuat.</string>
@@ -2869,16 +2867,16 @@
     <string name="voice_pack_remove_title">Eliminați %1$s?</string>
     <string name="voice_pack_remove_body">Fișierele pachetului vor fi eliminate de pe acest dispozitiv. Introducerea vocală necesită un pachet vocal. Acesta poate fi importat din nou mai târziu.</string>
     <string name="voice_pack_busy">Un alt import sau o altă eliminare a unui pachet vocal este încă în curs. Încercați din nou după ce se termină.</string>
-    <string name="voice_pack_unsupported">%1$s necesită o versiune mai nouă de CleverKeys și nu poate fi folosit.</string>
-    <string name="voice_permission_blocked_desc">Accesul la microfon este blocat pentru CleverKeys. Permiteți-l în setările sistemului pentru a folosi introducerea vocală.</string>
+    <string name="voice_pack_unsupported">%1$s necesită o versiune mai nouă de Ortix Tastiera și nu poate fi folosit.</string>
+    <string name="voice_permission_blocked_desc">Accesul la microfon este blocat pentru Ortix Tastiera. Permiteți-l în setările sistemului pentru a folosi introducerea vocală.</string>
     <string name="voice_open_app_settings">Deschide setările aplicației</string>
     <string name="voice_permission_blocked_title">Accesul la microfon este blocat</string>
-    <string name="voice_permission_blocked_steps">Android nu mai afișează solicitarea de microfon pentru CleverKeys. În Informații despre aplicație, deschideți Permisiuni → Microfon și alegeți Permite. Introducerea vocală pornește când reveniți.</string>
+    <string name="voice_permission_blocked_steps">Android nu mai afișează solicitarea de microfon pentru Ortix Tastiera. În Informații despre aplicație, deschideți Permisiuni → Microfon și alegeți Permite. Introducerea vocală pornește când reveniți.</string>
     <string name="voice_pack_error_not_voice_pack">Acest fișier nu este un pachet vocal.</string>
     <string name="voice_pack_error_invalid_manifest">Manifestul pachetului vocal este deteriorat sau nevalid.</string>
     <string name="voice_pack_error_invalid_id">Pachetul vocal declară un id nevalid: %1$s</string>
     <string name="voice_pack_error_sample_rate">Pachetul vocal înregistrează la %1$d Hz; este acceptat doar 16000 Hz.</string>
-    <string name="voice_pack_error_needs_newer_app">Acest pachet vocal necesită o versiune mai nouă de CleverKeys.</string>
+    <string name="voice_pack_error_needs_newer_app">Acest pachet vocal necesită o versiune mai nouă de Ortix Tastiera.</string>
     <string name="voice_pack_error_too_many_entries">Pachetul vocal conține mai mult de %1$d fișiere.</string>
     <string name="settings_support_title">Susțineți CleverKeys</string>
     <string name="settings_support_body">CleverKeys este gratuit, open source, fără reclame și pune confidențialitatea pe primul loc. Ajutați la susținerea dezvoltării continue.</string>

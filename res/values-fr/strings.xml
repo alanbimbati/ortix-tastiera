@@ -21,7 +21,7 @@
     <string name="key_descr_change_method">Changer de clavier</string>
     <string name="key_descr_voice_typing">Saisie vocale</string>
     <string name="key_descr_copy">Copier</string>
-    <string name="key_descr_copy_private">Copie privée (dans CleverKeys uniquement, pas dans le presse-papiers système)</string>
+    <string name="key_descr_copy_private">Copie privée (dans Ortix Tastiera uniquement, pas dans le presse-papiers système)</string>
     <string name="key_descr_paste">Coller</string>
     <string name="key_descr_cut">Couper</string>
     <string name="key_descr_selectAll">Tout sélectionner</string>
@@ -93,8 +93,8 @@
     <string name="clipboard_edit_error">Échec de la mise à jour de l\'entrée</string>
 
     <!-- #156 Private copy -->
-    <string name="private_copy_toolbar_label">CleverKeys : copie privée</string>
-    <string name="private_copy_toast">Copié en privé dans CleverKeys</string>
+    <string name="private_copy_toolbar_label">Ortix Tastiera : copie privée</string>
+    <string name="private_copy_toast">Copié en privé dans Ortix Tastiera</string>
     <string name="private_copy_expose_dialog_title">Copier vers le presse-papiers système ?</string>
     <string name="private_copy_expose_dialog_message">Cette entrée a été copiée en privé. La copier dans le presse-papiers système expose le texte à l\'application au premier plan et aux autres gestionnaires de presse-papiers. Copier quand même ?</string>
     <string name="private_copy_expose_dialog_confirm">Copier quand même</string>
@@ -108,7 +108,7 @@
     <string name="clipboard_filter_private_only_hint">Afficher uniquement les entrées copiées en privé (🔒)</string>
 
     <!-- Settings Activity (Material 3) -->
-    <string name="settings_title">⚙️ Paramètres CleverKeys</string>
+    <string name="settings_title">⚙️ Paramètres Ortix Tastiera</string>
     <string name="settings_description">Configurez les paramètres de votre clavier pour une expérience de saisie optimale.</string>
 
     <!-- Swipe Typing Section -->
@@ -315,7 +315,7 @@
     <string name="short_swipe_reset_all_undo">Annuler</string>
     <string name="short_swipe_tap_hint">Appuyez sur une touche ci-dessous pour personnaliser ses glissés courts</string>
     <string name="short_swipe_instruction_title">Appuyez sur une touche pour la personnaliser</string>
-    <string name="short_swipe_instruction_body">Le clavier ci-dessous est votre vrai clavier CleverKeys.\nAppuyez sur une touche pour lui ajouter des actions de glissé court.</string>
+    <string name="short_swipe_instruction_body">Le clavier ci-dessous est votre vrai clavier Ortix Tastiera.\nAppuyez sur une touche pour lui ajouter des actions de glissé court.</string>
 
     <!-- Paramètres de thème -->
     <string name="theme_settings_title">Thèmes du clavier</string>
@@ -376,8 +376,6 @@
     <string name="activities_layout_desc">QWERTY, Dvorak, Colemak &amp; plus</string>
     <string name="activities_calibration_title">Calibrage des glissés courts</string>
     <string name="activities_calibration_desc">Entraînez-vous et ajustez la sensibilité des gestes</string>
-    <string name="activities_whats_new_title">Nouveautés</string>
-    <string name="activities_whats_new_desc">Voir les dernières fonctionnalités et le journal des modifications</string>
 
     <!-- Test du clavier -->
     <string name="test_keyboard_section_title">⌨️ Tester le clavier</string>
@@ -408,7 +406,7 @@
     <string name="accessibility_swipe_complete_title">Glissé terminé</string>
     <string name="accessibility_swipe_complete_desc">Vibrer lorsqu\'un geste de glissé se termine</string>
     <string name="advanced_ime_prompt_title">Rappel du clavier par défaut</string>
-    <string name="advanced_ime_prompt_desc">Rappeler une fois par démarrage de définir CleverKeys comme clavier par défaut. Désactivez pour ne plus jamais demander.</string>
+    <string name="advanced_ime_prompt_desc">Rappeler une fois par démarrage de définir Ortix Tastiera comme clavier par défaut. Désactivez pour ne plus jamais demander.</string>
     <string name="advanced_swipe_debug_log_title">Journal de débogage de glissé</string>
     <string name="advanced_swipe_debug_log_desc">Analyse de pipeline en temps réel pour les gestes de glissé (nécessite logcat)</string>
     <string name="advanced_detailed_logging_title">Journalisation détaillée</string>
@@ -458,11 +456,11 @@
     <string name="appearance_look_show_hints_title">Afficher les indications de gestes sur les apparences familières</string>
     <string name="appearance_look_show_hints_desc">Les apparences style iOS, Gboard, SwiftKey et Samsung masquent les indications de coin comme ces claviers ; activer pour toutes les afficher. Les gestes fonctionnent dans les deux cas.</string>
     <string name="appearance_look_key_preview_title">Aperçu de la touche</string>
-    <string name="appearance_look_key_preview_desc">L’apparence CleverKeys et les apparences style iOS, Gboard, SwiftKey et Samsung affichent le caractère appuyé dans une bulle au-dessus de la touche.</string>
+    <string name="appearance_look_key_preview_desc">L’apparence Ortix Tastiera et les apparences style iOS, Gboard, SwiftKey et Samsung affichent le caractère appuyé dans une bulle au-dessus de la touche.</string>
     <string name="appearance_look_space_language_title">Nom de la langue sur la barre d’espace</string>
     <string name="appearance_look_space_language_desc">L’apparence Samsung affiche la langue actuelle sur la barre d’espace, comme le clavier Samsung.</string>
     <string name="appearance_look_backdrop_motion_title">Scènes animées</string>
-    <string name="appearance_look_backdrop_motion_desc">Les thèmes Scènes (CleverKeys Aurora, Prairie, Ruisseau, Galets, Forêt, Neige, Plage) bougent doucement : l’aurore et l’eau dérivent, l’herbe et les feuilles ondulent, la neige et la pluie tombent. Ils se figent pendant la saisie et s’arrêtent après 20 secondes sans saisie ; ils restent immobiles en économie d’énergie, si le téléphone chauffe ou si la batterie est faible. Consomme un peu plus de batterie pendant le mouvement. Android 10 ou ultérieur.</string>
+    <string name="appearance_look_backdrop_motion_desc">Les thèmes Scènes (Ortix Tastiera Aurora, Prairie, Ruisseau, Galets, Forêt, Neige, Plage) bougent doucement : l’aurore et l’eau dérivent, l’herbe et les feuilles ondulent, la neige et la pluie tombent. Ils se figent pendant la saisie et s’arrêtent après 20 secondes sans saisie ; ils restent immobiles en économie d’énergie, si le téléphone chauffe ou si la batterie est faible. Consomme un peu plus de batterie pendant le mouvement. Android 10 ou ultérieur.</string>
     <string name="appearance_look_motion_speed_title">Vitesse des scènes</string>
     <string name="appearance_look_motion_speed_desc">La vitesse à laquelle les scènes bougent</string>
     <string name="appearance_look_motion_intensity_title">Intensité du mouvement</string>
@@ -550,11 +548,11 @@
     <string name="clipboard_reorder_unavailable">Effacez la recherche et les filtres pour réorganiser</string>
     <string name="clipboard_reorder_moved">Déplacé en position %1$d sur %2$d</string>
     <string name="clipboard_private_copy_other_apps_title">Copie privée dans d\'autres applis</string>
-    <string name="clipboard_private_copy_other_apps_desc">Ajouter « Copie privée » aux menus de sélection de texte d\'autres applis. Copie le texte sélectionné uniquement dans CleverKeys — jamais dans le presse-papiers système. L\'activation ajoute une entrée d\'appli visible par d\'autres applications.</string>
+    <string name="clipboard_private_copy_other_apps_desc">Ajouter « Copie privée » aux menus de sélection de texte d\'autres applis. Copie le texte sélectionné uniquement dans Ortix Tastiera — jamais dans le presse-papiers système. L\'activation ajoute une entrée d\'appli visible par d\'autres applications.</string>
     <string name="clipboard_sanitize_links_title">Nettoyer les paramètres de suivi</string>
     <string name="clipboard_sanitize_links_desc">Supprimer utm_*, fbclid, etc. des URLs que vous copiez. Propulsé par ClearURLs.</string>
     <string name="clipboard_sanitize_system_title">Nettoyer aussi le presse-papiers système</string>
-    <string name="clipboard_sanitize_system_desc">Lorsqu\'une URL copiée est nettoyée, le presse-papiers système est également écrasé, de sorte que les collages dans n\'importe quelle appli sont nettoyés — pas seulement dans le panneau CleverKeys.</string>
+    <string name="clipboard_sanitize_system_desc">Lorsqu\'une URL copiée est nettoyée, le presse-papiers système est également écrasé, de sorte que les collages dans n\'importe quelle appli sont nettoyés — pas seulement dans le panneau Ortix Tastiera.</string>
     <string name="clipboard_embed_enrich_title">Enrichir les intégrations pour le partage</string>
     <string name="clipboard_embed_enrich_desc">Réécrire x.com → fxtwitter.com, reddit.com → rxddit.com, etc.</string>
     <string name="clipboard_custom_rules_title">Utiliser des règles personnalisées</string>
@@ -906,7 +904,7 @@
     <string name="gif_remove_all_body">Cela supprimera tous les packs GIF importés, les miniatures et la base de données. Cette action est irréversible.</string>
     <string name="gif_remove_all_confirm">Tout supprimer</string>
     <string name="gif_remove_pack_body">Cela supprimera tous les GIF de ce pack et libérera de l\'espace de stockage.</string>
-    <string name="privacy_section_intro">CleverKeys fonctionne entièrement hors ligne — aucune donnée ne quitte jamais votre appareil. Ces réglages facultatifs conservent des données en local pour que vous puissiez les consulter, les exporter ou les supprimer ; les données de glissé exportées peuvent servir à entraîner des modèles ailleurs.</string>
+    <string name="privacy_section_intro">Ortix Tastiera fonctionne entièrement hors ligne — aucune donnée ne quitte jamais votre appareil. Ces réglages facultatifs conservent des données en local pour que vous puissiez les consulter, les exporter ou les supprimer ; les données de glissé exportées peuvent servir à entraîner des modèles ailleurs.</string>
     <string name="privacy_on_device_learning_header">Apprentissage sur l\'appareil</string>
     <string name="privacy_forget_learned_title">Oublier aussi les données apprises ?</string>
     <string name="privacy_forget_learned_body">L\'apprentissage est maintenant désactivé — rien de nouveau ne sera enregistré. Voulez-vous aussi supprimer tout ce qui a déjà été appris (habitudes d\'expressions, usage des mots, historique de sélection des suggestions et corrections de glissé) ? Cette action est irréversible.</string>
@@ -951,7 +949,7 @@
     <string name="help_open_wiki">Ouvrir le wiki complet</string>
     <string name="help_third_party_data">Données tierces : les listes de mots proviennent de wordfreq (CC BY-SA 4.0), d\'OpenSubtitles via FrequencyWords (CC BY-SA 4.0), d\'AOSP LatinIME (Apache-2.0) et de Swwiki (CC BY-SA 3.0) ; le contexte des mots en anglais, allemand, français, italien, portugais et suédois provient de Leipzig Corpora Collection (CC BY 4.0) et de Tatoeba (CC BY 2.0 FR). L\'attribution complète figure dans le fichier NOTICE du code source.</string>
     <string name="licenses_title">Licences open source</string>
-    <string name="licenses_intro">CleverKeys est un logiciel libre sous GNU General Public License v3.0. Il inclut les composants et données tiers listés ci-dessous ; le texte intégral de chaque licence qu\'ils utilisent suit les mentions.</string>
+    <string name="licenses_intro">Ortix Tastiera est un logiciel libre sous GNU General Public License v3.0. Il inclut les composants et données tiers listés ci-dessous ; le texte intégral de chaque licence qu\'ils utilisent suit les mentions.</string>
     <string name="licenses_notices_header">Mentions</string>
     <string name="licenses_texts_header">Textes des licences</string>
     <string name="licenses_text_missing">Ce texte est absent du paquet de l\'application.</string>
@@ -1188,7 +1186,7 @@
     <string name="calibration_touch_here">👆 Touchez ici</string>
     <string name="calibration_min_readout">Min : %1$d %%</string>
     <string name="calibration_max_readout">Max : %1$d %%</string>
-    <string name="launcher_logo_desc">Logo CleverKeys</string>
+    <string name="launcher_logo_desc">Logo Ortix Tastiera</string>
     <string name="launcher_tagline">Confidentialité, puissance et contrôle — avec un cerveau.</string>
     <string name="launcher_step_enable">Activer le clavier</string>
     <string name="launcher_step_select">Sélectionner le clavier</string>
@@ -1401,11 +1399,11 @@
     <string name="clipboard_entry_duration_desc_default">Durée de conservation des entrées avant suppression automatique (-1 = jamais)</string>
     <string name="clipboard_entry_duration_never">N\'expire jamais</string>
     <string name="clipboard_private_copy_header">🔒 Copie privée</string>
-    <string name="clipboard_private_copy_in_app_note">Dans l\'application : l\'action d\'édition « Copie privée » peut être associée à un glissé court ou à une touche supplémentaire (Personnalisation des glissés courts). Elle enregistre la sélection actuelle dans le presse-papiers privé de CleverKeys sans toucher au presse-papiers système. Les entrées privées affichent un badge 🔒 ; leur export vers le presse-papiers système demande toujours une confirmation, et les sauvegardes non chiffrées les excluent (les sauvegardes chiffrées les incluent).</string>
+    <string name="clipboard_private_copy_in_app_note">Dans l\'application : l\'action d\'édition « Copie privée » peut être associée à un glissé court ou à une touche supplémentaire (Personnalisation des glissés courts). Elle enregistre la sélection actuelle dans le presse-papiers privé de Ortix Tastiera sans toucher au presse-papiers système. Les entrées privées affichent un badge 🔒 ; leur export vers le presse-papiers système demande toujours une confirmation, et les sauvegardes non chiffrées les excluent (les sauvegardes chiffrées les incluent).</string>
     <string name="clipboard_url_handling_header">Gestion des URL</string>
     <string name="clipboard_custom_rules_browse">Sélectionner custom.substitutions.json</string>
     <string name="clipboard_custom_rules_replace">Remplacer les règles personnalisées</string>
-    <string name="clipboard_url_handling_note">Remarque : le nettoyage a lieu lorsque CleverKeys enregistre un extrait dans son historique, de sorte que les collages depuis le panneau de CleverKeys sont toujours nettoyés. Avec « Nettoyer aussi le presse-papiers système » activé, le presse-papiers système d\'Android est également remplacé par l\'URL nettoyée, de sorte que les collages dans d\'autres applis sont aussi nettoyés (au mieux — uniquement tant que le clavier a accès au presse-papiers). Si l\'option est désactivée, les autres applis voient toujours l\'URL d\'origine.</string>
+    <string name="clipboard_url_handling_note">Remarque : le nettoyage a lieu lorsque Ortix Tastiera enregistre un extrait dans son historique, de sorte que les collages depuis le panneau de Ortix Tastiera sont toujours nettoyés. Avec « Nettoyer aussi le presse-papiers système » activé, le presse-papiers système d\'Android est également remplacé par l\'URL nettoyée, de sorte que les collages dans d\'autres applis sont aussi nettoyés (au mieux — uniquement tant que le clavier a accès au presse-papiers). Si l\'option est désactivée, les autres applis voient toujours l\'URL d\'origine.</string>
     <string name="input_context_source_both">Intégrées + apprises</string>
     <string name="input_context_source_learned_only">Apprises uniquement</string>
     <string name="input_context_source_static_only">Intégrées uniquement</string>
@@ -1507,7 +1505,7 @@
     <string name="backup_section_label_learned_data">données linguistiques apprises</string>
     <string name="backup_result_oversized_excluded">• Entrées du presse-papiers trop volumineuses pour être lues, absentes de cette sauvegarde : %1$d</string>
     <string name="backup_result_source_oversized">• Entrées du presse-papiers que cette sauvegarde a omises car trop volumineuses pour être lues : %1$d</string>
-    <string name="backup_headless_private_target_refused">Refusé : cet emplacement se trouve dans le stockage privé de CleverKeys. Utilisez un dossier partagé comme /sdcard/Download.</string>
+    <string name="backup_headless_private_target_refused">Refusé : cet emplacement se trouve dans le stockage privé de Ortix Tastiera. Utilisez un dossier partagé comme /sdcard/Download.</string>
     <string name="backup_result_full_clipboard_imported">• Presse-papiers importé : %1$d</string>
     <string name="backup_result_full_clipboard_skipped">• Presse-papiers ignoré : %1$d (doublons)</string>
     <string name="backup_result_media_restored">• Fichiers multimédias restaurés : %1$d</string>
@@ -1527,7 +1525,7 @@
     <string name="clipboard_backup_import_completed">Import du presse-papiers terminé.</string>
     <string name="clipboard_backup_import_merge_note">Les imports sont fusionnés avec l\'historique existant sans l\'écraser.</string>
     <string name="clipboard_backup_import_failed_title">Échec de l\'import du presse-papiers</string>
-    <string name="clipboard_backup_import_failed">Échec de l\'import de l\'historique du presse-papiers :\n\n%1$s\n\nVérifiez que le fichier est une sauvegarde de presse-papiers CleverKeys valide.</string>
+    <string name="clipboard_backup_import_failed">Échec de l\'import de l\'historique du presse-papiers :\n\n%1$s\n\nVérifiez que le fichier est une sauvegarde de presse-papiers Ortix Tastiera valide.</string>
     <string name="clipboard_backup_zip_export_success_title">Export complet du presse-papiers réussi</string>
     <string name="clipboard_backup_zip_saved">Sauvegarde du presse-papiers avec médias enregistrée.</string>
     <string name="clipboard_backup_zip_restore_hint">Restaurez via « Importer ZIP » pour récupérer toutes les entrées, y compris les images, vidéos et autres médias.</string>
@@ -1537,7 +1535,7 @@
     <string name="clipboard_backup_zip_import_completed">Import complet du presse-papiers terminé.</string>
     <string name="clipboard_backup_zip_media_restored_note">Tous les fichiers multimédias et miniatures ont été restaurés.</string>
     <string name="clipboard_backup_zip_import_failed_title">Échec de l\'import ZIP du presse-papiers</string>
-    <string name="clipboard_backup_zip_import_failed">Échec de l\'import du ZIP du presse-papiers :\n\n%1$s\n\nVérifiez que le fichier est une sauvegarde ZIP de presse-papiers CleverKeys valide.</string>
+    <string name="clipboard_backup_zip_import_failed">Échec de l\'import du ZIP du presse-papiers :\n\n%1$s\n\nVérifiez que le fichier est une sauvegarde ZIP de presse-papiers Ortix Tastiera valide.</string>
     <string name="dictionary_backup_export_success_title">Export du dictionnaire réussi</string>
     <string name="dictionary_backup_export_disabled_words">Mots désactivés : %1$d</string>
     <string name="dictionary_backup_export_failed_title">Échec de l\'export du dictionnaire</string>
@@ -1553,9 +1551,9 @@
     <string name="gif_replace_dialog_body">« %1$s » est déjà installé. Le remplacer par le fichier sélectionné ? (Réimporter un pack reconstruit met à jour ses GIF.)</string>
     <string name="gif_replace_dialog_confirm">Remplacer</string>
     <string name="pack_share_confirm_title">Importer ce pack ?</string>
-    <string name="pack_share_confirm_body_language">Une autre application a envoyé un paquet de langue à CleverKeys : %1$s. Ne l\'importez que si vous faites confiance à sa source.</string>
-    <string name="pack_share_confirm_body_voice">Une autre application a envoyé un pack vocal à CleverKeys : %1$s. Ne l\'importez que si vous faites confiance à sa source.</string>
-    <string name="pack_share_confirm_body_gif">Une autre application a envoyé un pack de GIF à CleverKeys : %1$s. Ne l\'importez que si vous faites confiance à sa source.</string>
+    <string name="pack_share_confirm_body_language">Une autre application a envoyé un paquet de langue à Ortix Tastiera : %1$s. Ne l\'importez que si vous faites confiance à sa source.</string>
+    <string name="pack_share_confirm_body_voice">Une autre application a envoyé un pack vocal à Ortix Tastiera : %1$s. Ne l\'importez que si vous faites confiance à sa source.</string>
+    <string name="pack_share_confirm_body_gif">Une autre application a envoyé un pack de GIF à Ortix Tastiera : %1$s. Ne l\'importez que si vous faites confiance à sa source.</string>
     <string name="pack_share_confirm_replaces">Il remplace le pack installé %1$s.</string>
     <string name="pack_share_confirm_import">Importer</string>
     <string name="gif_toast_pack_removed">Pack GIF retiré</string>
@@ -1714,7 +1712,7 @@
     </plurals>
 
     <!-- 2026-09-29 hardcoded-UI sweep (activities): launcher, dictionary, layouts, short swipes, themes, playground, manifest labels (reviewer=model) -->
-    <string name="launcher_step_enable_desc">Activez CleverKeys dans les paramètres système</string>
+    <string name="launcher_step_enable_desc">Activez Ortix Tastiera dans les paramètres système</string>
     <string name="launcher_step_select_desc">Changez votre mode de saisie par défaut</string>
     <string name="launcher_step_calibrate_desc">Configurez jusqu\'à 8 actions de sous-touche par touche</string>
     <string name="dict_tab_active">Actifs</string>
@@ -1789,9 +1787,9 @@
     <string name="calibration_legend_short_range">Min - Max</string>
     <string name="calibration_legend_long_range">&gt; Max</string>
     <string name="calibration_percent_value">%1$d %%</string>
-    <string name="theme_builtin_cleverkeysdark_name">CleverKeys Sombre</string>
+    <string name="theme_builtin_cleverkeysdark_name">Ortix Tastiera Sombre</string>
     <string name="theme_builtin_cleverkeysdark_desc">Violet profond avec accents argentés</string>
-    <string name="theme_builtin_cleverkeyslight_name">CleverKeys Clair</string>
+    <string name="theme_builtin_cleverkeyslight_name">Ortix Tastiera Clair</string>
     <string name="theme_builtin_cleverkeyslight_desc">Touches argentées avec accents violets</string>
     <string name="theme_builtin_dark_name">Sombre</string>
     <string name="theme_builtin_dark_desc">Thème sombre classique avec accents bleus</string>
@@ -1828,7 +1826,7 @@
     <string name="theme_section_looks">Apparences familières</string>
     <string name="theme_looks_desc">Couleurs et formes de touches de claviers de téléphone connus ; clair ou sombre selon le système. Sans lien avec Apple, Google, Microsoft ou Samsung.</string>
     <string name="theme_section_scenes">Scènes</string>
-    <string name="theme_scenes_desc">Les touches CleverKeys sur une scène peinte visible à travers elles. Elle bouge doucement ; Apparence → Scènes animées désactive le mouvement.</string>
+    <string name="theme_scenes_desc">Les touches Ortix Tastiera sur une scène peinte visible à travers elles. Elle bouge doucement ; Apparence → Scènes animées désactive le mouvement.</string>
     <string name="theme_look_aurora_desc">Rideaux d’aurore et étoiles scintillantes derrière des touches dessinées par leur seul contour</string>
     <string name="theme_look_meadow_name">Prairie</string>
     <string name="theme_look_meadow_desc">Une prairie ensoleillée à l’heure dorée : herbe ondulante, fleurs sauvages et pollen en suspension</string>
@@ -1851,7 +1849,7 @@
     <string name="theme_toast_applying">Application du thème : %1$s</string>
     <string name="theme_default_custom_name">Mon thème</string>
     <string name="theme_save_failed">Impossible d\'enregistrer le thème. Vos modifications restent ouvertes.</string>
-    <string name="theme_limit_reached">Vous avez atteint le nombre maximal de thèmes personnalisés que CleverKeys conserve. Supprimez-en un pour enregistrer un nouveau thème.</string>
+    <string name="theme_limit_reached">Vous avez atteint le nombre maximal de thèmes personnalisés que Ortix Tastiera conserve. Supprimez-en un pour enregistrer un nouveau thème.</string>
     <string name="swipe_debug_session_intro">=== Session du bac à sable de glissé démarrée ===\nFaites un glissé dans le champ de texte ci-dessus. Chaque glissé affiche son classement de candidats\net est enregistré (points + géométrie des touches + classement + mot validé).</string>
     <string name="swipe_debug_log_cleared_banner">Journaux effacés. En attente d\'un glissé...</string>
     <string name="swipe_debug_toast_logs_cleared">Journaux effacés</string>
@@ -1866,7 +1864,7 @@
     <string name="swipe_debug_clear_traces_playground">Bac à sable uniquement</string>
     <string name="swipe_debug_clear_traces_all">Toutes les données de glissé</string>
     <string name="swipe_debug_clear_traces_message">Supprimer les tracés de glissé enregistrés sur cet appareil ?\n\n« %1$s » supprime les tracés enregistrés sur cet écran ; « %2$s » supprime aussi les tracés de la collecte ML globale.</string>
-    <string name="manifest_ime_service_label">Clavier CleverKeys</string>
+    <string name="manifest_ime_service_label">Clavier Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Sauvegarder &amp; Restaurer</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">%1$d tracé effacé</item>
@@ -1901,9 +1899,9 @@
     <string name="short_swipe_intent_no_app">Aucune appli trouvée pour : %1$s</string>
     <string name="short_swipe_intent_app_not_found">Appli introuvable pour l\'Intent</string>
     <string name="short_swipe_intent_permission_denied">Autorisation refusée pour l\'Intent</string>
-    <string name="short_swipe_intent_termux_refused">Refusé par Termux : CleverKeys n\'a pas l\'autorisation RUN_COMMAND de Termux</string>
+    <string name="short_swipe_intent_termux_refused">Refusé par Termux : Ortix Tastiera n\'a pas l\'autorisation RUN_COMMAND de Termux</string>
     <string name="short_swipe_intent_missing_target">L\'Intent doit avoir une action ou un nom de package</string>
-    <string name="short_swipe_intent_own_app">Un Intent ne peut pas ouvrir CleverKeys ni ses actions internes. Attribuez plutôt la commande correspondante.</string>
+    <string name="short_swipe_intent_own_app">Un Intent ne peut pas ouvrir Ortix Tastiera ni ses actions internes. Attribuez plutôt la commande correspondante.</string>
     <string name="short_swipe_intent_uri_no_scheme">URI non valide (schéma manquant) : %1$s</string>
     <string name="short_swipe_pinned_read_failed">Impossible de lire l\'élément épinglé</string>
     <string name="intent_preset_open_browser">Ouvrir le navigateur</string>
@@ -2086,11 +2084,11 @@
     </plurals>
     <!-- 2026-09-30 i18n: typed import/export/backup failure reasons and settings-import skip kinds (reviewer=model) -->
     <string name="io_error_file_not_found">Le fichier est introuvable ou n\'a pas pu être ouvert.</string>
-    <string name="io_error_permission_denied">CleverKeys n\'est pas autorisé à accéder à ce fichier.</string>
+    <string name="io_error_permission_denied">Ortix Tastiera n\'est pas autorisé à accéder à ce fichier.</string>
     <string name="io_error_invalid_format">Le fichier n\'est pas au format attendu ou il est endommagé.</string>
-    <string name="io_error_newer_version">Le fichier a été créé par une version plus récente de CleverKeys. Mettez l\'application à jour et réessayez.</string>
+    <string name="io_error_newer_version">Le fichier a été créé par une version plus récente de Ortix Tastiera. Mettez l\'application à jour et réessayez.</string>
     <string name="io_error_out_of_space">Espace de stockage insuffisant.</string>
-    <string name="io_error_too_large">Le fichier est plus volumineux que ce que CleverKeys peut importer en toute sécurité.</string>
+    <string name="io_error_too_large">Le fichier est plus volumineux que ce que Ortix Tastiera peut importer en toute sécurité.</string>
     <string name="io_error_wrong_password_or_corrupt">Mot de passe de sauvegarde incorrect, ou le fichier est endommagé ou a été modifié.</string>
     <string name="io_error_no_backup_password">Cette sauvegarde est chiffrée et aucun mot de passe de sauvegarde n\'est disponible.</string>
     <string name="io_error_backup_password_unreadable">Le mot de passe de sauvegarde enregistré ne peut plus être lu sur cet appareil. Définissez-le à nouveau dans Paramètres → Sauvegarder &amp; Restaurer.</string>
@@ -2137,7 +2135,7 @@
     <string name="cmd_copy">Copier</string>
     <string name="cmd_copy_desc">Copier le texte sélectionné dans le presse-papiers</string>
     <string name="cmd_copy_private">Copie privée</string>
-    <string name="cmd_copy_private_desc">Copier la sélection dans CleverKeys uniquement, jamais dans le presse-papiers système</string>
+    <string name="cmd_copy_private_desc">Copier la sélection dans Ortix Tastiera uniquement, jamais dans le presse-papiers système</string>
     <string name="cmd_paste">Coller</string>
     <string name="cmd_paste_desc">Coller depuis le presse-papiers</string>
     <string name="cmd_cut">Couper</string>
@@ -2815,7 +2813,7 @@
     <string name="key_descr_voice_input">Saisie vocale</string>
     <string name="voice_status_loading">Chargement du modèle vocal…</string>
     <string name="voice_status_listening">Écoute…</string>
-    <string name="voice_chooser_builtin">Saisie vocale CleverKeys (hors ligne)</string>
+    <string name="voice_chooser_builtin">Saisie vocale Ortix Tastiera (hors ligne)</string>
     <string name="bar_quote_open">«\u00A0</string>
     <string name="bar_quote_close">\u00A0»</string>
     <string name="voice_stop_descr">Arrêter la saisie vocale et garder le texte</string>
@@ -2827,7 +2825,7 @@
     <string name="voice_msg_need_pack">Aucun pack vocal installé. Importez-en un dans Paramètres → Saisie vocale.</string>
     <string name="voice_msg_tap_again">Appuyez à nouveau sur la touche pour ouvrir les paramètres.</string>
     <string name="voice_msg_permission">La saisie vocale a besoin d\'accéder au micro.</string>
-    <string name="voice_msg_blocked">L\'accès au micro est bloqué. Autorisez-le pour CleverKeys dans les paramètres système.</string>
+    <string name="voice_msg_blocked">L\'accès au micro est bloqué. Autorisez-le pour Ortix Tastiera dans les paramètres système.</string>
     <string name="voice_msg_password">La saisie vocale n\'est pas disponible dans les champs de mot de passe.</string>
     <string name="voice_msg_mic_unavailable">Le micro n\'est pas disponible pour le moment.</string>
     <string name="voice_msg_engine_error">Saisie vocale arrêtée : le modèle vocal a échoué.</string>
@@ -2852,16 +2850,16 @@
     <string name="voice_pack_remove_title">Supprimer %1$s ?</string>
     <string name="voice_pack_remove_body">Les fichiers du pack seront supprimés de cet appareil. La saisie vocale nécessite un pack vocal. Celui-ci pourra être importé de nouveau plus tard.</string>
     <string name="voice_pack_busy">Une autre importation ou suppression de pack vocal est encore en cours. Réessayez quand elle sera terminée.</string>
-    <string name="voice_pack_unsupported">%1$s nécessite une version plus récente de CleverKeys et ne peut pas être utilisé.</string>
-    <string name="voice_permission_blocked_desc">L\'accès au micro est bloqué pour CleverKeys. Autorisez-le dans les paramètres système pour utiliser la saisie vocale.</string>
+    <string name="voice_pack_unsupported">%1$s nécessite une version plus récente de Ortix Tastiera et ne peut pas être utilisé.</string>
+    <string name="voice_permission_blocked_desc">L\'accès au micro est bloqué pour Ortix Tastiera. Autorisez-le dans les paramètres système pour utiliser la saisie vocale.</string>
     <string name="voice_open_app_settings">Ouvrir les paramètres de l\'application</string>
     <string name="voice_permission_blocked_title">L\'accès au micro est bloqué</string>
-    <string name="voice_permission_blocked_steps">Android n\'affiche plus la demande d\'accès au micro pour CleverKeys. Dans Infos sur l\'appli, ouvrez Autorisations → Micro et choisissez Autoriser. La saisie vocale s\'activera à votre retour.</string>
+    <string name="voice_permission_blocked_steps">Android n\'affiche plus la demande d\'accès au micro pour Ortix Tastiera. Dans Infos sur l\'appli, ouvrez Autorisations → Micro et choisissez Autoriser. La saisie vocale s\'activera à votre retour.</string>
     <string name="voice_pack_error_not_voice_pack">Ce fichier n\'est pas un pack vocal.</string>
     <string name="voice_pack_error_invalid_manifest">Le manifeste du pack vocal est endommagé ou non valide.</string>
     <string name="voice_pack_error_invalid_id">Le pack vocal déclare un identifiant non valide : %1$s</string>
     <string name="voice_pack_error_sample_rate">Le pack vocal enregistre à %1$d Hz ; seul 16000 Hz est pris en charge.</string>
-    <string name="voice_pack_error_needs_newer_app">Ce pack vocal nécessite une version plus récente de CleverKeys.</string>
+    <string name="voice_pack_error_needs_newer_app">Ce pack vocal nécessite une version plus récente de Ortix Tastiera.</string>
     <string name="voice_pack_error_too_many_entries">Le pack vocal contient plus de %1$d fichiers.</string>
     <string name="settings_support_title">Soutenir CleverKeys</string>
     <string name="settings_support_body">CleverKeys est gratuit, open source, sans publicité et respectueux de la vie privée. Aidez à financer son développement.</string>

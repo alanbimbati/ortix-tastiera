@@ -156,11 +156,16 @@ dispositivi hanno scritto qui e quando. Se il segno non c'è, spiega passo passo
 
 ## Quando si sincronizza
 
-Fuori dalla digitazione, in un filo a bassa priorità: quando la tastiera si chiude, all'apertura dell'app e con il tasto
-«Sincronizza ora». Mai prima dello sblocco. Se la tastiera si riapre a metà, le modifiche in arrivo aspettano.
+Fuori dalla digitazione, in un filo a bassa priorità: tre secondi dopo che la tastiera si è chiusa, all'apertura della pagina
+di sincronizzazione e con il tasto «Sincronizza ora». Se qui non è cambiato nulla, le chiusure della tastiera fanno al massimo un giro ogni cinque minuti. Mai prima dello sblocco. Se la tastiera si riapre a metà, le modifiche in arrivo aspettano.
 Conseguenza: su un telefono fermo le novità arrivano al primo uso successivo, non subito.
 
 ## Aspetto e valori iniziali
+
+Le sezioni avanzate delle impostazioni (gesti, scia, GIF, voce, motore) stanno dietro il tasto «Mostra tutte le funzioni»;
+la ricerca le trova comunque. Italiano e inglese sono attivi insieme.
+
+Le emoji usano il font del telefono: il componente che all'avvio poteva chiederne uno a Google Play Services è spento.
 
 Tema con chiaro e scuro automatici, angoli dei tasti senza sigle, scia semplice. I gesti sugli angoli funzionano ancora, e
 le scritte si riaccendono dalle impostazioni. Apprendimento spento all'inizio, come nell'originale.

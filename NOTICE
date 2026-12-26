@@ -2,6 +2,15 @@ CleverKeys
 Copyright (C) tribixbite and contributors
 Licensed under the GNU General Public License v3.0 (see LICENSE).
 
+Ortix Tastiera is a modified version of CleverKeys 2.0.0-to-be (upstream commit e67523cd7,
+https://github.com/tribixbite/CleverKeys), changed in December 2026: name, icon,
+Italian defaults and layout, shared-folder settings sync, incognito mode, simplified
+settings. It is not made or endorsed by the CleverKeys authors.
+Changes Copyright (C) 2026 Alan Bimbati, under the same GNU GPL v3.0.
+CleverKeys is itself derived from Unexpected Keyboard (Copyright (C) Jules Aguillon
+and contributors, GPL-3.0, https://github.com/Julow/Unexpected-Keyboard). The key
+symbol font (assets/special_font.ttf, built from src/main/special_font/) comes from it.
+
 This product includes third-party data and components:
 
 ================================================================================

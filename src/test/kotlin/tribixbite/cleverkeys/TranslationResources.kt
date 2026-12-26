@@ -31,13 +31,13 @@ internal object TranslationResources {
      * flattened text would mix quantity items. Text is returned as stored (Android escapes
      * such as `\'` intact); callers that measure or match text use [unescape].
      */
-    fun strings(dir: File): Map<String, String> = cache.getOrPut(dir.path) {
+    fun strings(dir: File, file: String = "strings.xml"): Map<String, String> = cache.getOrPut("$dir/$file") {
         val factory = DocumentBuilderFactory.newInstance().apply {
             isNamespaceAware = false
             isValidating = false
             setFeature("http://apache.org/xml/features/nonvalidating/load-external-dtd", false)
         }
-        val doc = factory.newDocumentBuilder().parse(File(dir, "strings.xml"))
+        val doc = factory.newDocumentBuilder().parse(File(dir, file))
         val out = LinkedHashMap<String, String>()
         val children = doc.documentElement.childNodes
         for (i in 0 until children.length) {

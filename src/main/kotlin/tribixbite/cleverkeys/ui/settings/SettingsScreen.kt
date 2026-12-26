@@ -56,7 +56,9 @@ import tribixbite.cleverkeys.ui.settings.sections.VoiceInputSection
 import tribixbite.cleverkeys.ui.settings.sections.AppearanceSection
 import tribixbite.cleverkeys.ui.settings.sections.AutoCorrectionSection
 import tribixbite.cleverkeys.ui.settings.sections.BackupRestoreSection
+import tribixbite.cleverkeys.ui.settings.sections.CartellaCondivisaCard
 import tribixbite.cleverkeys.ui.settings.sections.ClipboardSection
+import tribixbite.cleverkeys.ui.settings.sections.FunzioniAvanzate
 import tribixbite.cleverkeys.ui.settings.sections.GestureTuningSection
 import tribixbite.cleverkeys.ui.settings.sections.GifPanelSection
 import tribixbite.cleverkeys.ui.settings.sections.HelpSection
@@ -244,50 +246,32 @@ internal fun SettingsActivity.SettingsScreen() {
             // Test Keyboard Section (#1134: test input without leaving settings)
             TestKeyboardSection()
 
+            // Ortix: la cartella condivisa, in cima
+            CartellaCondivisaCard()
+
             // Activities Section (Special Feature Managers) - at top for quick access
             ActivitiesSection()
 
-            // Swipe Typing Section (Collapsible, default expanded)
+            MultiLanguageSection()
             SwipeTypingSection()
-
-            // Appearance Section (Collapsible) - height/visual settings
             AppearanceSection()
-
-            // Swipe Trail Section (Collapsible)
-            SwipeTrailSection()
-
-            // Input Behavior Section (Collapsible)
             InputBehaviorSection()
-
-            // Auto-Correction Section (consolidated from Input + Swipe Corrections)
             AutoCorrectionSection()
-
-            // Gesture Tuning Section (Collapsible)
-            GestureTuningSection()
-
-            // Accessibility Section (Collapsible)
+            ClipboardSection()
+            PrivacySection()
             AccessibilitySection()
 
-            // Clipboard Section (Collapsible)
-            ClipboardSection()
+            // Ortix: il resto c'è tutto, ma non affolla. La ricerca lo apre da sola (expandAndScrollTo).
+            FunzioniAvanzate()
+            if (tutteLeFunzioni) {
+                GestureTuningSection()
+                SwipeTrailSection()
+                GifPanelSection()
+                VoiceInputSection()
+                AdvancedSection()
+            }
 
-            // GIF Panel Section (Collapsible) — opt-in, off by default
-            GifPanelSection()
-
-            // Voice Input Section (Collapsible) — opt-in, off by default (docs/specs/voice-input.md)
-            VoiceInputSection()
-
-            // Backup & Restore Section (Collapsible)
             BackupRestoreSection()
-
-            // Multi-Language Section (Collapsible)
-            MultiLanguageSection()
-
-            // Privacy Section (Collapsible)
-            PrivacySection()
-
-            // Advanced Section (Collapsible)
-            AdvancedSection()
 
             // Version and Actions Section (Collapsible)
             VersionActionsSection()

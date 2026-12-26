@@ -26,7 +26,7 @@ object Defaults {
     // 2026-11-06: the CleverKeys look (follows light/dark, modern key shapes; KeyboardLooks
     // .cleverkeysLook) replaced "cleverkeysdark". A user who chose a theme keeps it; only an unset
     // `theme` pref takes the new default. The old XML themes stay selectable as before.
-    const val THEME = tribixbite.cleverkeys.theme.KeyboardLooks.CLEVERKEYS
+    const val THEME = tribixbite.cleverkeys.theme.KeyboardLooks.GBOARD
     // 2026-05-15: lowered from 30% to 27% — feels less cramped on most phones
     // and gives the input field more breathing room above.
     const val KEYBOARD_HEIGHT_PORTRAIT = 27
@@ -209,7 +209,7 @@ object Defaults {
 
     // Swipe trail
     const val SWIPE_TRAIL_ENABLED = true
-    const val SWIPE_TRAIL_EFFECT = "sparkle"
+    const val SWIPE_TRAIL_EFFECT = "solid"
     const val SWIPE_TRAIL_COLOR = 0xFFC0C0C0.toInt() // Silver
     const val SWIPE_TRAIL_WIDTH = 8.0f
     const val SWIPE_TRAIL_GLOW_RADIUS = 6.0f
@@ -477,12 +477,12 @@ object Defaults {
     )
 
     // Multi-language
-    const val ENABLE_MULTILANG = false
-    const val PRIMARY_LANGUAGE = "en"
+    const val ENABLE_MULTILANG = true
+    const val PRIMARY_LANGUAGE = "it"
     /** `pref_secondary_language`; [LanguageDisplayNames.NONE] = no secondary language (M10). */
-    const val SECONDARY_LANGUAGE = LanguageDisplayNames.NONE
+    const val SECONDARY_LANGUAGE = "en"
     /** v1.2.0 quick-toggle alternates (`pref_primary_language_alt` / `pref_secondary_language_alt`). */
-    const val PRIMARY_LANGUAGE_ALT = "es"
+    const val PRIMARY_LANGUAGE_ALT = "en"
     const val SECONDARY_LANGUAGE_ALT = LanguageDisplayNames.NONE
     const val AUTO_DETECT_LANGUAGE = true
     const val LANGUAGE_DETECTION_SENSITIVITY = 0.6f

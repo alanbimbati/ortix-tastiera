@@ -1,8 +1,9 @@
-<?xml version='1.0' encoding='utf-8'?>
-<resources xmlns:tools="http://schemas.android.com/tools">
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
   <!-- DO NOT EDIT. This file is generated, run 'gradle genLayoutsList'. -->
   <string-array name="pref_layout_values">
     <item>system</item>
+    <item>latn_qwerty_it</item>
     <item>latn_qwerty_us</item>
     <item>latn_colemak</item>
     <item>latn_dvorak</item>
@@ -35,7 +36,7 @@
     <item>grek_qwerty</item>
     <item>guj_phonetic_in</item>
     <item>hang_dubeolsik_kr</item>
-    <item tools:ignore="Typos">hebr_1_il</item>
+    <item>hebr_1_il</item>
     <item>hebr_2_il</item>
     <item>kann_kannada</item>
     <item>latn_azerty_be</item>
@@ -95,6 +96,7 @@
   </string-array>
   <string-array name="pref_layout_entries">
     <item>@string/pref_layout_e_system</item>
+    <item>QWERTY (Italiano)</item>
     <item>QWERTY (US)</item>
     <item>Colemak</item>
     <item>Dvorak</item>
@@ -187,6 +189,7 @@
   </string-array>
   <integer-array name="layout_ids">
     <item>-1</item>
+    <item>@raw/latn_qwerty_it</item>
     <item>@raw/latn_qwerty_us</item>
     <item>@raw/latn_colemak</item>
     <item>@raw/latn_dvorak</item>

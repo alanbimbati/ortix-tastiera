@@ -523,7 +523,7 @@ open class BackupRestoreManager(
                 put(MediaStore.Downloads.MIME_TYPE, "application/json")
                 // Place in CleverKeys subfolder within Downloads
                 put(MediaStore.Downloads.RELATIVE_PATH,
-                    "${Environment.DIRECTORY_DOWNLOADS}/CleverKeys")
+                    "${Environment.DIRECTORY_DOWNLOADS}/OrtixTastiera")
             }
             val contentUri = context.contentResolver.insert(
                 MediaStore.Downloads.EXTERNAL_CONTENT_URI, values
@@ -539,8 +539,8 @@ open class BackupRestoreManager(
                 }
             }
             if (stream != null) {
-                lastOutputPath = "${Environment.DIRECTORY_DOWNLOADS}/CleverKeys/$fileName"
-                Log.i(TAG, "Writing to Downloads/CleverKeys/$fileName via MediaStore")
+                lastOutputPath = "${Environment.DIRECTORY_DOWNLOADS}/OrtixTastiera/$fileName"
+                Log.i(TAG, "Writing to Downloads/OrtixTastiera/$fileName via MediaStore")
             }
             stream
         } catch (e: Exception) {
@@ -573,8 +573,8 @@ open class BackupRestoreManager(
      *
      * Search order for file:// URIs:
      * 1. Exact path via direct FileInputStream (try without canRead — FUSE may lie)
-     * 2. Downloads/CleverKeys/ via direct FileInputStream
-     * 3. Downloads/CleverKeys/ via MediaStore query (app's own exports)
+     * 2. Downloads/OrtixTastiera/ via direct FileInputStream
+     * 3. Downloads/OrtixTastiera/ via MediaStore query (app's own exports)
      * 4. Force MediaStore scan + retry (handles cp/vim/external edits)
      * 5. Broader MediaStore query by filename only (any Downloads subfolder)
      * 6. App-private external dir (where exports land as last resort)
@@ -596,11 +596,11 @@ open class BackupRestoreManager(
                 Log.d(TAG, "Direct read failed for $path: ${e.message}")
             }
 
-            // Try 2: Downloads/CleverKeys/ direct
+            // Try 2: Downloads/OrtixTastiera/ direct
             val downloadsDir = Environment.getExternalStoragePublicDirectory(
                 Environment.DIRECTORY_DOWNLOADS
             )
-            val downloadsFile = File(downloadsDir, "CleverKeys/$fileName")
+            val downloadsFile = File(downloadsDir, "OrtixTastiera/$fileName")
             if (downloadsFile != file) {
                 try {
                     return FileInputStream(downloadsFile)
@@ -609,14 +609,14 @@ open class BackupRestoreManager(
                 }
             }
 
-            // Try 3: MediaStore query by filename in Downloads/CleverKeys/ (app's own files)
-            readFromDownloadsMediaStore(fileName, "%CleverKeys%")?.let { return it }
+            // Try 3: MediaStore query by filename in Downloads/OrtixTastiera/ (app's own files)
+            readFromDownloadsMediaStore(fileName, "%OrtixTastiera%")?.let { return it }
 
             // Try 4: Force MediaStore scan of the exact path, then retry query
             // This indexes files created/modified by external tools (cp, vim, etc.)
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
                 scanFileIntoMediaStore(path)
-                readFromDownloadsMediaStore(fileName, "%CleverKeys%")?.let { return it }
+                readFromDownloadsMediaStore(fileName, "%OrtixTastiera%")?.let { return it }
             }
 
             // Try 5: Broader MediaStore query — any file with this name in Downloads/
@@ -664,7 +664,7 @@ open class BackupRestoreManager(
      * files owned by this app. Files created/copied by other processes (Termux, etc.)
      * may not be visible even after scanning.
      *
-     * @param pathPattern LIKE pattern for RELATIVE_PATH (e.g., "%CleverKeys%" or "%")
+     * @param pathPattern LIKE pattern for RELATIVE_PATH (e.g., "%OrtixTastiera%" or "%")
      */
     private fun readFromDownloadsMediaStore(fileName: String, pathPattern: String): InputStream? {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) return null

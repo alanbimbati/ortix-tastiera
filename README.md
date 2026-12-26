@@ -1,3 +1,16 @@
+# Ortix Tastiera
+
+Tastiera Android privata con scrittura a scorrimento e impostazioni condivise attraverso una
+cartella (per esempio di Syncthing). Nessun permesso internet, nessun Google Play Services.
+
+Versione modificata di [CleverKeys](https://github.com/tribixbite/CleverKeys) 2.0.0 di tribixbite,
+a sua volta derivata da Unexpected Keyboard di Jules Aguillon. Licenza GPL-3.0 (vedi `LICENSE` e
+`NOTICE`). Il progetto è in `docs/progetto.md`, i risultati in `consegna/RAPPORTO.md`.
+
+Qui sotto resta il testo originale di CleverKeys, che descrive l'app di partenza.
+
+---
+
 <div align="center">
 </br>
 <img src="./res/mipmap-xxxhdpi/ic_launcher.png" width="200" />
