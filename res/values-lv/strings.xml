@@ -1865,7 +1865,7 @@
     <string name="swipe_debug_clear_traces_playground">Tikai Playground</string>
     <string name="swipe_debug_clear_traces_all">Visi vilkumu dati</string>
     <string name="swipe_debug_clear_traces_message">Vai dzēst ierakstītās vilkumu trajektorijas no šīs ierīces?\n\n“%1$s” noņem šajā ekrānā ierakstītās trajektorijas; “%2$s” noņem arī trajektorijas no globālās ML kolekcijas.</string>
-    <string name="manifest_ime_service_label">Ortix Tastiera tastatūra</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Dublēšana un atjaunošana</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="zero">Notīrīts %1$d trajektoriju</item>

@@ -1901,7 +1901,7 @@
     <string name="swipe_debug_clear_traces_playground">Tylko plac testowy</string>
     <string name="swipe_debug_clear_traces_all">Wszystkie dane gestów</string>
     <string name="swipe_debug_clear_traces_message">Usunąć zapisane ślady gestów z tego urządzenia?\n\n„%1$s” usuwa ślady zapisane na tym ekranie; „%2$s” usuwa też ślady z globalnego zbioru ML.</string>
-    <string name="manifest_ime_service_label">Klawiatura Ortix Tastiera</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Kopia zapasowa &amp; przywracanie</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">Wyczyszczono %1$d ślad</item>

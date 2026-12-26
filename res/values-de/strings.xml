@@ -1837,7 +1837,7 @@
     <string name="swipe_debug_clear_traces_playground">Nur Testumgebung</string>
     <string name="swipe_debug_clear_traces_all">Alle Wischdaten</string>
     <string name="swipe_debug_clear_traces_message">Aufgezeichnete Wischspuren von diesem Gerät löschen?\n\n„%1$s“ entfernt die auf diesem Bildschirm aufgezeichneten Wischspuren; „%2$s“ entfernt zusätzlich die Wischspuren aus der globalen ML-Sammlung.</string>
-    <string name="manifest_ime_service_label">Ortix Tastiera-Tastatur</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Sichern &amp; Wiederherstellen</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">%1$d Wischspur gelöscht</item>

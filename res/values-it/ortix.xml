@@ -74,6 +74,7 @@
     <string name="sync_usa_scartato">Usa: %1$s</string>
     <string name="sync_altre_righe">e altre %1$d</string>
     <string name="sync_prima_dopo">%1$s: da %2$s a %3$s</string>
+    <string name="sync_aggiunta">%1$s: aggiunta (%2$s)</string>
     <string name="sync_si">Attivo</string>
     <string name="sync_no">Spento</string>
     <string name="sync_tolta">Tolta</string>
@@ -93,4 +94,5 @@
     <string name="avanzate_mostra">Mostra tutte le funzioni</string>
     <string name="avanzate_nascondi">Mostra solo le principali</string>
     <string name="avanzate_desc">Gesti, scia, voce, GIF, regolazioni fini</string>
+    <string name="sync_tema">Tema</string>
 </resources>

@@ -1808,7 +1808,7 @@
     <string name="swipe_debug_clear_traces_playground">Chỉ Sân thử</string>
     <string name="swipe_debug_clear_traces_all">Mọi dữ liệu vuốt</string>
     <string name="swipe_debug_clear_traces_message">Xóa các vệt vuốt đã ghi khỏi thiết bị này?\n\n“%1$s” xóa các vệt được ghi trên màn hình này; “%2$s” còn xóa cả các vệt trong bộ sưu tập ML chung.</string>
-    <string name="manifest_ime_service_label">Bàn phím Ortix Tastiera</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Sao lưu &amp; Khôi phục</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="other">Đã xóa %1$d vệt vuốt</item>

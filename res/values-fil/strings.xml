@@ -1829,7 +1829,7 @@
     <string name="swipe_debug_clear_traces_playground">Playground lang</string>
     <string name="swipe_debug_clear_traces_all">Lahat ng swipe data</string>
     <string name="swipe_debug_clear_traces_message">I-delete ang mga na-record na swipe trace mula sa device na ito?\n\nInaalis ng “%1$s” ang mga trace na na-record sa screen na ito; inaalis din ng “%2$s” ang mga trace mula sa global na ML collection.</string>
-    <string name="manifest_ime_service_label">Ortix Tastiera Keyboard</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Backup at Restore</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">Na-clear ang %1$d trace</item>

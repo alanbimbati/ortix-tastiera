@@ -399,7 +399,7 @@
     <string name="settings_version_long_click_label">copiare le informazioni sulla versione</string>
 
     <!-- Schede attività -->
-    <string name="activities_section_title">📱 Attività</string>
+    <string name="activities_section_title">📱 Dizionario, temi, tasti</string>
     <string name="activities_dictionary_title">Gestione dizionario</string>
     <string name="activities_dictionary_desc">Parole personalizzate, parole disabilitate &amp; vocabolario</string>
     <string name="activities_theme_title">Gestione temi</string>
@@ -938,7 +938,7 @@
     <string name="gif_remove_all_body">Questo eliminerà tutti i pacchetti GIF importati, le miniature e il database. L\'operazione non può essere annullata.</string>
     <string name="gif_remove_all_confirm">Rimuovi tutto</string>
     <string name="gif_remove_pack_body">Questo eliminerà tutte le GIF di questo pacchetto e libererà spazio di archiviazione.</string>
-    <string name="privacy_section_intro">Ortix Tastiera è completamente offline: nessun dato lascia mai il tuo dispositivo. Queste impostazioni facoltative conservano i dati in locale per consentirti di consultarli, esportarli o eliminarli; i dati di scorrimento esportati possono servire ad addestrare modelli altrove.</string>
+    <string name="privacy_section_intro">Ortix Tastiera non ha accesso a internet. Le impostazioni escono da questo telefono solo se scegli una cartella condivisa. Queste impostazioni facoltative conservano i dati in locale per consentirti di consultarli, esportarli o eliminarli; i dati di scorrimento esportati possono servire ad addestrare modelli altrove.</string>
     <string name="privacy_on_device_learning_header">Apprendimento sul dispositivo</string>
     <string name="privacy_forget_learned_title">Dimenticare anche i dati appresi?</string>
     <string name="privacy_forget_learned_body">L\'apprendimento è ora disattivato — non verrà registrato nulla di nuovo. Vuoi eliminare anche tutto ciò che è già stato appreso (pattern di frasi, utilizzo delle parole, cronologia di selezione dei suggerimenti e correzioni dello scorrimento)? L\'operazione non può essere annullata.</string>
@@ -1894,7 +1894,7 @@
     <string name="swipe_debug_clear_traces_playground">Solo area di prova</string>
     <string name="swipe_debug_clear_traces_all">Tutti i dati di scorrimento</string>
     <string name="swipe_debug_clear_traces_message">Eliminare le tracce di scorrimento registrate da questo dispositivo?\n\n\"%1$s\" rimuove le tracce registrate in questa schermata; \"%2$s\" rimuove anche le tracce dalla raccolta ML globale.</string>
-    <string name="manifest_ime_service_label">Tastiera Ortix Tastiera</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Backup e ripristino</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">Cancellata %1$d traccia</item>

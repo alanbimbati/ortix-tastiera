@@ -1896,7 +1896,7 @@
     <string name="swipe_debug_clear_traces_playground">Только Playground</string>
     <string name="swipe_debug_clear_traces_all">Все данные свайпов</string>
     <string name="swipe_debug_clear_traces_message">Удалить записанные траектории свайпов с этого устройства?\n\n«%1$s» удаляет траектории, записанные на этом экране; «%2$s» также удаляет траектории из общей коллекции для ML.</string>
-    <string name="manifest_ime_service_label">Клавиатура Ortix Tastiera</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Резервное копирование и восстановление</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">Удалена %1$d траектория</item>

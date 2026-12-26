@@ -1817,7 +1817,7 @@
     <string name="swipe_debug_clear_traces_playground">Alleen testomgeving</string>
     <string name="swipe_debug_clear_traces_all">Alle veeggegevens</string>
     <string name="swipe_debug_clear_traces_message">Vastgelegde veegsporen van dit apparaat verwijderen?\n\n\'%1$s\' verwijdert sporen die op dit scherm zijn vastgelegd; \'%2$s\' verwijdert ook sporen uit de globale ML-verzameling.</string>
-    <string name="manifest_ime_service_label">Ortix Tastiera-toetsenbord</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Back-up &amp; herstel</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">%1$d veegspoor gewist</item>

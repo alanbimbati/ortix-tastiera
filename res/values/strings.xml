@@ -539,7 +539,7 @@
     <string name="settings_version_long_click_label">copy version info</string>
 
     <!-- ActivitiesSection cards -->
-    <string name="activities_section_title">📱 Activities</string>
+    <string name="activities_section_title">📱 Dictionary, themes, keys</string>
     <string name="activities_dictionary_title">Dictionary Manager</string>
     <string name="activities_dictionary_desc">Custom words, disabled words &amp; vocabulary</string>
     <string name="activities_theme_title">Theme Manager</string>
@@ -1241,7 +1241,7 @@
     <string name="gif_remove_pack_body">This will delete all GIFs from this pack and reclaim storage space.</string>
 
     <!-- PrivacySection.kt — privacy/telemetry-free data controls -->
-    <string name="privacy_section_intro">Ortix Tastiera is fully offline — no data ever leaves your device. These optional settings keep data locally so you can review, export or delete it; exported swipe data can be used to train models elsewhere.</string>
+    <string name="privacy_section_intro">Ortix Tastiera has no internet access. Settings leave this phone only if you choose a shared folder. These optional settings keep data locally so you can review, export or delete it; exported swipe data can be used to train models elsewhere.</string>
     <string name="privacy_on_device_learning_header">On-Device Learning</string>
     <string name="privacy_forget_learned_title">Also forget learned data?</string>
     <string name="privacy_forget_learned_body">Learning is now off — nothing new will be recorded. Do you also want to delete everything already learned (phrase patterns, word usage, suggestion-selection history and swipe corrections)? This cannot be undone.</string>
@@ -2279,7 +2279,7 @@
     <string name="swipe_debug_clear_traces_playground">Playground only</string>
     <string name="swipe_debug_clear_traces_all">All swipe data</string>
     <string name="swipe_debug_clear_traces_message">Delete recorded swipe traces from this device?\n\n“%1$s” removes traces recorded on this screen; “%2$s” also removes traces from the global ML collection.</string>
-    <string name="manifest_ime_service_label">Ortix Tastiera Keyboard</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Backup &amp; Restore</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">Cleared %1$d trace</item>

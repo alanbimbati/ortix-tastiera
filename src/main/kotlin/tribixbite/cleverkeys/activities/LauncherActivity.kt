@@ -263,6 +263,12 @@ fun LauncherScreen(
     val imeBottom = androidx.compose.foundation.layout.WindowInsets.ime.getBottom(density)
     val isKeyboardVisible = imeBottom > 0
 
+    // The test field is the last thing on the page: with the keyboard up, go where it is.
+    val scroll = rememberScrollState()
+    LaunchedEffect(isKeyboardVisible, scroll.maxValue) {
+        if (isKeyboardVisible) scroll.scrollTo(scroll.maxValue)
+    }
+
     // Check if CleverKeys is enabled and selected
     var isKeyboardEnabled by remember { mutableStateOf(isCleverKeysEnabled(context)) }
     var isKeyboardSelected by remember { mutableStateOf(isCleverKeysSelected(context)) }
@@ -300,15 +306,17 @@ fun LauncherScreen(
                 .padding(horizontal = 24.dp)
                 .padding(top = 80.dp) // Account for status bar + top bar (statusbar ~24dp + 16dp padding + 40dp icon)
                 .imePadding() // Adjust for keyboard - isolates IME padding to this Column only
-                .verticalScroll(rememberScrollState()), // Allow scrolling when keyboard visible
+                .verticalScroll(scroll), // Allow scrolling when keyboard visible
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(20.dp)
         ) {
-            Image(
-                painter = painterResource(R.drawable.ic_launcher_foreground),
-                contentDescription = stringResource(R.string.launcher_logo_desc),
-                modifier = Modifier.size(144.dp)
-            )
+            if (!isKeyboardVisible) {
+                Image(
+                    painter = painterResource(R.drawable.ic_launcher_foreground),
+                    contentDescription = stringResource(R.string.launcher_logo_desc),
+                    modifier = Modifier.size(144.dp)
+                )
+            }
 
             // Text - Hide when keyboard visible
             if (!isKeyboardVisible) {
@@ -502,7 +510,7 @@ fun SetupCard(
                 modifier = Modifier
                     .size(32.dp)
                     .background(
-                        if (isCompleted) brandGreen else MaterialTheme.colorScheme.primary,
+                        brandGreen,
                         RoundedCornerShape(8.dp)
                     ),
                 contentAlignment = Alignment.Center

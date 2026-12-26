@@ -1872,7 +1872,7 @@
     <string name="swipe_debug_clear_traces_playground">Solo área de pruebas</string>
     <string name="swipe_debug_clear_traces_all">Todos los datos de deslizamiento</string>
     <string name="swipe_debug_clear_traces_message">¿Eliminar de este dispositivo los trazos de deslizamiento registrados?\n\n«%1$s» elimina los trazos registrados en esta pantalla; «%2$s» también elimina los trazos de la colección global de ML.</string>
-    <string name="manifest_ime_service_label">Teclado Ortix Tastiera</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Copia de seguridad y restauración</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">Se borró %1$d trazo</item>

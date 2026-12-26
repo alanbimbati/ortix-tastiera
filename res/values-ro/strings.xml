@@ -1881,7 +1881,7 @@
     <string name="swipe_debug_clear_traces_playground">Doar zona de test</string>
     <string name="swipe_debug_clear_traces_all">Toate datele de glisare</string>
     <string name="swipe_debug_clear_traces_message">Ștergeți traseele de glisare înregistrate de pe acest dispozitiv?\n\n„%1$s” elimină traseele înregistrate pe acest ecran; „%2$s” elimină și traseele din colecția ML globală.</string>
-    <string name="manifest_ime_service_label">Tastatura Ortix Tastiera</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Backup și restaurare</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">S-a șters %1$d traseu</item>

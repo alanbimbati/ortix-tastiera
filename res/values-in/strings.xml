@@ -1792,7 +1792,7 @@
     <string name="swipe_debug_clear_traces_playground">Hanya Playground</string>
     <string name="swipe_debug_clear_traces_all">Semua data geser</string>
     <string name="swipe_debug_clear_traces_message">Hapus jejak geser yang terekam dari perangkat ini?\n\n“%1$s” menghapus jejak yang direkam di layar ini; “%2$s” juga menghapus jejak dari koleksi ML global.</string>
-    <string name="manifest_ime_service_label">Keyboard Ortix Tastiera</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Cadangkan &amp; Pulihkan</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="other">%1$d jejak dihapus</item>

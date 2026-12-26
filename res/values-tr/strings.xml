@@ -1828,7 +1828,7 @@
     <string name="swipe_debug_clear_traces_playground">Yalnızca deneme alanı</string>
     <string name="swipe_debug_clear_traces_all">Tüm kaydırma verileri</string>
     <string name="swipe_debug_clear_traces_message">Kaydedilen kaydırma izleri bu cihazdan silinsin mi?\n\n“%1$s” bu ekranda kaydedilen izleri kaldırır; “%2$s” ayrıca genel ML koleksiyonundaki izleri de kaldırır.</string>
-    <string name="manifest_ime_service_label">Ortix Tastiera Klavye</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Yedekle &amp; Geri Yükle</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">%1$d iz temizlendi</item>

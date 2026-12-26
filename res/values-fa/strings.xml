@@ -1855,7 +1855,7 @@
     <string name="swipe_debug_clear_traces_playground">فقط زمین بازی</string>
     <string name="swipe_debug_clear_traces_all">همهٔ داده‌های کشیدن</string>
     <string name="swipe_debug_clear_traces_message">ردهای کشیدن ضبط‌شده از این دستگاه حذف شوند؟\n\n«%1$s» ردهای ضبط‌شده در این صفحه را حذف می‌کند؛ «%2$s» ردهای مجموعهٔ سراسری یادگیری ماشین را نیز حذف می‌کند.</string>
-    <string name="manifest_ime_service_label">صفحه‌کلید Ortix Tastiera</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">پشتیبان‌گیری و بازیابی</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">%1$d رد پاک شد</item>

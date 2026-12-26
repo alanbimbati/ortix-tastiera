@@ -1779,7 +1779,7 @@
     <string name="swipe_debug_clear_traces_playground">プレイグラウンドのみ</string>
     <string name="swipe_debug_clear_traces_all">すべてのスワイプデータ</string>
     <string name="swipe_debug_clear_traces_message">記録したスワイプのトレースをこの端末から削除しますか？\n\n「%1$s」はこの画面で記録したトレースを削除します。「%2$s」はグローバルな ML コレクションのトレースも削除します。</string>
-    <string name="manifest_ime_service_label">Ortix Tastiera キーボード</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">バックアップと復元</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="other">%1$d 件のトレースを消去しました</item>

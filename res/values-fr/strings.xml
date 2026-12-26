@@ -1864,7 +1864,7 @@
     <string name="swipe_debug_clear_traces_playground">Bac à sable uniquement</string>
     <string name="swipe_debug_clear_traces_all">Toutes les données de glissé</string>
     <string name="swipe_debug_clear_traces_message">Supprimer les tracés de glissé enregistrés sur cet appareil ?\n\n« %1$s » supprime les tracés enregistrés sur cet écran ; « %2$s » supprime aussi les tracés de la collecte ML globale.</string>
-    <string name="manifest_ime_service_label">Clavier Ortix Tastiera</string>
+    <string name="manifest_ime_service_label">Ortix Tastiera</string>
     <string name="manifest_backup_restore_label">Sauvegarder &amp; Restaurer</string>
     <plurals name="swipe_debug_toast_cleared_traces">
         <item quantity="one">%1$d tracé effacé</item>

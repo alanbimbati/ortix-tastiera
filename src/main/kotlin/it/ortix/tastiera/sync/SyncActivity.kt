@@ -7,14 +7,17 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.toggleable
@@ -41,6 +44,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
@@ -48,7 +52,10 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import tribixbite.cleverkeys.LanguageDisplayNames
+import tribixbite.cleverkeys.LanguagePrefs
 import tribixbite.cleverkeys.R
+import tribixbite.cleverkeys.ThemeSettingsActivity
 import tribixbite.cleverkeys.theme.KeyboardTheme
 import java.text.DateFormat
 import java.util.Date
@@ -110,9 +117,11 @@ private fun Pagina(v: Vista?) {
 @Composable
 private fun Riquadro(titolo: String?, evidenza: Boolean = false, contenuto: @Composable ColumnScope.() -> Unit) = Card(
     Modifier.fillMaxWidth(), shape = RoundedCornerShape(12.dp),
+    // Un bordo invece di un altro sfondo: così i tasti si leggono con ogni tavolozza di sistema.
+    border = if (evidenza) BorderStroke(2.dp, MaterialTheme.colorScheme.primary) else null,
     colors = CardDefaults.cardColors(
-        containerColor = if (evidenza) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.surfaceVariant,
-        contentColor = if (evidenza) MaterialTheme.colorScheme.onSecondaryContainer else MaterialTheme.colorScheme.onSurfaceVariant,
+        containerColor = MaterialTheme.colorScheme.surfaceVariant,
+        contentColor = MaterialTheme.colorScheme.onSurfaceVariant,
     ),
 ) {
     Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -217,7 +226,8 @@ private fun Conflitti(conflitti: List<Conflitto>) = Riquadro(stringResource(R.st
             Text(stringResource(R.string.sync_accetta_tutti, conflitti.size))
         }
     }
-    conflitti.forEach { x ->
+    // Il tema per primo: da lui dipendono i colori.
+    conflitti.sortedByDescending { it.chiave == Parole.TEMA }.forEach { x ->
         HorizontalDivider()
         UnConflitto(x)
     }
@@ -238,7 +248,7 @@ private fun UnConflitto(x: Conflitto) {
         Opzione(
             Parole.valore(c, x.tipo, x.chiave, v.valore),
             stringResource(R.string.sync_da_dove, Parole.dispositivo(c, v.dispositivo), data(v.modificato)) + uso,
-            scelta == v.impronta,
+            scelta == v.impronta, Parole.colore(x.chiave, v.valore),
         ) { scelta = v.impronta }
     }
     if (unione) Opzione(Parole.valore(c, x.tipo, x.chiave, suggerito), stringResource(R.string.sync_unione_elenchi),
@@ -261,11 +271,12 @@ private fun UnConflitto(x: Conflitto) {
 }
 
 @Composable
-private fun Opzione(testo: String, sotto: String, scelta: Boolean, premi: () -> Unit) = Row(
+private fun Opzione(testo: String, sotto: String, scelta: Boolean, colore: Int? = null, premi: () -> Unit) = Row(
     Modifier.fillMaxWidth().selectable(scelta, role = Role.RadioButton, onClick = premi).padding(vertical = 4.dp),
     verticalAlignment = Alignment.CenterVertically,
 ) {
     RadioButton(selected = scelta, onClick = null, modifier = Modifier.padding(end = 12.dp))
+    if (colore != null) Box(Modifier.padding(end = 12.dp).size(28.dp).background(Color(colore), RoundedCornerShape(6.dp)))
     Column {
         Text(testo)
         Text(sotto, style = MaterialTheme.typography.bodySmall)
@@ -344,8 +355,16 @@ private fun UnaCopia(x: Copia) {
     )
     Text("$genere, ${data(x.quando)}", fontWeight = FontWeight.SemiBold)
     x.righe.take(RIGHE).forEach { r ->
-        val prima = if (r.prima == null) stringResource(R.string.sync_di_fabbrica) else Parole.valore(c, r.tipo, r.chiave, r.prima)
-        Nota(stringResource(R.string.sync_prima_dopo, Parole.titolo(c, r.tipo, r.chiave), prima, Parole.valore(c, r.tipo, r.chiave, r.dopo)))
+        val titolo = Parole.titolo(c, r.tipo, r.chiave)
+        val dopo = Parole.valore(c, r.tipo, r.chiave, r.dopo)
+        val inElenco = r.tipo != Tipo.IMPOSTAZIONI && r.tipo != Tipo.LAYOUT && (r.tipo != Tipo.TEMA || r.chiave.startsWith(PoliticaChiavi.TEMI))
+        Nota(
+            when {
+                r.prima != null -> stringResource(R.string.sync_prima_dopo, titolo, Parole.valore(c, r.tipo, r.chiave, r.prima), dopo)
+                inElenco -> stringResource(R.string.sync_aggiunta, titolo, dopo)
+                else -> stringResource(R.string.sync_prima_dopo, titolo, stringResource(R.string.sync_di_fabbrica), dopo)
+            },
+        )
         if (r.scartato != null && !x.annullata) {
             TextButton(onClick = { OrtixSync.ripesca(c, r) }) {
                 Text(stringResource(R.string.sync_usa_scartato, Parole.valore(c, r.tipo, r.chiave, r.scartato)))
@@ -361,6 +380,13 @@ private const val RIGHE = 6
 
 /** Chiavi e valori detti in parole. */
 internal object Parole {
+    const val TEMA = "theme"
+    private val LINGUE = setOf(LanguagePrefs.PRIMARY, LanguagePrefs.PRIMARY_ALT, LanguagePrefs.SECONDARY, LanguagePrefs.SECONDARY_ALT)
+
+    /** Il colore da mostrare accanto al valore, se la voce è un colore. */
+    fun colore(chiave: String, v: com.google.gson.JsonElement?): Int? =
+        if (chiave.endsWith("_color") && v != null && v.isJsonPrimitive && v.asJsonPrimitive.isNumber) v.asLong.toInt() else null
+
     fun dispositivo(c: Context, nome: String) = if (nome == Unione.A_MANO) c.getString(R.string.sync_a_mano) else nome
 
     fun titolo(c: Context, tipo: Tipo, chiave: String): String = when (tipo) {
@@ -377,6 +403,7 @@ internal object Parole {
         Tipo.SCORCIATOIE -> c.getString(R.string.sync_scorciatoia, chiave.substringBeforeLast('/'), chiave.substringAfterLast('/'))
         Tipo.PAROLE_APPRESE -> c.getString(R.string.sync_appresa, chiave)
         else -> when {
+            chiave == TEMA -> c.getString(R.string.sync_tema)
             chiave.startsWith(PoliticaChiavi.TEMI) -> c.getString(R.string.sync_tema_personale)
             chiave.startsWith("extra_key_") -> c.getString(R.string.sync_tasto_extra, chiave.removePrefix("extra_key_"))
             else -> Etichette.TITOLI[chiave]?.let { c.getString(it) } ?: chiave
@@ -386,6 +413,11 @@ internal object Parole {
     fun valore(c: Context, tipo: Tipo, chiave: String, v: com.google.gson.JsonElement?): String = when {
         v == null -> c.getString(R.string.sync_tolta)
         v.isJsonPrimitive && v.asJsonPrimitive.isBoolean -> c.getString(if (v.asBoolean) R.string.sync_si else R.string.sync_no)
+        colore(chiave, v) != null -> "#%06X".format(colore(chiave, v)!! and 0xFFFFFF)
+        v.isJsonPrimitive && chiave == TEMA -> runCatching { ThemeSettingsActivity.themesInOrder(c).firstOrNull { it.first == v.asString }?.second }.getOrNull() ?: v.asString
+        v.isJsonPrimitive && chiave in LINGUE && v.asString == LanguageDisplayNames.NONE -> c.getString(R.string.sync_no)
+        v.isJsonPrimitive && chiave in LINGUE ->
+            LanguageDisplayNames.displayName(v.asString, c.resources.configuration.locales[0])
         v.isJsonPrimitive -> v.asString.ifEmpty { "–" }.take(120)
         v.isJsonArray -> v.asJsonArray.joinToString(", ") { voce(c, it) }.ifEmpty { "–" }.take(200)
         v.isJsonObject && tipo == Tipo.TEMA -> testo(v, "name")
