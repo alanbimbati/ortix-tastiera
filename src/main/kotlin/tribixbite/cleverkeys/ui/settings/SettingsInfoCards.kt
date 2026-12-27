@@ -92,7 +92,7 @@ internal fun SettingsActivity.VersionInfoCard() {
             // TalkBack as "double-tap to activate" on a card that does nothing.
             .pointerInput(Unit) {
                 detectTapGestures(onLongPress = {
-                    haptics.performHapticFeedback(HapticFeedbackType.LongPress)
+                    if (tribixbite.cleverkeys.Config.globalConfigOrNull()?.haptic_enabled == true) haptics.performHapticFeedback(HapticFeedbackType.LongPress)
                     currentCopyVersion()
                 })
             },

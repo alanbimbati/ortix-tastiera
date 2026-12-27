@@ -2794,7 +2794,7 @@ class ClipboardHistoryView(ctx: Context, attrs: AttributeSet?) : NonScrollListVi
         row.animate().cancel()
         row.translationZ = REORDER_DRAG_ELEVATION_DP * density
         row.setBackgroundColor(dragRowColor())
-        row.performHapticFeedback(android.view.HapticFeedbackConstants.VIRTUAL_KEY)
+        if (tribixbite.cleverkeys.Config.globalConfigOrNull()?.haptic_enabled == true) row.performHapticFeedback(android.view.HapticFeedbackConstants.VIRTUAL_KEY)
         reorderDrag = ReorderDrag(
             entry = paginatedHistory[pos], row = row, index = pos,
             startRawY = ev.rawY, startScrollY = reorderScrollParent()?.scrollY ?: 0,

@@ -67,8 +67,14 @@ internal fun SettingsActivity.Essenziali() {
         options = languages.map { getLanguageDisplayName(it) },
         selectedIndex = languages.indexOf(primaryLanguage),
         onSelectionChange = { index ->
+            val previous = primaryLanguage
             primaryLanguage = languages[index]
             saveSetting(LanguagePrefs.PRIMARY, primaryLanguage)
+            // Qui la seconda lingua non si vede: scegliendola come prima, le due si scambiano.
+            if (secondaryLanguage == primaryLanguage) {
+                secondaryLanguage = previous
+                saveSetting(LanguagePrefs.SECONDARY, previous)
+            }
             rescanContractionCollisions()
         }
     )
