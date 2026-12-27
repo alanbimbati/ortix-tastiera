@@ -114,7 +114,7 @@ object Defaults {
     const val VIBRATE_CUSTOM = false
     const val VIBRATE_DURATION = 20
     // Master haptic toggle - when false, disables ALL vibration/haptic feedback
-    const val HAPTIC_ENABLED = true
+    const val HAPTIC_ENABLED = false
     // Per-event haptic feedback (all enabled by default, but only if HAPTIC_ENABLED is true)
     const val HAPTIC_KEY_PRESS = true
     const val HAPTIC_PREDICTION_TAP = true

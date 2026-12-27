@@ -62,6 +62,19 @@ class DirectBootPrefsCacheTest {
     }
 
     @Test
+    fun upgradeSilencesKeysOnceAndRetainsOtherPreferences() {
+        dePrefs.edit().putBoolean("need_migration", false).putBoolean("vibration_enabled", true)
+            .putInt("keyboard_height", 33).apply()
+        val upgraded = DirectBootAwarePreferences.get_shared_preferences(appContext())
+        assertThat(upgraded.getBoolean("vibration_enabled", Defaults.HAPTIC_ENABLED)).isFalse()
+        assertThat(upgraded.getInt("keyboard_height", 0)).isEqualTo(33)
+        upgraded.edit().putBoolean("vibration_enabled", true).apply()
+        resetCache()
+        val restarted = DirectBootAwarePreferences.get_shared_preferences(appContext())
+        assertThat(restarted.getBoolean("vibration_enabled", Defaults.HAPTIC_ENABLED)).isTrue()
+    }
+
+    @Test
     fun repeatedReadsFromOneContextCreateTheProtectedContextOnce() {
         val context = appContext()
         val first = DirectBootAwarePreferences.get_shared_preferences(context)

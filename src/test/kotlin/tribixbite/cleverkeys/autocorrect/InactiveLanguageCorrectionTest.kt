@@ -132,6 +132,6 @@ class InactiveLanguageCorrectionTest {
         val it = predictor("it")
         assertWithMessage("it only: i").that(spaceCommit(it, "i")).isEqualTo(SpaceCommit(SpaceCommit.Kind.KEEP, "i"))
         val itEn = predictor("it", secondaryLang = "en")
-        assertWithMessage("it+en: i").that(spaceCommit(itEn, "i").commit).isEqualTo("I")
+        assertWithMessage("it+en: i").that(spaceCommit(itEn, "i").commit).isEqualTo("i")
     }
 }

@@ -145,8 +145,8 @@ class IssueRegressionTest {
     // =========================================================================
 
     @Test
-    fun `issue 74 — haptic master toggle enabled`() {
-        assertThat(Defaults.HAPTIC_ENABLED).isTrue()
+    fun `issue 74 — haptic master toggle disabled`() {
+        assertThat(Defaults.HAPTIC_ENABLED).isFalse()
     }
 
     @Test

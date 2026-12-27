@@ -64,7 +64,7 @@ object CorrectionLanguageFixtures {
             inTerminal = false,
             stemUnmerged = false,
             resumed = false,
-            capitalizeI = { IWordCapital.apply(it, enabled = true, languages = languages) },
+            capitalizeI = { IWordCapital.apply(it, enabled = true, languages = languages, primary = setups[p]?.primary) },
             isKnownContraction = { w ->
                 contractions != null && SuggestionHandler.typedFormIsKnownContraction(w, contractions, p)
             },

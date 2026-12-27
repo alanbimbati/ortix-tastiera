@@ -136,12 +136,27 @@ class SwipeAutocapCommitTest {
         editorInfo: EditorInfo,
         shiftActive: Boolean = false,
         shiftLocked: Boolean = false,
+        first: String = "bowie",
     ) {
         handler().handleSwipePredictionResults(
-            listOf("bowie", "bowls"), listOf(100, 90), ic, editorInfo, resources,
+            listOf(first, "bowls"), listOf(100, 90), ic, editorInfo, resources,
             shiftActive, shiftLocked, inputCoordinator
         )
     }
+
+    private fun article(expected: String, shift: Boolean = false, sentence: Boolean = false) {
+        config.primary_language = "it"
+        config.autocapitalize_i_words = true
+        every { predictor.correctionLanguages() } returns setOf("it", "en")
+        every { ic.getCursorCapsMode(any()) } returns if (sentence) InputType.TYPE_TEXT_FLAG_CAP_SENTENCES else 0
+        swipe(capSentencesField(), shiftActive = shift, first = "i")
+        verify { ic.commitText("$expected ", 1) }
+        assertWithMessage("article in swipe bar").that(barWords.first()).isEqualTo(expected)
+    }
+
+    @Test fun italianArticleInSentence() = article("i")
+    @Test fun shiftedItalianArticle() = article("I", shift = true)
+    @Test fun sentenceInitialItalianArticle() = article("I", sentence = true)
 
     // ------------------------------------------------------------------ the gap
 

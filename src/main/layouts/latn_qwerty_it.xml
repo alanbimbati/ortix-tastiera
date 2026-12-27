@@ -4,7 +4,7 @@ Tre righe di lettere pulite, cifre in alto a destra. Le accentate stanno sulla l
 piccolo scorrimento verso l'alto scrive à è ì ò ù (le più usate), verso l'alto a sinistra é.
 Tenendo premuto il tasto si vedono tutte. L'apostrofo è sulla virgola, verso l'alto.
 Derivato da latn_qwerty_us_gboard_style.xml (CleverKeys). -->
-<keyboard name="QWERTY (Italiano)" script="latin" bottom_row="false">
+<keyboard name="QWERTY (Italiano)" script="latin" symbols="symbols_ortix_1" bottom_row="false">
   <row>
     <key c="q" ne="1"/>
     <key c="w" ne="2"/>
@@ -40,7 +40,7 @@ Derivato da latn_qwerty_us_gboard_style.xml (CleverKeys). -->
     <key width="1.5" c="backspace" nw="delete_last_word" ne="delete" sw="loc esc" se="loc menu" n="loc page_up" s="loc page_down"/>
   </row>
   <row height="0.95">
-    <key width="1.5" c="?123:switch_numeric" nw="ctrl" ne="fn" sw="loc switch_greekmath" se="loc meta" n="loc alt" s="loc compose"/>
+    <key width="1.5" c="?123:switch_symbols" e="switch_numeric" nw="ctrl" ne="fn" sw="loc switch_greekmath" se="loc meta" n="loc alt" s="loc compose"/>
     <key c="," n="'"/>
     <key c="switch_emoji" nw="loc change_method" ne="config" sw="loc switch_clipboard" se="switch_gif" s="switch_back_clipboard"/>
     <key width="4" c="space" n="loc switch_forward" s="loc switch_backward" w="cursor_left" e="cursor_right"/>

@@ -58,6 +58,7 @@ import tribixbite.cleverkeys.ui.settings.sections.AutoCorrectionSection
 import tribixbite.cleverkeys.ui.settings.sections.BackupRestoreSection
 import tribixbite.cleverkeys.ui.settings.sections.CartellaCondivisaCard
 import tribixbite.cleverkeys.ui.settings.sections.ClipboardSection
+import tribixbite.cleverkeys.ui.settings.sections.Essenziali
 import tribixbite.cleverkeys.ui.settings.sections.FunzioniAvanzate
 import tribixbite.cleverkeys.ui.settings.sections.GestureTuningSection
 import tribixbite.cleverkeys.ui.settings.sections.GifPanelSection
@@ -138,6 +139,10 @@ internal fun SettingsActivity.SettingsScreen() {
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 lineHeight = 20.sp
             )
+
+            if (!tutteLeFunzioni) Essenziali()
+            FunzioniAvanzate()
+            if (!tutteLeFunzioni) return@Column
 
             // Settings Search Bar
             val filteredSettings = getFilteredSettings(settingsSearchQuery)
@@ -261,15 +266,11 @@ internal fun SettingsActivity.SettingsScreen() {
             PrivacySection()
             AccessibilitySection()
 
-            // Ortix: il resto c'è tutto, ma non affolla. La ricerca lo apre da sola (expandAndScrollTo).
-            FunzioniAvanzate()
-            if (tutteLeFunzioni) {
-                GestureTuningSection()
-                SwipeTrailSection()
-                GifPanelSection()
-                VoiceInputSection()
-                AdvancedSection()
-            }
+            GestureTuningSection()
+            SwipeTrailSection()
+            GifPanelSection()
+            VoiceInputSection()
+            AdvancedSection()
 
             BackupRestoreSection()
 

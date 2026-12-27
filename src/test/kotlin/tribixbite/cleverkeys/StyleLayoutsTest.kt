@@ -139,6 +139,20 @@ class StyleLayoutsTest {
     // ── registration and naming ──────────────────────────────────────────────────────
 
     @Test
+    fun italianSymbolsAreDirectAndReturnToLetters() {
+        val letters = parse("latn_qwerty_it")
+        assertThat(centres(letters, 3).first()).isEqualTo(key("?123:switch_symbols"))
+        val first = parse(requireNotNull(letters.symbols_pane))
+        val second = parse(requireNotNull(first.symbols_pane))
+        assertThat(second.symbols_pane).isEqualTo(letters.symbols_pane)
+        assertThat(centres(first, 0).joinToString("") { it.getString() }).isEqualTo("1234567890")
+        assertThat(centres(first, 2).map { it.getString() }).containsAtLeast("@", "#", "€", "%")
+        for (page in listOf(first, second)) {
+            assertThat(centres(page, 4).first()).isEqualTo(key("switch_text"))
+        }
+    }
+
+    @Test
     fun eachStyleLayoutIsRegisteredInThePickerUnderItsDescriptiveName() {
         val values = stringArray("pref_layout_values")
         val entries = stringArray("pref_layout_entries")

@@ -179,8 +179,8 @@ class ConfigDefaultsTest {
     }
 
     @Test
-    fun `haptic enabled by default`() {
-        assertThat(Defaults.HAPTIC_ENABLED).isTrue()
+    fun `haptic disabled by default`() {
+        assertThat(Defaults.HAPTIC_ENABLED).isFalse()
     }
 
     @Test

@@ -91,9 +91,13 @@
     <string name="sync_a_mano">edited by hand</string>
     <string name="incognito_titolo">Incognito mode</string>
     <string name="incognito_desc">While it is on, the keyboard learns no words, does not suggest what it learned and does not save the clipboard. In password fields, and where the app asks for it, this already happens by itself.</string>
-    <string name="avanzate_mostra">Show all features</string>
-    <string name="avanzate_nascondi">Show only the main ones</string>
-    <string name="avanzate_desc">Gestures, trail, voice, GIFs, fine tuning</string>
+    <string name="ortix_language">Language</string>
+    <string name="ortix_swipe">Swipe</string>
+    <string name="ortix_correction">Correction</string>
+    <string name="ortix_appearance">Appearance</string>
+    <string name="ortix_vibration">Vibration</string>
+    <string name="avanzate_mostra">Advanced</string>
+    <string name="avanzate_nascondi">Back to essentials</string>
     <string name="sync_tema">Theme</string>
     <string name="riquadro_assegna">Edit shortcuts from the popover</string>
     <string name="riquadro_assegna_desc">Shows a + on empty cells to assign a function, and resting on a sign for 3 seconds changes it.</string>

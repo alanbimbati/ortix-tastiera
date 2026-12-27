@@ -91,9 +91,13 @@
     <string name="sync_a_mano">modifica a mano</string>
     <string name="incognito_titolo">Modalità incognito</string>
     <string name="incognito_desc">Finché è accesa la tastiera non impara parole, non propone ciò che ha imparato e non salva gli appunti. Nei campi password, e dove l\'app lo chiede, succede già da solo.</string>
-    <string name="avanzate_mostra">Mostra tutte le funzioni</string>
-    <string name="avanzate_nascondi">Mostra solo le principali</string>
-    <string name="avanzate_desc">Gesti, scia, voce, GIF, regolazioni fini</string>
+    <string name="ortix_language">Lingua</string>
+    <string name="ortix_swipe">Swipe</string>
+    <string name="ortix_correction">Correzione</string>
+    <string name="ortix_appearance">Aspetto</string>
+    <string name="ortix_vibration">Vibrazione</string>
+    <string name="avanzate_mostra">Avanzate</string>
+    <string name="avanzate_nascondi">Torna alle principali</string>
     <string name="sync_tema">Tema</string>
     <string name="riquadro_assegna">Modifica le scorciatoie dal riquadro</string>
     <string name="riquadro_assegna_desc">Mostra un + nelle caselle vuote per assegnare una funzione; fermandosi 3 secondi su un segno lo si cambia.</string>

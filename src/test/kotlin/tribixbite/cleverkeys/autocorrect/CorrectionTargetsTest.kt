@@ -96,12 +96,14 @@ class CorrectionTargetsTest {
     fun theIWordCapitalNeedsEnglish() {
         assertThat(IWordCapital.apply("i", enabled = true, languages = setOf("it"))).isEqualTo("i")
         assertThat(IWordCapital.apply("i'm", enabled = true, languages = setOf("fr"))).isEqualTo("i'm")
-        assertThat(IWordCapital.apply("i", enabled = true, languages = setOf("it", "en"))).isEqualTo("I")
+        assertThat(IWordCapital.apply("i", enabled = true, languages = setOf("it", "en"), primary = "it")).isEqualTo("i")
+        assertThat(IWordCapital.apply("I", true, setOf("it", "en"), "it")).isEqualTo("I")
+        assertThat(IWordCapital.apply("i", true, setOf("it", "en"), "en")).isEqualTo("I")
         assertThat(IWordCapital.apply("i've", enabled = true, languages = setOf("en"))).isEqualTo("I've")
         assertThat(IWordCapital.apply("i", enabled = false, languages = setOf("en"))).isEqualTo("i")
         assertThat(IWordCapital.apply("in", enabled = true, languages = setOf("en"))).isEqualTo("in")
         // No language known yet: the behaviour before languages were consulted.
-        assertThat(IWordCapital.apply("i", enabled = true, languages = emptySet())).isEqualTo("I")
+        assertThat(IWordCapital.apply("i", enabled = true, languages = emptySet())).isEqualTo("i")
     }
 
     private fun twinView(vararg words: String) = CorrectionTargets(

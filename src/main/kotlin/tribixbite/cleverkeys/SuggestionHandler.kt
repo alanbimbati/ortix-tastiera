@@ -561,6 +561,7 @@ class SuggestionHandler(
         word,
         Config.globalConfig().autocapitalize_i_words,
         predictionCoordinator.getWordPredictor()?.correctionLanguages() ?: emptySet(),
+        primary = Config.globalConfig().primary_language,
     )
 
     /**

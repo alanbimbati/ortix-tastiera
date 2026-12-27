@@ -79,6 +79,7 @@ class SuggestionTapAddAndIWordTest {
 
         mockkObject(Config.Companion)
         config = mockk(relaxed = true)
+        config.primary_language = "en"
         config.autocapitalize_i_words = true
         config.auto_space_after_suggestion = true
         every { Config.globalConfig() } returns config
@@ -317,6 +318,7 @@ class SuggestionTapAddAndIWordTest {
         ).that(handler.capitalizeI("i")).isEqualTo("i")
         assertThat(handler.capitalizeI("i'm")).isEqualTo("i'm")
 
+        config.primary_language = "en"
         config.autocapitalize_i_words = true
         assertThat(handler.capitalizeI("i")).isEqualTo("I")
     }

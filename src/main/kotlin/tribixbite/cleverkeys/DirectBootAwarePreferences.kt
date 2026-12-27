@@ -91,6 +91,7 @@ object DirectBootAwarePreferences {
      */
     private fun checkNeedMigration(appContext: Context, protectedPrefs: SharedPreferences): Boolean {
         if (!protectedPrefs.getBoolean("need_migration", true)) {
+            migrateVibration(protectedPrefs)
             return true
         }
         val prefs = try {
@@ -101,7 +102,16 @@ object DirectBootAwarePreferences {
         }
         prefs.edit().putBoolean("need_migration", false).apply()
         copySharedPreferences(prefs, protectedPrefs)
+        migrateVibration(protectedPrefs)
         return true
+    }
+
+    // 0.1.1: reset only the device-local master once, before either settings or IME reads it.
+    @Synchronized
+    private fun migrateVibration(prefs: SharedPreferences) {
+        if (!prefs.contains("ortix_vibration_011")) {
+            prefs.edit().remove("vibration_enabled").putBoolean("ortix_vibration_011", true).apply()
+        }
     }
 
     private fun copySharedPreferences(src: SharedPreferences, dst: SharedPreferences) {

@@ -39,7 +39,7 @@ object PoliticaChiavi {
         "keyboard_height", "keyboard_height_landscape",
         "keyboard_height_unfolded", "keyboard_height_landscape_unfolded",
         "character_size", "secondary_label_size_scale", "key_vertical_margin", "key_horizontal_margin",
-        "vibrate_custom", "vibrate_duration", "vibration_enabled", "haptic_key_press",
+        "vibrate_custom", "vibrate_duration", "vibration_enabled", "ortix_vibration_011", "haptic_key_press",
         "haptic_prediction_tap", "haptic_trackpoint_activate", "haptic_long_press", "haptic_swipe_complete",
         "clipboard_pane_height_percent", "finger_occlusion_offset", "onnx_xnnpack_threads",
         "look_motion_fps", "look_scene_overlay", "look_scene_crisp", "gif_enabled", "gif_thumbnail_columns",
