@@ -1,8 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Samsung-style symbol page 1/2: what Samsung Keyboard's "!#1" opens (One UI, the maintainer's
-reference build/oct28-samsung-ref/2.jpg). Unnamed, so it is not in the layout picker; opened by
-`switch_symbols` from QWERTY (Samsung-style) and from page 2's "2/2" key. "1/2" turns to page 2,
-ABC returns to the letters. Layout only; not affiliated with Samsung. -->
+<!-- Ortix: pagina 1/2 di ?123, derivata da symbols_samsung_1.xml (CleverKeys). -->
 <keyboard bottom_row="false" symbols="symbols_ortix_2">
   <row>
     <key c="1"/><key c="2"/><key c="3"/><key c="4"/><key c="5"/><key c="6"/><key c="7"/><key c="8"/><key c="9"/><key c="0"/>

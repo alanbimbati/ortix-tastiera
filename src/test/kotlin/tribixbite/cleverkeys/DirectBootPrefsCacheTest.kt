@@ -91,12 +91,12 @@ class DirectBootPrefsCacheTest {
         repeat(5) { DirectBootAwarePreferences.get_shared_preferences(context) }
         assertThat(dePrefs.values["theme"]).isEqualTo("jewel")
         assertThat(dePrefs.values["need_migration"]).isEqualTo(false)
-        assertThat(dePrefs.commits).isEqualTo(1)
+        assertThat(dePrefs.commits).isEqualTo(2) // la copia, poi la vibrazione spenta una volta sola
         verify(exactly = 1) { PreferenceManager.getDefaultSharedPreferences(any()) }
 
         // A second caller context resolves its own prefs but finds the migration already done.
         DirectBootAwarePreferences.get_shared_preferences(appContext())
-        assertThat(dePrefs.commits).isEqualTo(1)
+        assertThat(dePrefs.commits).isEqualTo(2)
     }
 
     @Test
@@ -109,7 +109,7 @@ class DirectBootPrefsCacheTest {
         deviceLocked = false
         repeat(3) { DirectBootAwarePreferences.get_shared_preferences(context) }
         assertThat(dePrefs.values["theme"]).isEqualTo("jewel")
-        assertThat(dePrefs.commits).isEqualTo(1)
+        assertThat(dePrefs.commits).isEqualTo(2)
     }
 
     /** Drops the process-wide cache so each test starts cold (and leaves none for other classes). */

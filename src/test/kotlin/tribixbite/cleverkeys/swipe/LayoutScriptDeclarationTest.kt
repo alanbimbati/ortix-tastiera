@@ -44,7 +44,9 @@ class LayoutScriptDeclarationTest {
      * Layouts with no `script` attribute at all — legitimately not letter layouts: the number
      * and PIN panes and the `switch_symbols` panes (Samsung-style's two symbol pages, 2026-10-28).
      */
-    private val nonLetterLayouts = setOf("numeric", "pin", "symbols_samsung_1", "symbols_samsung_2")
+    private val nonLetterLayouts = setOf(
+        "numeric", "pin", "symbols_ortix_1", "symbols_ortix_2", "symbols_samsung_1", "symbols_samsung_2"
+    )
 
     private val scriptAttr = Regex("""<keyboard\b[^>]*\bscript="([^"]*)"""")
 

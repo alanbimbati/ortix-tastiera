@@ -178,6 +178,7 @@ class SettingsSearchRowCoverageTest {
         "AdvancedSection.kt/advanced_open_debug_log" to "SwipeDebugActivity",
         "AdvancedSection.kt/fn:CustomTerminalPackagesSetting" to "custom_terminal_packages",
         "HelpSection.kt/licenses_title" to "OpenSourceLicensesActivity",
+        "OrtixSections.kt/ortix_appearance" to "ThemeSettingsActivity",
     )
 
     /** Action rows search deliberately does not reach, with the reason. */
