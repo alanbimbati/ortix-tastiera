@@ -290,7 +290,10 @@ def main():
         for fname in sorted(os.listdir(SECTIONS_DIR)):
             if fname.endswith(".kt"):
                 fpath = os.path.join(SECTIONS_DIR, fname)
-                scan_file(open(fpath, encoding="utf-8").read(), strings, entries, seen,
+                # Le righe essenziali di Ortix ripetono impostazioni gia' indicizzate e spariscono
+                # quando la ricerca e' visibile: un risultato che le indicasse non porterebbe da nessuna parte.
+                source = open(fpath, encoding="utf-8").read().split("fun SettingsActivity.Essenziali()")[0]
+                scan_file(source, strings, entries, seen,
                           default_key=FILE_DEFAULT_SECTION.get(fname, "advanced"))
 
     if not entries:
