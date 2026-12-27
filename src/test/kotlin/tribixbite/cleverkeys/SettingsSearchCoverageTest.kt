@@ -75,7 +75,8 @@ class SettingsSearchCoverageTest {
         if (sectionsDir.isDirectory) {
             sectionsDir.listFiles { f -> f.extension == "kt" }
                 ?.sortedBy { it.name }
-                ?.forEach { titles += literalControlTitles(it.readText()) }
+                // Come il generatore: le righe essenziali di Ortix ripetono impostazioni già indicizzate.
+                ?.forEach { titles += literalControlTitles(it.readText().substringBefore("fun SettingsActivity.Essenziali()")) }
         }
         return titles
     }
