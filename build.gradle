@@ -1617,6 +1617,7 @@ tasks.register('runPureTests', JavaExec) {
     // keys get CTC alias slots folded into their base letter (bépo, QWERTZ de, se, es, fr_ch).
     'it.ortix.tastiera.SwipeItalianoTest',
     'it.ortix.tastiera.GestiSwipeTest',
+    'it.ortix.tastiera.GestiFrasiTest',
     'tribixbite.cleverkeys.swipe.CtcAccentKeyLayoutReplayTest',
     'tribixbite.cleverkeys.swipe.ContractionCollisionDataTest',
     // ARC-010 (2026-08-28): the six shipped assets/bigrams/*.json tables were read by
