@@ -29,9 +29,14 @@ import tribixbite.cleverkeys.swipe.geometric.CkdtDictionaryReader
  * italiani del repository (non usati per addestrare il modello del contesto), `minime` dichiarate
  * a mano sulle coppie che si confondono. Gesti di [DitoSintetico], lista italiana.
  *
- * Misura la prima scelta senza contesto e, se l'app lo applica all'italiano, con il contesto.
+ * Misura la prima scelta senza e con il contesto della parola precedente.
  */
 class GestiFrasiTest {
+
+    private companion object {
+        /** Parole pesate del corpus di `lm/it.cklm` (`lm/it.json`: Leipzig 1,0 + Tatoeba 0,1). */
+        const val PAROLE_DI_ADDESTRAMENTO = 3_985_895.0 + 0.1 * 4_590_493.0
+    }
 
     @Test
     fun prima_scelta_dentro_la_frase() {
@@ -59,7 +64,6 @@ class GestiFrasiTest {
             }
             val dito = DitoSintetico(::modello, modello('w').first - modello('q').first, modello('a').second - modello('q').second)
             val lm = StaticContextLm.parse(File("src/main/assets/lm/it.cklm").readBytes())
-            val conContesto = "it" in SwipeSentenceContext.CORPUS_TOKENS
 
             val righe = StringBuilder()
             val conti = sortedMapOf<String, IntArray>()
@@ -71,25 +75,38 @@ class GestiFrasiTest {
                     val vis = CtcSurfaceForms.expand(r.candidates, lessico.display, lessico.alternates, params.lambda, 8)
                     val extra = soccorso.find(r.greedy, r.candidates.mapTo(HashSet()) { it.word })
                         .map { lessico.display[it] ?: it }
-                    var (lista, punti) = CtcFuzzyRescue.mergeIntoBeam(
+                    val (lista, punti) = CtcFuzzyRescue.mergeIntoBeam(
                         vis.map { it.word }, CtcSlateAssembly.softmaxPermille(vis.map { it.finalScore }), extra, 8,
                     )
-                    if (conContesto && lm.hasContext(prima)) {
-                        SwipeSentenceContext.order(lista, punti) { SwipeSentenceContext.ratio(lm, prima, it) }
-                            ?.let { ordine -> lista = ordine.map { lista[it] } }
+                    // Stesse costanti misurate a monte su inglese e tedesco: nessuna taratura italiana.
+                    val ordine = if (!lm.hasContext(prima)) {
+                        null
+                    } else {
+                        SwipeSentenceContext.order(lista, punti) {
+                            lm.evidenceRatio(prima, it, PAROLE_DI_ADDESTRAMENTO, SwipeSentenceContext.PRIOR).toFloat()
+                        }
                     }
-                    val posto = lista.indexOf(parola)
+                    val dopo = ordine?.map { lista[it] } ?: lista
+                    val senza = lista.indexOf(parola)
+                    val posto = dopo.indexOf(parola)
                     righe.append(gruppo).append('\t').append("$prima $parola").append('\t').append("$s")
-                        .append('\t').append(posto).append('\t').append(lista.take(3).joinToString(" ")).append('\n')
-                    val c = conti.getOrPut(gruppo) { IntArray(2) }
+                        .append('\t').append(senza).append('\t').append(posto).append('\t').append(dopo.take(3).joinToString(" ")).append('\n')
+                    val c = conti.getOrPut(gruppo) { IntArray(5) }
                     c[0]++
-                    if (posto == 0) c[1]++
+                    if (senza == 0) c[1]++
+                    if (posto == 0) c[2]++
+                    if (posto == 0 && senza != 0) c[3]++
+                    if (posto != 0 && senza == 0) c[4]++
                 }
             }
             File("build/ortix").mkdirs()
             File("build/ortix/gesti-frasi.tsv").writeText(righe.toString())
             for ((g, c) in conti) {
-                println("FRASI %-6s gesti=%d prima=%d (%.1f%%)".format(java.util.Locale.ROOT, g, c[0], c[1], 100.0 * c[1] / c[0]))
+                println(
+                    "FRASI %-6s gesti=%d senza=%d (%.1f%%) con=%d (%.1f%%) corretti=%d peggiorati=%d".format(
+                        java.util.Locale.ROOT, g, c[0], c[1], 100.0 * c[1] / c[0], c[2], 100.0 * c[2] / c[0], c[3], c[4],
+                    ),
+                )
             }
         }
     }
