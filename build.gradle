@@ -1616,6 +1616,7 @@ tasks.register('runPureTests', JavaExec) {
     // 2026-10-25 maintainer report: bépo `été` over the é key decoded `tp` — accented TOP-LEVEL
     // keys get CTC alias slots folded into their base letter (bépo, QWERTZ de, se, es, fr_ch).
     'it.ortix.tastiera.SwipeItalianoTest',
+    'it.ortix.tastiera.GestiSwipeTest',
     'tribixbite.cleverkeys.swipe.CtcAccentKeyLayoutReplayTest',
     'tribixbite.cleverkeys.swipe.ContractionCollisionDataTest',
     // ARC-010 (2026-08-28): the six shipped assets/bigrams/*.json tables were read by
