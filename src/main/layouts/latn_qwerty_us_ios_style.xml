@@ -10,7 +10,8 @@ What is mimicked:
 - three letter rows with no number row and no symbol hints on the letters;
 - the second row indented by half a key;
 - Shift and Delete about 1.25 keys wide, separated from Z and M by a quarter-key gap;
-- bottom row "123 | emoji | space | return" at 1.25 / 1.25 / 5 / 2.5 key widths.
+- bottom row "123 | space | return" at 2.5 / 5 / 2.5 key widths (no dedicated emoji key: swipe
+  right on 123).
 
 How the iOS features map onto CleverKeys keys:
 - 123 is `switch_numeric` with a "123" label. It opens CleverKeys' own number pane; the
@@ -64,9 +65,8 @@ the whole appearance. Layout Manager's Theme chip can override it ("Follow globa
     <key shift="0.25" width="1.25" c="backspace" nw="delete_last_word" ne="delete" sw="loc esc" se="loc menu" n="loc page_up" s="loc page_down"/>
   </row>
   <row height="0.95">
-    <key width="1.25" c="123:switch_numeric" nw="ctrl" ne="fn" sw="loc switch_greekmath" se="loc meta" n="loc alt" s="loc compose"/>
-    <key width="1.25" c="switch_emoji" nw="loc change_method" ne="config" sw="loc switch_clipboard" se="switch_gif" n="switch_back_clipboard"/>
-    <key width="5" c="space" n="loc switch_forward" s="loc switch_backward" w="cursor_left" e="cursor_right"/>
+    <key width="2.5" c="123:switch_numeric" nw="ctrl" ne="fn" sw="loc switch_greekmath" se="loc meta" n="loc alt" s="loc compose" w="loc switch_clipboard" e="switch_emoji"/>
+    <key width="5" c="space" n="loc switch_forward" s="loc switch_backward" w="cursor_left" e="cursor_right" nw="loc change_method" ne="config" sw="switch_back_clipboard" se="switch_gif"/>
     <key width="2.5" c="enter" nw="loc voice_typing" ne="action" n="up" s="down" w="left" e="right" sw="doc_home" se="doc_end"/>
   </row>
 </keyboard>

@@ -153,6 +153,24 @@ class StyleLayoutsTest {
     }
 
     @Test
+    fun noShippedLayoutHasADedicatedEmojiKey() {
+        for (file in LAYOUT_DIR.listFiles { f -> f.name.endsWith(".xml") }!!) {
+            val id = file.name.removeSuffix(".xml")
+            assertWithMessage("$id: emoji as a centre key")
+                .that(xmlRows(id).flatten().mapNotNull { it["c"] }).doesNotContain("switch_emoji")
+        }
+        // Italian: the pane, and what sat on the removed key, stay reachable from the comma.
+        val comma = parse("latn_qwerty_it").rows.last().keys[1]
+        assertThat(comma.getKeyValue(0)).isEqualTo(key(","))
+        for (name in listOf("switch_emoji", "config", "switch_gif", "switch_clipboard", "switch_back_clipboard", "change_method")) {
+            assertWithMessage(name).that(comma.keys.filterNotNull()).contains(key(name))
+        }
+        assertThat(parse("latn_qwerty_it").rows.last().keys.map { it.getKeyValue(0) }).containsAtLeast(
+            key("?123:switch_symbols"), key("space"),
+        )
+    }
+
+    @Test
     fun eachStyleLayoutIsRegisteredInThePickerUnderItsDescriptiveName() {
         val values = stringArray("pref_layout_values")
         val entries = stringArray("pref_layout_entries")
@@ -230,21 +248,20 @@ class StyleLayoutsTest {
     @Test
     fun eachLayoutReplacesTheBottomRowWithTheProductsOwnOrderAndWidths() {
         val expected = mapOf(
-            // iOS: 123 | emoji | space | return
+            // iOS: 123 | space | return (Ortix: no dedicated emoji key on any style)
             IOS to listOf(
-                numeric("123", 1.25f), Slot(key("switch_emoji"), 1.25f),
+                numeric("123", 2.5f),
                 Slot(key("space"), 5f), Slot(key("enter"), 2.5f),
             ),
-            // Gboard: ?123 | , | emoji | space | . | enter (the real Gboard on the Pixel,
-            // 2026-10-27: a dedicated emoji key between comma and space)
+            // Gboard: ?123 | , | space | . | enter
             GBOARD to listOf(
-                numeric("?123", 1.5f), Slot(key(","), 1f), Slot(key("switch_emoji"), 1f),
-                Slot(key("space"), 4f), Slot(key("."), 1f), Slot(key("enter"), 1.5f),
+                numeric("?123", 1.5f), Slot(key(","), 1f),
+                Slot(key("space"), 5f), Slot(key("."), 1f), Slot(key("enter"), 1.5f),
             ),
-            // SwiftKey: 123 | emoji | , | space | . | enter
+            // SwiftKey: 123 | , | space | . | enter
             SWIFTKEY to listOf(
-                numeric("123", 1f), Slot(key("switch_emoji"), 1f), Slot(key(","), 1f),
-                Slot(key("space"), 4.5f), Slot(key("."), 1f), Slot(key("enter"), 1.5f),
+                numeric("123", 1f), Slot(key(","), 1f),
+                Slot(key("space"), 5.5f), Slot(key("."), 1f), Slot(key("enter"), 1.5f),
             ),
             // Samsung (One UI 8 settings preview at 360 dp: 47 / 29.5 / 169.5 / 29.5 / 47 dp keys
             // with 5.5 dp gaps = 1.5 / 1 / 5 / 1 / 1.5 key slots): !#1 | , | space | . | enter
@@ -426,11 +443,11 @@ class StyleLayoutsTest {
             .filter { it.getKeyValue(0)?.getKind() == KeyValue.Kind.Char }
             .filter { visibleCorners(it).isNotEmpty() }
         assertThat(hinted).isEmpty()
-        // Gboard draws a dedicated emoji key between comma and space; the comma is bare.
+        // No dedicated emoji key: the pane is a corner of the comma, next to the space bar.
         val bottom = kw.rows.last().keys
         val comma = bottom.indexOfFirst { it.getKeyValue(0) == key(",") }
-        assertThat(bottom[comma + 1].getKeyValue(0)).isEqualTo(key("switch_emoji"))
-        assertThat(visibleCorners(bottom[comma])).isEmpty()
+        assertThat(bottom[comma + 1].getKeyValue(0)).isEqualTo(key("space"))
+        assertThat(visibleCorners(bottom[comma])).contains(key("switch_emoji"))
         assertWithMessage("Gboard's default has no number row").that(kw.embedded_number_row).isFalse()
     }
 
