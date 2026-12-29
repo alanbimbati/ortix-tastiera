@@ -203,6 +203,16 @@ Confronto tra due versioni: `scripts/ortix-confronta-gesti.py prima.tsv dopo.tsv
 Nei layout non c'è più un tasto emoji dedicato: si aprono scorrendo dalla virgola (nello stile iOS dal tasto `123`), e lo
 spazio lasciato libero va alla barra.
 
+## Simboli sui tasti (dalla 0.1.3)
+
+Ogni lettera del layout italiano ha un simbolo piccolo nell'angolo, nelle posizioni di Gboard italiano: cifre sulla prima fila,
+`@ # € _ & - + ( )` sulla seconda, `* " ' : ; ! ?` sulla terza. Si scrive tenendo premuto il tasto. Sulle vocali, tenendo
+premuto, il simbolo sta al centro e le accentate attorno. Le pagine `?123` e `=\<` seguono la stessa disposizione.
+
+Nel layout il simbolo è l'attributo `hint` del tasto, non uno scorrimento: i gesti brevi e lo swipe non lo vedono, e le misure
+dei gesti sono identiche alla 0.1.2. L'interruttore «Simboli sui tasti» (`symbol_hints`, acceso in partenza) lo spegne.
+Confronto con Gboard, fonti e posizioni non verificate: `docs/simboli.md`.
+
 ## Cose che l'app non fa
 
 - Non sa se Syncthing funziona, né se gli altri dispositivi hanno ricevuto i file.
