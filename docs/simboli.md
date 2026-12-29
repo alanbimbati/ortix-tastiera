@@ -26,6 +26,14 @@ di base da cui Gboard è nata, non Gboard: sono segnate «non verificata».
 Vocali: tenendo premuto compaiono insieme il simbolo al centro e le accentate attorno (à; è é; ì; ò; ù; su «e» resta anche €).
 Lasciando senza muoversi si scrive il simbolo; scorrendo, l'accentata.
 
+### Tenere premuto e swipe
+
+La soglia è la stessa di prima (600 ms) e uno swipe che parte subito non ne è toccato. Se il dito sta fermo e poi parte:
+
+- sui tasti che hanno solo il simbolo, il simbolo viene lasciato cadere e la parola si scrive;
+- sui tasti con un menu (le vocali con le accentate, e quelli con comandi come copia o taglia) la parola non parte, come nella
+  0.1.2; trascinando lontano non si scrive niente.
+
 ## Prima pagina `?123`
 
 | Fila | Gboard | 0.1.2 | 0.1.3 | Verifica |

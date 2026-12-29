@@ -2696,8 +2696,9 @@ class Pointers(
         vlog { "SUBKEY_POPOVER: release slot=$slot" }
         val hint = state?.hint
         when (slot) {
-            // Neutral zone: the corner symbol when the key has one, else nothing.
-            null -> if (hint != null) emitHint(ptr, hint, snap) else removePtr(ptr)
+            // Neutral zone: the corner symbol when the key has one. Dragged away onto nothing
+            // (a swipe started after the hold): nothing, as for a key without a symbol.
+            null -> if (hint != null && state.neutral) emitHint(ptr, hint, snap) else removePtr(ptr)
             is PopoverSlot.Default -> emitSubkeyValue(ptr, slot.value, snap)
             is PopoverSlot.Custom -> executeCustomShortSwipe(ptr, slot.mapping)
             is PopoverSlot.Empty -> {

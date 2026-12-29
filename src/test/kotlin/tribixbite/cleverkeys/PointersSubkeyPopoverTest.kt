@@ -788,6 +788,17 @@ class PointersSubkeyPopoverTest {
     }
 
     @Test
+    fun corner_holdThenDragOntoABlankCell_typesNothing() {
+        hold(key = hinted(keyE, "3"), snap = snap(assign = false))
+        moveTo(150f, 300f)  // far left, where the grid offers nothing
+        release()
+
+        assertFalse(typed("3"))
+        assertFalse(typed("e"))
+        assertTrue(ptrs.isEmpty())
+    }
+
+    @Test
     fun corner_secondFinger_typesTheHeldSymbolFirst() {
         hold(key = keyD, snap = snap(keyRepeat = false))
         pointers.onTouchDown(100f, 100f, 1, KeyboardData.Key.EMPTY.withKeyValue(0, KeyValue.makeCharKey('a')))

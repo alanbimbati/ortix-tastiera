@@ -59,6 +59,13 @@ class SubkeyPopoverState(
     var armed: Boolean = false
         private set
 
+    /**
+     * Whether the finger is still in the neutral zone. Not the same as a null [active]: a finger
+     * dragged towards a blank cell also selects nothing, and must not type [hint].
+     */
+    var neutral: Boolean = true
+        private set
+
     /** Handler `what` of the pending dwell message, -1 when none. */
     var dwellWhat: Int = -1
 
@@ -79,9 +86,11 @@ class SubkeyPopoverState(
      */
     fun track(x: Float, y: Float, now: Long): Boolean {
         if (!armed) armed = SubkeyPopoverGeometry.isArmed(restX, restY, x, y, cellWidth, cellHeight)
-        val next = if (armed) SubkeyPopoverGeometry.slotAt(
+        val under = if (armed) SubkeyPopoverGeometry.slotAt(
             x - centreX, y - centreY, cellWidth, cellHeight, neutralWidthFraction, neutralHeightFraction
-        )?.let(::selectable) else null
+        ) else null
+        neutral = under == null
+        val next = under?.let(::selectable)
         if (next == active) return false
         active = next
         activeSince = now
