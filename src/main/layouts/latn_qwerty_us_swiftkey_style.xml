@@ -18,7 +18,7 @@ What is mimicked:
   rows below. The SwiftKey-style look draws none of these hints, as SwiftKey's default
   (Appearance -> "Show gesture hints on familiar looks" shows them);
 - the second row indented by half a key; Shift and Delete 1.5 keys wide;
-- bottom row "123 | emoji | , | space | . | enter" at 1 / 1 / 1 / 4.5 / 1 / 1.5 key widths,
+- bottom row "123 | , | space | . | enter" at 1 / 1 / 5.5 / 1 / 1.5 key widths (no dedicated emoji key),
   with dictation as the comma's top swipe and ? ! on the period; the SwiftKey-style look draws
   SwiftKey's own marks for them (a small mic over the comma, ",!?" over the period — the comma
   itself stays on its own key, a layout never repeats a key).
@@ -26,8 +26,8 @@ What is mimicked:
 How the SwiftKey features map onto CleverKeys keys:
 - 123 is `switch_numeric` with a "123" label. It opens CleverKeys' own number pane; the
   SwiftKey number and symbol panes cannot be expressed by a layout file.
-- SwiftKey's hold-the-emoji-key globe becomes the emoji key's `loc change_method` corner;
-  settings, clipboard and GIF sit on its other corners.
+- A swipe right on the comma opens the emoji pane; SwiftKey's globe (`loc change_method`),
+  settings, clipboard and GIF sit on its corners.
 - Long-press symbols are swipe-up corners here (with the subkey popover on, holding the key
   also offers them).
 - Ctrl, Fn, the arrow keys and the remaining CleverKeys bottom-row keys stay reachable as
@@ -74,9 +74,8 @@ the whole appearance. Layout Manager's Theme chip can override it ("Follow globa
   </row>
   <row height="0.95">
     <key c="123:switch_numeric" nw="ctrl" ne="fn" sw="loc switch_greekmath" se="loc meta" n="loc alt" s="loc compose"/>
-    <key c="switch_emoji" nw="loc change_method" ne="config" sw="loc switch_clipboard" se="switch_gif" n="switch_back_clipboard"/>
-    <key c="," n="loc voice_typing"/>
-    <key width="4.5" c="space" n="loc switch_forward" s="loc switch_backward" w="cursor_left" e="cursor_right"/>
+    <key c="," n="loc voice_typing" e="switch_emoji" nw="loc change_method" ne="config" sw="loc switch_clipboard" se="switch_gif" s="switch_back_clipboard"/>
+    <key width="5.5" c="space" n="loc switch_forward" s="loc switch_backward" w="cursor_left" e="cursor_right"/>
     <key c="." n="\?" ne="!"/>
     <key width="1.5" c="enter" ne="action" n="up" s="down" w="left" e="right" sw="doc_home" se="doc_end"/>
   </row>
