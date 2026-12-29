@@ -72,7 +72,7 @@ class GestiFrasiTest {
                 for ((s, fretta) in listOf(1.0, 1.0, 1.6).withIndex()) {
                     val tr = dito.traccia(CtcAzProjection.project(parola)!!, fretta, riga.hashCode() * 131L + s)
                     val r = decoder.decodeDetailed(tr.x, tr.y, tr.t)
-                    val vis = CtcSurfaceForms.expand(r.candidates, lessico.display, lessico.alternates, params.lambda, 8)
+                    val vis = CtcSurfaceForms.expand(r.candidates, lessico.display, lessico.alternates, params.lambda, 8, params::frequencyScore)
                     val extra = soccorso.find(r.greedy, r.candidates.mapTo(HashSet()) { it.word })
                         .map { lessico.display[it] ?: it }
                     val (lista, punti) = CtcFuzzyRescue.mergeIntoBeam(

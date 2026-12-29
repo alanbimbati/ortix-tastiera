@@ -147,7 +147,7 @@ object CtcSlateAssembly {
         val frequency = UserWordFrequency.scaleOnto(storedFrequency, primaryCalibrationFloor, CtcLexiconMerge.MAX_FREQ)
         val l = if (candidate.length > 1) candidate.length else 1
         return candidate.ctcScore / Math.pow(l.toDouble(), primary.gamma) +
-            primary.beta * candidate.length + primary.lambda * ln(frequency + 1e-10) +
+            primary.beta * candidate.length + primary.frequencyScore(ln(frequency + 1e-10)) +
             candidate.learnedBonus + candidate.priorityBonus
     }
 

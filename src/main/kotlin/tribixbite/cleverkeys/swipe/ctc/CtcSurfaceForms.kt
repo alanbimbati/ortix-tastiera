@@ -52,6 +52,7 @@ object CtcSurfaceForms {
         alternates: Map<String, Array<CtcAlternateForm>>,
         lambda: Double,
         topK: Int,
+        frequencyScore: (Double) -> Double = { lambda * it },
     ): List<CtcCandidate> {
         if (candidates.isEmpty()) return candidates
         if (alternates.isEmpty() || candidates.none { alternates.containsKey(it.word) }) {
@@ -68,7 +69,7 @@ object CtcSurfaceForms {
             entries.add(Entry(display[c.word]?.let { c.copy(word = it) } ?: c, false, order))
             val forms = alternates[c.word] ?: continue
             for (form in forms) {
-                val score = c.finalScore - lambda * (c.logFreq - form.logFreq)
+                val score = c.finalScore - (frequencyScore(c.logFreq) - frequencyScore(form.logFreq))
                 entries.add(Entry(c.copy(word = form.word, finalScore = score, logFreq = form.logFreq), true, order))
             }
         }

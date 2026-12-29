@@ -168,7 +168,7 @@ class SwipeItalianoTest {
                 val y = DoubleArray(tr.size) { qy + (tr[it].y / H - gq.cy) * ay }
                 val t = DoubleArray(tr.size) { (tr[it].tMillis - tr[0].tMillis).toDouble() }
                 val r = decoder.decodeDetailed(x, y, t)
-                val vis = CtcSurfaceForms.expand(r.candidates, lessico.display, lessico.alternates, params.lambda, 8)
+                val vis = CtcSurfaceForms.expand(r.candidates, lessico.display, lessico.alternates, params.lambda, 8, params::frequencyScore)
                 val extra = soccorso.find(r.greedy, r.candidates.mapTo(HashSet()) { it.word })
                     .map { lessico.display[it] ?: it }
                 val (soloIt, puntiIt) = CtcFuzzyRescue.mergeIntoBeam(

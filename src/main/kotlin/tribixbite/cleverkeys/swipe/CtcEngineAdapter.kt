@@ -1057,9 +1057,10 @@ class CtcEngineAdapter(
     private fun applyCanonicalDisplay(
         candidates: List<CtcCandidate>,
         lexicon: TrieMemo,
-        lambda: Double,
-    ): List<CtcCandidate> =
-        CtcSurfaceForms.expand(candidates, lexicon.display, lexicon.alternates, lambda, TOP_K)
+        params: CtcScoringParams,
+    ): List<CtcCandidate> = CtcSurfaceForms.expand(
+        candidates, lexicon.display, lexicon.alternates, params.lambda, TOP_K, params::frequencyScore,
+    )
 
     /**
      * Applies [ContractionOverlay] with [language]'s mappings + merged-lexicon ordinals, and
@@ -1102,7 +1103,7 @@ class CtcEngineAdapter(
         lexicon: TrieMemo,
         params: CtcScoringParams,
     ): CtcDecodedSlate {
-        val expanded = applyCanonicalDisplay(candidates, lexicon, params.lambda)
+        val expanded = applyCanonicalDisplay(candidates, lexicon, params)
         val display = applyContractionDisplay(
             applyFuzzyRescue(toPredictionResult(expanded), greedy, candidates, lexicon),
             lexicon.language,

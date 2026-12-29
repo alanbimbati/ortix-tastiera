@@ -140,7 +140,7 @@ class GestiSwipeTest {
             val conti = sortedMapOf<String, IntArray>()
             for (g in gesti) {
                 val r = decoder.decodeDetailed(g.x, g.y, g.t)
-                val vis = CtcSurfaceForms.expand(r.candidates, lessico.display, lessico.alternates, params.lambda, 8)
+                val vis = CtcSurfaceForms.expand(r.candidates, lessico.display, lessico.alternates, params.lambda, 8, params::frequencyScore)
                 val extra = soccorso.find(r.greedy, r.candidates.mapTo(HashSet()) { it.word })
                     .map { lessico.display[it] ?: it }
                 val lista = CtcFuzzyRescue.mergeIntoBeam(
