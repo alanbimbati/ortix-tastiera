@@ -1,11 +1,17 @@
 # Ortix Tastiera
 
+> **Fork modificato e non ufficiale di [CleverKeys](https://github.com/tribixbite/CleverKeys).**
+> **A modified, unofficial fork of [CleverKeys](https://github.com/tribixbite/CleverKeys)** by tribixbite, itself derived
+> from [Unexpected Keyboard](https://github.com/Julow/Unexpected-Keyboard) by Jules Aguillon (GPL-3.0): a private Android
+> keyboard with Italian swipe typing and settings shared through a folder. No internet permission, no Google Play Services.
+> APK: [releases](https://github.com/alanbimbati/ortix-tastiera/releases).
+
 Tastiera Android privata con scrittura a scorrimento e impostazioni condivise attraverso una
 cartella (per esempio di Syncthing). Nessun permesso internet, nessun Google Play Services.
 
 Versione modificata di [CleverKeys](https://github.com/tribixbite/CleverKeys) 2.0.0 di tribixbite,
 a sua volta derivata da Unexpected Keyboard di Jules Aguillon. Licenza GPL-3.0 (vedi `LICENSE` e
-`NOTICE`). Il progetto è in `docs/progetto.md`, i risultati in `consegna/RAPPORTO.md`.
+`NOTICE`). Il progetto è in `docs/progetto.md`.
 
 Qui sotto resta il testo originale di CleverKeys, che descrive l'app di partenza.
 
