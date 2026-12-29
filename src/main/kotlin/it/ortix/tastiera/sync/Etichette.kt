@@ -70,6 +70,7 @@ internal object Etichette {
         "look_motion_twinkle" to R.string.appearance_look_motion_twinkle_title,
         "look_scene_true_black" to R.string.appearance_look_scene_true_black_title,
         "look_show_hints" to R.string.appearance_look_show_hints_title,
+        "symbol_hints" to R.string.ortix_symbol_hints,
         "look_space_language" to R.string.appearance_look_space_language_title,
         "next_word_prediction_enabled" to R.string.input_next_word_title,
         "next_word_use_learned" to R.string.privacy_next_word_use_learned_title,

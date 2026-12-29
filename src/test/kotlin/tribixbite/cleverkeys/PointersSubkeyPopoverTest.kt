@@ -62,6 +62,7 @@ class PointersSubkeyPopoverTest {
 
     private fun snap(
         popover: Boolean = true, keyRepeat: Boolean = true, swipeTyping: Boolean = false, assign: Boolean = true,
+        hints: Boolean = true,
     ): ConfigSnapshot =
         testConfigSnapshot(
             keyrepeat_enabled = keyRepeat,
@@ -69,6 +70,7 @@ class PointersSubkeyPopoverTest {
             swipe_typing_enabled = swipeTyping,
             subkey_popover_enabled = popover,
             subkey_popover_assign = assign,
+            symbol_hints = hints,
             subkey_popover_neutral_width = 60,
             subkey_popover_neutral_height = 60,
         )
@@ -729,6 +731,69 @@ class PointersSubkeyPopoverTest {
     /** The constructor's scope, which [allocate] skipped. */
     private fun injectScope() = setField(pointers, "scope",
         kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.SupervisorJob()))
+
+    // ------------------------------------------------------------------ corner symbols (Ortix)
+
+    private fun hinted(key: KeyboardData.Key, hint: String) = KeyboardData.Key(
+        key.keys, null, 0, 1f, 0f, null, null, KeyValue.makeStringKey(hint),
+    )
+
+    private val keyD = hinted(KeyboardData.Key.EMPTY.withKeyValue(0, KeyValue.makeCharKey('d')), "€")
+
+    @Test
+    fun corner_holdAndRelease_typesTheSymbolOnly() {
+        hold(key = keyD, snap = snap(swipeTyping = true), flags = Pointers.FLAG_P_DEFERRED_DOWN)
+        assertEquals("€", handler.shown!!.keyLabel)
+        release()
+
+        assertTrue(typed("€"))
+        assertFalse(typed("d"))
+        assertTrue(ptrs.isEmpty())
+    }
+
+    @Test
+    fun corner_pauseThenMove_isStillAnOrdinaryPress() {
+        val ptr = hold(key = keyD, snap = snap(swipeTyping = true), flags = Pointers.FLAG_P_DEFERRED_DOWN)
+        assertFalse("arming must not take the press", ptr.hasFlagsAny(Pointers.FLAG_P_POPOVER_MODE))
+        assertTrue("the swipe stays deferred", ptr.hasFlagsAny(Pointers.FLAG_P_DEFERRED_DOWN))
+        moveTo(580f, 300f)
+
+        assertNull("the symbol is dropped", ptr.popover)
+        assertFalse(typed("€"))
+    }
+
+    @Test
+    fun corner_switchedOff_leavesTheHoldAsBefore() {
+        hold(key = keyD, snap = snap(hints = false, keyRepeat = false, assign = false))
+        assertNull(handler.shown)
+        release()
+
+        assertFalse(typed("€"))
+    }
+
+    @Test
+    fun corner_onAVowel_neutralReleaseTypesTheSymbol_andTheAccentStaysReachable() {
+        val keyEh = hinted(keyE, "3")
+        hold(key = keyEh)
+        assertTrue("the symbol's own slot is not repeated", handler.shown!!.slot(SwipeDirection.NE) is PopoverSlot.Empty)
+        release()
+        assertTrue(typed("3"))
+
+        handler.ups.clear()
+        hold(key = keyEh, snap = snap(assign = false))
+        moveTo(500f, 150f)  // straight up: é
+        release()
+        assertTrue(typed("é"))
+        assertFalse(typed("3"))
+    }
+
+    @Test
+    fun corner_secondFinger_typesTheHeldSymbolFirst() {
+        hold(key = keyD, snap = snap(keyRepeat = false))
+        pointers.onTouchDown(100f, 100f, 1, KeyboardData.Key.EMPTY.withKeyValue(0, KeyValue.makeCharKey('a')))
+
+        assertEquals("€", handler.ups.first()?.getString())
+    }
 
     private class RecordingHandler : Pointers.IPointerEventHandler {
         val ups = mutableListOf<KeyValue?>()

@@ -127,6 +127,8 @@ data class ConfigSnapshot(
     val secondary_label_size_scale: Float,
     /** Appearance → "Show gesture hints on familiar looks" (keyboard looks hide corner labels). */
     val look_show_hints: Boolean = false,
+    /** Ortix: letters show a corner symbol typed by holding them (`symbol_hints`). */
+    val symbol_hints: Boolean = true,
     /** Looks draw their product's key-press preview (`look_key_preview`). */
     val look_key_preview: Boolean = true,
     /** Looks print the language on the space bar (`look_space_language`, Samsung-style). */

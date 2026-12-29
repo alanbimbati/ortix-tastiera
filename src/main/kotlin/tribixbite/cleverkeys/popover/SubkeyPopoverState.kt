@@ -39,6 +39,10 @@ class SubkeyPopoverState(
     val openedAt: Long,
     /** The user wants to assign and edit shortcuts here; otherwise only what the key has is offered. */
     val offersEditing: Boolean = true,
+    /** Typed by a release in the neutral zone (the key's corner symbol); null = nothing. */
+    val hint: tribixbite.cleverkeys.KeyValue? = null,
+    /** Only [hint] is offered and the press is still an ordinary one ([Pointers] arms it). */
+    val armedOnly: Boolean = false,
 ) {
     /** Whether empty slots show a "+" and resting on a slot opens its edit screen. */
     val assignable: Boolean get() = keyCode != null && offersEditing

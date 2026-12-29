@@ -331,7 +331,13 @@ class KeyboardData private constructor(
          * Per-key styling from the XML (`<key>` attributes over its `<row>`'s), or null. Drawing
          * only: the key's cell, hit-testing and swipe key centres ignore it ([KeyStyles.frame]).
          */
-        val style: KeyStyle? = null
+        val style: KeyStyle? = null,
+        /**
+         * The `hint` attribute: what holding the key types when the finger does not move to another
+         * choice. Not a swipe: short gestures and swipe typing never see it. A hint equal to the
+         * centre value (symbol pages) only keeps the base reachable in the popover and is not drawn.
+         */
+        val hint: KeyValue? = null
     ) {
         /** Whether key at [index] as [flag]. */
         fun keyHasFlag(index: Int, flag: Int): Boolean =
@@ -339,7 +345,7 @@ class KeyboardData private constructor(
 
         /** New key with the width multiplied by 's'. */
         fun scaleWidth(s: Float): Key =
-            Key(keys, anticircle, keysflags, width * s, shift, indication, style)
+            Key(keys, anticircle, keysflags, width * s, shift, indication, style, hint)
 
         fun getKeys(dst: MutableMap<KeyValue, KeyPos>, row: Int, col: Int) {
             for (i in keys.indices) {
@@ -355,11 +361,11 @@ class KeyboardData private constructor(
             val ks = keys.toMutableList()
             ks[i] = kv
             val flags = keysflags and (ALL_FLAGS shl i).inv()
-            return Key(ks, anticircle, flags, width, shift, indication, style)
+            return Key(ks, anticircle, flags, width, shift, indication, style, hint)
         }
 
         fun withShift(s: Float): Key =
-            Key(keys, anticircle, keysflags, width, s, indication, style)
+            Key(keys, anticircle, keysflags, width, s, indication, style, hint)
 
         fun hasValue(kv: KeyValue): Boolean {
             for (i in keys.indices) {
@@ -447,12 +453,13 @@ class KeyboardData private constructor(
                 val width = attribute_float(parser, "width", 1f)
                 val shift = attribute_float(parser, "shift", 0f)
                 val indication = parser.getAttributeValue(null, "indication")
+                val hint = parse_nonloc_key_attr(parser, "hint")
                 // Per-key styling over the row's (KeyStyle precedence: key > row).
                 val own = KeyStyles.parse("key", { parser.getAttributeValue(null, it) }, problems)
                 val style = own?.over(rowStyle) ?: rowStyle
                 while (parser.next() != XmlPullParser.END_TAG)
                     continue
-                return Key(ks.toList(), anticircle, keysflags, maxOf(width, 0f), maxOf(shift, 0f), indication, style)
+                return Key(ks.toList(), anticircle, keysflags, maxOf(width, 0f), maxOf(shift, 0f), indication, style, hint)
             }
         }
     }
@@ -472,7 +479,7 @@ class KeyboardData private constructor(
                 else
                     null
             }
-            return Key(ks, k.anticircle, k.keysflags, k.width, k.shift, k.indication, k.style)
+            return Key(ks, k.anticircle, k.keysflags, k.width, k.shift, k.indication, k.style, k.hint?.let { apply(it, false) })
         }
     }
 

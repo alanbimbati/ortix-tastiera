@@ -1,25 +1,49 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Ortix: pagina 1/2 di ?123, derivata da symbols_samsung_1.xml (CleverKeys). -->
+<!-- Ortix: pagina 1/2 dei simboli, con le posizioni di Gboard italiano (docs/simboli.md).
+Come il tasto 12/34 di Gboard, 1234 apre il tastierino.
+Tenendo premuto un simbolo compaiono le varianti; lasciando senza muoversi si scrive il simbolo. -->
 <keyboard bottom_row="false" symbols="symbols_ortix_2">
   <row>
-    <key c="1"/><key c="2"/><key c="3"/><key c="4"/><key c="5"/><key c="6"/><key c="7"/><key c="8"/><key c="9"/><key c="0"/>
+    <key c="1" hint="1" n="¹" nw="½" ne="⅓" w="¼" e="⅛"/>
+    <key c="2" hint="2" n="²" nw="⅔"/>
+    <key c="3" hint="3" n="³" nw="¾" ne="⅜"/>
+    <key c="4" hint="4" n="⁴"/>
+    <key c="5" hint="5" n="⅝"/>
+    <key c="6"/>
+    <key c="7" hint="7" n="⅞"/>
+    <key c="8"/>
+    <key c="9"/>
+    <key c="0" hint="0" n="ⁿ" nw="∅"/>
   </row>
   <row>
-    <key c="+"/><key c="×"/><key c="÷"/><key c="="/><key c="/"/><key c="_"/><key c="&lt;"/><key c="&gt;"/><key c="["/><key c="]"/>
+    <key c="\@"/>
+    <key c="\#" hint="\#" n="№"/>
+    <key c="€" hint="€" n="$" nw="¢" ne="£" w="¥" e="₱"/>
+    <key c="_"/>
+    <key c="&amp;"/>
+    <key c="-" hint="-" n="_" nw="–" ne="—" w="·"/>
+    <key c="+" hint="+" n="±"/>
+    <key c="(" hint="(" n="&lt;" nw="{" ne="["/>
+    <key c=")" hint=")" n="&gt;" nw="}" ne="]"/>
+    <key c="/"/>
   </row>
   <row>
-    <key c="!"/><key c="\@"/><key c="\#"/><key c="€" n="$"/><key c="%"/><key c="^"/><key c="&amp;"/><key c="*"/><key c="("/><key c=")"/>
-  </row>
-  <row>
-    <key width="1.35" c="1/2:switch_symbols"/>
-    <key shift="0.15" c="-"/><key c="'"/><key c="&quot;"/><key c=":"/><key c=";"/><key c=","/><key c="\?"/>
-    <key shift="0.15" width="1.35" c="backspace" nw="delete_last_word" ne="delete"/>
+    <key width="1.5" c="=\&lt;:switch_symbols"/>
+    <key c="*" hint="*" n="†" nw="‡" ne="★"/>
+    <key c="&quot;" hint="&quot;" n="“" nw="”" ne="„" w="«" e="»"/>
+    <key c="'" hint="'" n="‘" nw="’" ne="‚" w="‹" e="›"/>
+    <key c=":"/>
+    <key c=";"/>
+    <key c="!" hint="!" n="¡"/>
+    <key c="\?" hint="\?" n="¿" nw="‽"/>
+    <key width="1.5" c="backspace" nw="delete_last_word" ne="delete"/>
   </row>
   <row height="0.95">
-    <key width="1.5" c="switch_text" ne="switch_numeric"/>
-    <key c="," n="switch_emoji"/>
-    <key width="5" c="space" n="loc switch_forward" s="loc switch_backward" w="cursor_left" e="cursor_right"/>
-    <key c="."/>
+    <key width="1.5" c="switch_text"/>
+    <key c="," n="switch_emoji" ne="config" sw="loc switch_clipboard" se="switch_gif"/>
+    <key c="1234:switch_numeric"/>
+    <key width="4" c="space" n="loc switch_forward" s="loc switch_backward" w="cursor_left" e="cursor_right"/>
+    <key c="." hint="." n="…"/>
     <key width="1.5" c="enter" ne="action"/>
   </row>
 </keyboard>

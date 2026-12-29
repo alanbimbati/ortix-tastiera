@@ -316,6 +316,16 @@ internal fun SettingsActivity.AppearanceSection() {
                     }
                 )
 
+                SettingsSwitch(
+                    title = stringResource(R.string.ortix_symbol_hints),
+                    description = stringResource(R.string.ortix_symbol_hints_desc),
+                    checked = symbolHints,
+                    onCheckedChange = {
+                        symbolHints = it
+                        saveSetting("symbol_hints", it)
+                    }
+                )
+
                 // Looks show their product's key-press preview (LookPreviewPolicy); this turns
                 // it off. Non-look themes never draw one.
                 SettingsSwitch(

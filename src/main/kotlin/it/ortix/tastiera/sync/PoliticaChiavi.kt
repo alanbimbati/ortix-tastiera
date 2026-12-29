@@ -27,7 +27,7 @@ object PoliticaChiavi {
     val TEMA = setOf(
         "theme", "label_brightness", "keyboard_opacity", "key_opacity", "key_activated_opacity",
         "key_border_opacity", "border_config", "custom_border_radius", "custom_border_line_width",
-        "look_show_hints", "look_key_preview", "look_space_language", "look_backdrop_motion",
+        "look_show_hints", "symbol_hints", "look_key_preview", "look_space_language", "look_backdrop_motion",
         "look_motion_speed", "look_motion_intensity", "look_motion_twinkle", "look_motion_resume_ms",
         "look_motion_idle_s", "look_scene_true_black", "suggestion_bar_opacity",
         "swipe_trail_enabled", "swipe_trail_effect", "swipe_trail_color", "swipe_trail_width",

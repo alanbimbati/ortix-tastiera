@@ -58,6 +58,8 @@ object Defaults {
     const val BORDER_CONFIG = false
     /** Appearance → "Show gesture hints on familiar looks": off = a look decides its legends. */
     const val LOOK_SHOW_HINTS = false
+    /** Ortix: "Simboli sui tasti" (`symbol_hints`), the corner symbol typed by holding a letter. */
+    const val SYMBOL_HINTS = true
     /** Looks draw their product's key-press preview (LookPreviewPolicy); on by default. */
     const val LOOK_KEY_PREVIEW = true
     /** Looks that print the language on the space bar (Samsung-style) do so; on by default. */
@@ -1408,6 +1410,7 @@ class Config private constructor(
     @JvmField var borderConfig = Defaults.BORDER_CONFIG
     /** Draw every corner label even while a keyboard look hides them (LookLegendPolicy). */
     @JvmField var look_show_hints = Defaults.LOOK_SHOW_HINTS
+    @JvmField var symbol_hints = Defaults.SYMBOL_HINTS
     @JvmField var look_key_preview = Defaults.LOOK_KEY_PREVIEW
     @JvmField var look_space_language = Defaults.LOOK_SPACE_LANGUAGE
     @JvmField var look_backdrop_motion = Defaults.LOOK_BACKDROP_MOTION
@@ -1791,6 +1794,7 @@ class Config private constructor(
 
         borderConfig = safeGetBoolean(_prefs, "border_config", Defaults.BORDER_CONFIG)
         look_show_hints = safeGetBoolean(_prefs, "look_show_hints", Defaults.LOOK_SHOW_HINTS)
+        symbol_hints = safeGetBoolean(_prefs, "symbol_hints", Defaults.SYMBOL_HINTS)
         look_key_preview = safeGetBoolean(_prefs, "look_key_preview", Defaults.LOOK_KEY_PREVIEW)
         look_space_language = safeGetBoolean(_prefs, "look_space_language", Defaults.LOOK_SPACE_LANGUAGE)
         look_backdrop_motion = safeGetBoolean(_prefs, "look_backdrop_motion", Defaults.LOOK_BACKDROP_MOTION)
@@ -2155,6 +2159,7 @@ class Config private constructor(
         sublabelTextSize = sublabelTextSize,
         secondary_label_size_scale = secondary_label_size_scale,
         look_show_hints = look_show_hints,
+        symbol_hints = symbol_hints,
         look_key_preview = look_key_preview,
         look_space_language = look_space_language,
         look_backdrop_motion = look_backdrop_motion,

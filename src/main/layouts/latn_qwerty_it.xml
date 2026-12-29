@@ -3,42 +3,44 @@
 Tre righe di lettere pulite, cifre in alto a destra. Le accentate stanno sulla loro vocale: un
 piccolo scorrimento verso l'alto scrive à è ì ò ù (le più usate), verso l'alto a sinistra é.
 Tenendo premuto il tasto si vedono tutte. L'apostrofo è sulla virgola, verso l'alto.
+Ogni lettera ha un simbolo piccolo nell'angolo (attributo hint), come in Gboard italiano: si scrive
+tenendo premuto. Vedi docs/simboli.md. Non è uno scorrimento: lo swipe non cambia.
 Niente tasto emoji: le emoji si aprono scorrendo dalla virgola verso destra, dove stanno anche impostazioni,
 appunti, GIF e scelta della tastiera.
 Derivato da latn_qwerty_us_gboard_style.xml (CleverKeys). -->
 <keyboard name="QWERTY (Italiano)" script="latin" symbols="symbols_ortix_1" bottom_row="false">
   <row>
-    <key c="q" ne="1"/>
-    <key c="w" ne="2"/>
-    <key c="e" n="è" nw="é" ne="3" se="€"/>
-    <key c="r" ne="4"/>
-    <key c="t" ne="5"/>
-    <key c="y" ne="6"/>
-    <key c="u" n="ù" ne="7"/>
-    <key c="i" n="ì" ne="8"/>
-    <key c="o" n="ò" ne="9"/>
-    <key c="p" ne="0"/>
+    <key c="q" hint="1" ne="1"/>
+    <key c="w" hint="2" ne="2"/>
+    <key c="e" hint="3" n="è" nw="é" ne="3" se="€"/>
+    <key c="r" hint="4" ne="4"/>
+    <key c="t" hint="5" ne="5"/>
+    <key c="y" hint="6" ne="6"/>
+    <key c="u" hint="7" n="ù" ne="7"/>
+    <key c="i" hint="8" n="ì" ne="8"/>
+    <key c="o" hint="9" n="ò" ne="9"/>
+    <key c="p" hint="0" ne="0"/>
   </row>
   <row>
-    <key shift="0.5" c="a" n="à"/>
-    <key c="s" sw="loc ß"/>
-    <key c="d"/>
-    <key c="f"/>
-    <key c="g"/>
-    <key c="h"/>
-    <key c="j"/>
-    <key c="k"/>
-    <key c="l"/>
+    <key shift="0.5" c="a" hint="\@" n="à"/>
+    <key c="s" hint="\#" sw="loc ß"/>
+    <key c="d" hint="€"/>
+    <key c="f" hint="_"/>
+    <key c="g" hint="&amp;"/>
+    <key c="h" hint="-"/>
+    <key c="j" hint="+"/>
+    <key c="k" hint="("/>
+    <key c="l" hint=")"/>
   </row>
   <row>
     <key width="1.5" c="shift" nw="home" ne="end" se="loc tab" n="capslock"/>
-    <key c="z"/>
-    <key c="x" ne="loc †"/>
-    <key c="c"/>
-    <key c="v"/>
-    <key c="b"/>
-    <key c="n"/>
-    <key c="m"/>
+    <key c="z" hint="*"/>
+    <key c="x" hint="&quot;" ne="loc †"/>
+    <key c="c" hint="'"/>
+    <key c="v" hint=":"/>
+    <key c="b" hint=";"/>
+    <key c="n" hint="!"/>
+    <key c="m" hint="\?"/>
     <key width="1.5" c="backspace" nw="delete_last_word" ne="delete" sw="loc esc" se="loc menu" n="loc page_up" s="loc page_down"/>
   </row>
   <row height="0.95">

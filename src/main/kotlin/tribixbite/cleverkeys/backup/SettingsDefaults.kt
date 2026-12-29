@@ -64,6 +64,7 @@ internal val SETTINGS_DEFAULTS: Map<String, PrefValue> = mapOf(
     "key_horizontal_margin" to PrefValue.FloatV(Defaults.KEY_HORIZONTAL_MARGIN),
     "border_config" to PrefValue.Bool(Defaults.BORDER_CONFIG),
     "look_show_hints" to PrefValue.Bool(Defaults.LOOK_SHOW_HINTS),
+    "symbol_hints" to PrefValue.Bool(Defaults.SYMBOL_HINTS),
     "look_key_preview" to PrefValue.Bool(Defaults.LOOK_KEY_PREVIEW),
     "look_space_language" to PrefValue.Bool(Defaults.LOOK_SPACE_LANGUAGE),
     "look_backdrop_motion" to PrefValue.Bool(Defaults.LOOK_BACKDROP_MOTION),

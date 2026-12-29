@@ -551,6 +551,15 @@ class Pointers(
             return
         }
 
+        // An armed corner symbol: the finger held still and lifted where it was.
+        ptr.popover?.takeIf { it.armedOnly }?.let { armed ->
+            closeSubkeyPopover(ptr)
+            trace?.resolve(GestureOutcome.POPOVER)
+            emitHint(ptr, armed.hint!!, snap)
+            _handler.onPointerFlagsChanged(null)
+            return
+        }
+
         // Subkey popover: the release resolves whatever slot is selected (or nothing).
         if (ptr.hasFlagsAny(FLAG_P_POPOVER_MODE)) {
             trace?.resolve(GestureOutcome.POPOVER)
@@ -1197,7 +1206,13 @@ class Pointers(
         // 2026-10-08). Its pointer keeps FLAG_P_POPOVER_MODE with no state, so its moves select
         // nothing and its release is inert (finishSubkeyPopover with no slot: nothing typed,
         // no latch cleared). The new finger then behaves as a normal second pointer.
-        for (p in _ptrs) if (p.popover != null) closeSubkeyPopover(p)
+        // A held corner symbol with no other choice selected is typed first (fast typing rolls over).
+        for (p in _ptrs.toList()) {
+            val open = p.popover ?: continue
+            closeSubkeyPopover(p)
+            val hint = open.hint
+            if (hint != null && open.active == null) emitHint(p, hint, p.snap)
+        }
 
         // ARC-072 CAPTURE POINT. This is the one place a gesture reads the live config:
         // every later decision for this pointer — here, in onTouchMove, in onTouchUp and in
@@ -1609,6 +1624,13 @@ class Pointers(
         if (ptr.hasFlagsAny(FLAG_P_SWIPE_TYPING)) {
             _handler.onSwipeMove(x, y, _swipeRecognizer)
             return
+        }
+
+        // An armed corner symbol gives way to any real movement (short swipe or word).
+        if (ptr.popover?.armedOnly == true &&
+            ptr.farthestFromDown >= shortGestureMinDistancePx(ptr.key, snap)
+        ) {
+            closeSubkeyPopover(ptr)
         }
 
         // Subkey popover: movement only moves the selection — no swipe path, slider or gesture.
@@ -2393,6 +2415,18 @@ class Pointers(
             return
         }
 
+        // Ortix: a key with a corner symbol and nothing else to choose only arms it: the press
+        // stays an ordinary one, so a finger that pauses and then swipes still writes its word.
+        if (ptr.popover != null) return
+        val hint = holdHint(ptr, snap)
+        if (hint != null && !ptr.hasFlagsAny(FLAG_P_LATCHABLE) &&
+            (!snap.subkey_popover_enabled || _handler.isTouchExplorationEnabled() ||
+                !hasHoldChoices(ptr, hint))
+        ) {
+            armHint(ptr, hint, snap)
+            return
+        }
+
         // Hold-then-select subkey popover: replaces key repeat on the keys it applies to.
         // The stillness test above already holds for every key the popover opens on.
         if (snap.subkey_popover_enabled && tryOpenSubkeyPopover(ptr, snap)) {
@@ -2524,22 +2558,21 @@ class Pointers(
 
         val rawCode = ptr.key.keys[0]?.getString()?.lowercase() ?: ""
         val keyCode = rawCode.takeIf { ShortSwipeCustomizationManager.isMappableKeyCode(it) }
-        val slots = SubkeyPopoverSlots.resolve(
-            defaultAt = { dir -> _handler.modifyKey(ptr.key.keys[dir.subLabelIndex], ptr.modifiers) },
-            customAt = { dir -> keyCode?.let { _customSwipeManager.getMapping(it, dir) } },
-        )
+        val hint = holdHint(ptr, snap)
+        val slots = popoverSlots(ptr, keyCode, hint)
         // A key with nothing to show and nothing assignable keeps its old hold (repeat). A modifier
         // with nothing to show (an Alt or Meta key added to a layout) keeps its lock: an empty grid
         // in place of the hold that locks it would look like a hold that does nothing. A command
         // key with nothing to show keeps its hold too: on Esc or ABC an empty grid would only
         // swallow a slow press.
-        if (slots.all { it is PopoverSlot.Empty } &&
+        if (hint == null && slots.all { it is PopoverSlot.Empty } &&
             (keyCode == null || !snap.subkey_popover_assign || isPopoverModifier(value) || isPopoverCommandKey(value))) return false
         val state = SubkeyPopoverState(
             keyCode = keyCode,
-            keyLabel = value.getString(),
-            keyLabelUsesKeyFont = value.hasFlagsAny(KeyValue.FLAG_KEY_FONT),
+            keyLabel = (hint ?: value).getString(),
+            keyLabelUsesKeyFont = (hint ?: value).hasFlagsAny(KeyValue.FLAG_KEY_FONT),
             slots = slots,
+            hint = hint,
             restX = ptr.lastX,
             restY = ptr.lastY,
             centreX = SubkeyPopoverGeometry.gridCentre(ptr.lastX, metrics.cellWidth, metrics.viewWidth),
@@ -2560,6 +2593,70 @@ class Pointers(
         _handler.onSubkeyPopoverShow(state)
         _handler.onPointerFlagsChanged(HapticEvent.LONG_PRESS)
         return true
+    }
+
+    /** The symbol a hold on [ptr]'s key types (`hint`), or null: not on this key, or switched off. */
+    private fun holdHint(ptr: Pointer, snap: ConfigSnapshot): KeyValue? {
+        val hint = ptr.key.hint ?: return null
+        // A hint equal to the key itself is a symbol page's base value, not a corner symbol.
+        if (hint != ptr.key.keys[0] && !snap.symbol_hints) return null
+        return _handler.modifyKey(hint, ptr.modifiers)
+    }
+
+    private fun popoverSlots(ptr: Pointer, keyCode: String?, hint: KeyValue?): List<PopoverSlot> {
+        val slots = SubkeyPopoverSlots.resolve(
+            defaultAt = { dir -> _handler.modifyKey(ptr.key.keys[dir.subLabelIndex], ptr.modifiers) },
+            customAt = { dir -> keyCode?.let { _customSwipeManager.getMapping(it, dir) } },
+        )
+        // The symbol sits in the centre: its own slot (the top row's digit) would repeat it.
+        return if (hint == null) slots else slots.map {
+            if (it is PopoverSlot.Default && it.value == hint) PopoverSlot.Empty(it.direction, false) else it
+        }
+    }
+
+    /** Whether the popover would offer anything besides [hint] (accents, variants, mappings). */
+    private fun hasHoldChoices(ptr: Pointer, hint: KeyValue): Boolean {
+        val code = (ptr.key.keys[0]?.getString()?.lowercase() ?: "")
+            .takeIf { ShortSwipeCustomizationManager.isMappableKeyCode(it) }
+        return popoverSlots(ptr, code, hint).any { it !is PopoverSlot.Empty }
+    }
+
+    /**
+     * Show [hint] over the key and remember it for the release. No flag changes and the swipe path
+     * keeps running: [onTouchMove] drops it as soon as the finger travels a short-swipe distance.
+     */
+    private fun armHint(ptr: Pointer, hint: KeyValue, snap: ConfigSnapshot) {
+        val metrics = _handler.subkeyPopoverMetrics(ptr.key)
+        val state = SubkeyPopoverState(
+            keyCode = null,
+            keyLabel = hint.getString(),
+            keyLabelUsesKeyFont = hint.hasFlagsAny(KeyValue.FLAG_KEY_FONT),
+            slots = SubkeyPopoverSlots.resolve({ null }, { null }),
+            restX = ptr.lastX,
+            restY = ptr.lastY,
+            centreX = if (metrics == null) ptr.lastX else
+                SubkeyPopoverGeometry.gridCentre(ptr.lastX, metrics.cellWidth, metrics.viewWidth),
+            centreY = if (metrics == null) ptr.lastY else
+                SubkeyPopoverGeometry.gridCentre(ptr.lastY, metrics.cellHeight, metrics.viewHeight),
+            cellWidth = metrics?.cellWidth ?: 1f,
+            cellHeight = metrics?.cellHeight ?: 1f,
+            neutralWidthFraction = snap.subkey_popover_neutral_width / 100f,
+            neutralHeightFraction = snap.subkey_popover_neutral_height / 100f,
+            openedAt = SubkeyPopoverState.now(),
+            offersEditing = false,
+            hint = hint,
+            armedOnly = true,
+        )
+        ptr.popover = state
+        _handler.onSubkeyPopoverShow(state)
+        _handler.onPointerFlagsChanged(HapticEvent.LONG_PRESS)
+    }
+
+    /** Type an armed or centred hint and retire [ptr]; it is never a word or a tap. */
+    private fun emitHint(ptr: Pointer, hint: KeyValue, snap: ConfigSnapshot) {
+        ptr.flags = ptr.flags and FLAG_P_DEFERRED_DOWN.inv()
+        if (snap.swipe_typing_enabled) resetSwipePathFor(ptr)
+        emitSubkeyValue(ptr, hint, snap)
     }
 
     private fun updateSubkeyPopover(ptr: Pointer, x: Float, y: Float) {
@@ -2597,8 +2694,10 @@ class Pointers(
         closeSubkeyPopover(ptr)
         val slot = state?.slot(state.active)
         vlog { "SUBKEY_POPOVER: release slot=$slot" }
+        val hint = state?.hint
         when (slot) {
-            null -> removePtr(ptr)  // neutral zone: nothing
+            // Neutral zone: the corner symbol when the key has one, else nothing.
+            null -> if (hint != null) emitHint(ptr, hint, snap) else removePtr(ptr)
             is PopoverSlot.Default -> emitSubkeyValue(ptr, slot.value, snap)
             is PopoverSlot.Custom -> executeCustomShortSwipe(ptr, slot.mapping)
             is PopoverSlot.Empty -> {

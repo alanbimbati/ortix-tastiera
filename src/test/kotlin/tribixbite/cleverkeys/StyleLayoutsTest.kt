@@ -146,9 +146,10 @@ class StyleLayoutsTest {
         val second = parse(requireNotNull(first.symbols_pane))
         assertThat(second.symbols_pane).isEqualTo(letters.symbols_pane)
         assertThat(centres(first, 0).joinToString("") { it.getString() }).isEqualTo("1234567890")
-        assertThat(centres(first, 2).map { it.getString() }).containsAtLeast("@", "#", "€", "%")
+        assertThat(centres(first, 1).map { it.getString() }).containsAtLeast("@", "#", "€").inOrder()
+        assertThat(centres(second, 2).map { it.getString() }).contains("%")
         for (page in listOf(first, second)) {
-            assertThat(centres(page, 4).first()).isEqualTo(key("switch_text"))
+            assertThat(centres(page, 3).first()).isEqualTo(key("switch_text"))
         }
     }
 

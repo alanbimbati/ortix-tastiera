@@ -63,6 +63,8 @@ class SubkeyPopoverRenderer {
         val cw = state.cellWidth
         val ch = state.cellHeight
 
+        if (state.armedOnly) return drawArmed(canvas, state, open, openT < 1f, theme, keyPaints)
+
         // Scrim: dims the keyboard behind, focusing the grid.
         scrimPaint.color = Color.argb((SCRIM_ALPHA * open).toInt(), 0, 0, 0)
         canvas.drawPaint(scrimPaint)
@@ -91,8 +93,18 @@ class SubkeyPopoverRenderer {
         strokePaint.strokeWidth = max(1f, min(cw, ch) * 0.02f)
         strokePaint.color = withAlpha(theme.subLabelColor, (NEUTRAL_OUTLINE_ALPHA * open).toInt())
         canvas.drawRoundRect(rect, radius, radius, strokePaint)
+        // With a corner symbol the centre is a choice: filled and full strength while selected.
+        val centreSelected = state.hint != null && state.active == null
+        if (centreSelected) {
+            panelPaint.color = withAlpha(look?.selected ?: theme.activatedColor, (255 * open).toInt())
+            canvas.drawRoundRect(rect, radius, radius, panelPaint)
+        }
+        val centreColor = when {
+            centreSelected -> withAlpha(look?.selectedLabel ?: theme.colorKey, (255 * open).toInt())
+            else -> withAlpha(look?.label ?: theme.labelColor, (CENTRE_LABEL_ALPHA * open).toInt())
+        }
         drawText(canvas, keyPaints, state.keyLabel, state.keyLabelUsesKeyFont, state.centreX, state.centreY,
-            cw, ch * 0.34f, withAlpha(look?.label ?: theme.labelColor, (CENTRE_LABEL_ALPHA * open).toInt()))
+            cw, ch * 0.34f, centreColor)
 
         // Slots, the selected one last so it draws above its neighbours when enlarged.
         var animating = openT < 1f || selectT < 1f
@@ -108,6 +120,24 @@ class SubkeyPopoverRenderer {
             }
         }
         canvas.restore()
+        return animating
+    }
+
+    /** Only the corner symbol, in one selected cell just above the finger: no scrim, no grid. */
+    private fun drawArmed(
+        canvas: Canvas, state: SubkeyPopoverState, open: Float, animating: Boolean,
+        theme: Theme, keyPaints: Theme.Computed.Key,
+    ): Boolean {
+        val cw = state.cellWidth
+        val ch = state.cellHeight
+        val cx = state.restX.coerceIn(cw / 2f, max(cw / 2f, canvas.width - cw / 2f))
+        val cy = max(ch / 2f, state.restY - ch)
+        rect.set(cx - cw / 2f, cy - ch / 2f, cx + cw / 2f, cy + ch / 2f)
+        val look = theme.lookPopupColors
+        panelPaint.color = withAlpha(look?.selected ?: theme.activatedColor, (255 * open).toInt())
+        canvas.drawRoundRect(rect, min(cw, ch) * CORNER, min(cw, ch) * CORNER, panelPaint)
+        drawText(canvas, keyPaints, state.keyLabel, state.keyLabelUsesKeyFont, cx, cy, cw, ch * 0.5f,
+            withAlpha(look?.selectedLabel ?: theme.colorKey, (255 * open).toInt()))
         return animating
     }
 

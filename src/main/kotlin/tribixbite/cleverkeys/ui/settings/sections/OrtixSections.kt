@@ -97,6 +97,15 @@ internal fun SettingsActivity.Essenziali() {
             saveSetting("autocorrect_enabled", it)
         }
     )
+    SettingsSwitch(
+        title = stringResource(R.string.ortix_symbol_hints),
+        description = stringResource(R.string.ortix_symbol_hints_desc),
+        checked = symbolHints,
+        onCheckedChange = {
+            symbolHints = it
+            saveSetting("symbol_hints", it)
+        }
+    )
     OutlinedButton(
         onClick = { startActivity(Intent(this, ThemeSettingsActivity::class.java)) },
         modifier = Modifier.fillMaxWidth()

@@ -2345,8 +2345,12 @@ class Keyboard2View @JvmOverloads constructor(
                 // Which slots draw a label, and — where a band (top: NW N NE, bottom: SW S SE) holds
                 // a centre label beside a corner — the band's shared shrink so they never overlap
                 // (SubLabelSizing.bandScale; Pixel 2026-10-27 "ABC" over "GIF").
+                // Ortix corner symbol: drawn top right whatever the look hides, in place of the NE
+                // label it covers (the top row's digits).
+                val cornerHint = k.hint?.takeIf { snap.symbol_hints && it != kv0 }
                 var drawnMask = 0
                 for (i in 1..8) {
+                    if (i == 2 && cornerHint != null) continue
                     val sub = k.keys[i] ?: continue
                     if ((coveredSubLabels and (1 shl i)) == 0 &&
                         (allLegends || tribixbite.cleverkeys.theme.LookLegendPolicy.drawsCornerLabel(legends, sub.getString())))
@@ -2359,6 +2363,8 @@ class Keyboard2View @JvmOverloads constructor(
                     val scale = when (i) { 1, 2, 7 -> topScale; 3, 4, 8 -> bottomScale; else -> 1f }
                     drawSubLabel(canvas, k.keys[i]!!, x, y, keyW, keyH, i, isKeyDown, tc_key, snap, mainLabelW, radius, scale)
                 }
+                if (cornerHint != null)
+                    drawSubLabel(canvas, cornerHint, x, y, keyW, keyH, 2, isKeyDown, tc_key, snap, mainLabelW, radius, topScale)
                 // Draw custom short swipe mappings (they own their slots — see above).
                 // Skip the whole overlay when no custom mappings are configured (R2 early-out),
                 // and while a look hides corner labels (they are gesture hints too).

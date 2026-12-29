@@ -148,7 +148,7 @@ dependencies {
 // UPDATE ONLY THESE THREE VALUES FOR A NEW RELEASE:
 ext.VERSION_MAJOR = 0
 ext.VERSION_MINOR = 1
-ext.VERSION_PATCH = 2
+ext.VERSION_PATCH = 3
 // =============================================================================
 // DERIVED VALUES (auto-calculated, do not edit):
 // - versionCode = MAJOR*10000 + MINOR*100 + PATCH
@@ -2395,6 +2395,7 @@ tasks.register('runMockTests', JavaExec) {
     'tribixbite.cleverkeys.MainDictionarySourceMemoryRetryTest',
     // iOS-/Gboard-/SwiftKey-style predefined layouts through the real layout parser.
     'tribixbite.cleverkeys.StyleLayoutsTest',
+    'it.ortix.tastiera.SimboliTest',
     // Per-layout theme binding through the real Config, ConfigurationManager (re-inflate only on an
     // effective-theme change), the layouts serializer (backup blob) and the XML `theme` attribute.
     'tribixbite.cleverkeys.LayoutThemeBindingConfigTest',
