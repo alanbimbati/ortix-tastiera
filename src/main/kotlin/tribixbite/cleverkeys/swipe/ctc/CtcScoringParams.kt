@@ -1,5 +1,8 @@
 package tribixbite.cleverkeys.swipe.ctc
 
+import kotlin.math.exp
+import kotlin.math.ln
+
 /**
  * Scoring parameters for the FUTO-style CTC trie beam decoder.
  *
@@ -42,7 +45,21 @@ data class CtcScoringParams(
     val betaPrune: Double,
     val beamWidth: Int,
     val topK: Int,
+    /** When above zero, replaces `λ·ln(freq)` with this weight times `freq`; see [frequencyScore]. */
+    val linearFrequency: Double = 0.0,
 ) {
+    /**
+     * The frequency term of a word's final score, from the trie's `ln(freq)`.
+     *
+     * In a CKDT dictionary `freq` is `255 − rank`, and `rank` is ALREADY a logarithm of the corpus
+     * frequency (`scripts/build_dictionary.py`, `frequency_to_rank`): `λ·ln(freq)` takes the
+     * logarithm twice, so `sono` and `sonno`, far apart in real use, end up about one nat from each
+     * other. A term linear in `freq` is proportional to the true log-frequency. Italian uses it;
+     * [lambda] still scales the learned-usage prior.
+     */
+    fun frequencyScore(logFreq: Double): Double =
+        if (linearFrequency > 0.0) linearFrequency * exp(logFreq) else lambda * logFreq
+
     init {
         require(beamWidth >= 1) { "beamWidth must be >= 1, was $beamWidth" }
         require(topK >= 1) { "topK must be >= 1, was $topK" }
@@ -128,6 +145,9 @@ data class CtcScoringParams(
          */
         const val LAMBDA_CKDT_SCALE = 2.0
 
+        /** Italian weight of [linearFrequency], per unit of `255 − rank`. */
+        const val LINEAR_FREQUENCY_IT = 0.016
+
         /**
          * The ship preset for [language] — [tunedV2]'s constants with λ selected by the
          * language's LEXICON SCALE, which is the thing λ is actually calibrated against.
@@ -174,7 +194,13 @@ data class CtcScoringParams(
                 CtcLanguageSupport.LexiconSource.CKDT_LANGPACK -> LAMBDA_CKDT_SCALE
                 CtcLanguageSupport.LexiconSource.EN_JSON, null -> LAMBDA_EN_JSON_SCALE
             }
-            return tunedV2(beamWidth = beamWidth, topK = topK).copy(lambda = lambda)
+            val params = tunedV2(beamWidth = beamWidth, topK = topK).copy(lambda = lambda)
+            // Ortix: measured on Italian gestures only (GestiSwipeTest); other languages unchanged.
+            return if (language?.substringBefore('-')?.substringBefore('_')?.lowercase() == "it") {
+                params.copy(linearFrequency = LINEAR_FREQUENCY_IT)
+            } else {
+                params
+            }
         }
 
         /**

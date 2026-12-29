@@ -180,7 +180,7 @@ object CtcBeamDecoder {
             val l = if (len > 1) len else 1 // max(len, 1)
             val ctc = h.score
             val baseScore = ctc / Math.pow(l.toDouble(), params.gamma) +
-                params.beta * len + params.lambda * node.logFreq
+                params.beta * len + params.frequencyScore(node.logFreq)
             val word = node.word()
             // Learned prior: final score only (the prune key has no frequency term, so this
             // reaches exactly what a trie-frequency change would). NONE skips the lookup and
