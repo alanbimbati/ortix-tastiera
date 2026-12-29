@@ -176,6 +176,33 @@ le scritte si riaccendono dalle impostazioni. Apprendimento spento all'inizio, c
 Layout italiano: QWERTY. Un breve scorrimento in alto sulla vocale scrive la sua accentata più usata; tenendola premuta si
 vedono i segni disponibili e si sceglie scorrendo. L'assegnazione di nuovi segni dal riquadro è spenta all'inizio.
 
+## Lo scorrimento in italiano (dalla 0.1.2)
+
+Nei dizionari il rango di una parola è già un logaritmo della sua frequenza; il motore ne prendeva un altro, e parole molto
+diverse per uso finivano quasi alla pari. Solo per l'italiano il peso della frequenza è ora lineare nel rango (0,016 per unità).
+
+Misure con tracce sintetiche, prima scelta, dalla 0.1.1 alla 0.1.2. Gli insiemi sono dichiarati in
+`src/test/kotlin/it/ortix/tastiera/GestiItaliani.kt`; quello di verifica ha altre parole e un altro generatore di gesti e non
+è servito a scegliere la correzione.
+
+| Insieme | 0.1.1 | 0.1.2 |
+|---|---|---|
+| Sviluppo, 1032 gesti | 860 (83,3%) | 861 (83,4%) |
+| Verifica, 905 gesti | 800 (88,4%) | 799 (88,3%) |
+| Parole rare, estrazione diversa da quella di taratura, 500 gesti | 372 (74,4%) | 386 (77,2%) |
+
+Migliorano un poco le parole comuni e quelle rare. Le doppie perdono qualche gesto (197 → 193 su 240 nello sviluppo) e le
+coppie come «copia» e «coppia» restano circa a metà: il gesto è quasi lo stesso, e le prove fatte (riconoscere la sosta o il
+cerchietto sulla doppia, usare la parola precedente) non hanno dato un guadagno. Le parole rare di taratura e di controllo
+sono estrazioni diverse dai ranghi 100-200 del dizionario italiano.
+
+Confronto tra due versioni: `scripts/ortix-confronta-gesti.py prima.tsv dopo.tsv`.
+
+## Tasto emoji (dalla 0.1.2)
+
+Nei layout non c'è più un tasto emoji dedicato: si aprono scorrendo dalla virgola (nello stile iOS dal tasto `123`), e lo
+spazio lasciato libero va alla barra.
+
 ## Cose che l'app non fa
 
 - Non sa se Syncthing funziona, né se gli altri dispositivi hanno ricevuto i file.
