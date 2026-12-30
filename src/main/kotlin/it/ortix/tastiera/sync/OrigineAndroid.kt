@@ -9,7 +9,8 @@ import android.provider.DocumentsContract
 class OrigineAndroid(contesto: Context) : Origine {
     private val cr = contesto.applicationContext.contentResolver
 
-    override fun scelta(): String? = permessa()?.toString()
+    override fun permessa(scelta: String): Boolean = permessi().any { it.toString() == scelta }
+    override fun qualcuna(): Boolean = permessi().isNotEmpty()
 
     /** «primary:Documenti/Tastiera» → «Documenti/Tastiera». */
     override fun nome(scelta: String): String = runCatching {
@@ -20,19 +21,22 @@ class OrigineAndroid(contesto: Context) : Origine {
     override fun segnale(scelta: String): Segnale = SegnaleSyncthing.cerca(cr, Uri.parse(scelta))
 
     fun prendi(albero: Uri) {
-        val prima = permessa()
         cr.takePersistableUriPermission(albero, MODI)
-        if (prima != null && prima != albero) runCatching { cr.releasePersistableUriPermission(prima, MODI) }
+        tieni(albero)
     }
 
-    fun lascia() {
-        permessa()?.let { u -> runCatching { cr.releasePersistableUriPermission(u, MODI) } }
-    }
+    /** Il permesso su [albero] c'è già: si lasciano gli altri. */
+    fun tieni(albero: Uri) = permessi().filter { it != albero }.forEach { rilascia(it) }
 
-    private fun permessa(): Uri? = runCatching {
+    fun lascia() = permessi().forEach { rilascia(it) }
+
+    private fun rilascia(u: Uri) { runCatching { cr.releasePersistableUriPermission(u, MODI) } }
+
+    private fun permessi(): List<Uri> = runCatching {
         cr.persistedUriPermissions
-            .firstOrNull { it.isReadPermission && it.isWritePermission && it.uri.pathSegments.firstOrNull() == "tree" }?.uri
-    }.getOrNull()
+            .filter { it.isReadPermission && it.isWritePermission && it.uri.pathSegments.firstOrNull() == "tree" }
+            .map { it.uri }
+    }.getOrDefault(emptyList())
 
     private companion object {
         const val MODI = Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Testi di Ortix Tastiera: italiano e inglese. Le altre lingue vedono l'inglese. -->
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
-    <string name="launcher_step_sync">Impostazioni condivise</string>
-    <string name="launcher_step_sync_desc">Facoltativo: scegli una cartella di Syncthing e ritrovi le stesse impostazioni sugli altri telefoni.</string>
-    <string name="sync_titolo">Cartella condivisa</string>
+    <string name="launcher_step_sync">Sincronizzazione</string>
+    <string name="launcher_step_sync_desc">I tuoi dati in Ortix/Tastiera, da condividere con un altro telefono. Tocca per attivarla.</string>
+    <string name="sync_titolo">Sincronizzazione</string>
     <string name="sync_voce_desc">Le stesse impostazioni su più telefoni, con Syncthing</string>
-    <string name="sync_intro">La tastiera scrive impostazioni, layout, tema, dizionario personale e scorciatoie in una cartella che scegli tu. A portarla sugli altri telefoni ci pensa Syncthing.</string>
+    <string name="sync_intro">Puoi anche usare una cartella scelta da te: la tastiera vi scrive impostazioni, layout, tema, dizionario personale e scorciatoie, e Syncthing la porta sugli altri telefoni.</string>
     <string name="sync_mai">Non finiscono mai nella cartella: ciò che scrivi, gli appunti, le tracce degli scorrimenti e le password.</string>
-    <string name="sync_scegli">Scegli la cartella</string>
+    <string name="sync_scegli">Scegli un\'altra cartella</string>
     <string name="sync_cambia">Cambia cartella</string>
     <string name="sync_adesso">Sincronizza ora</string>
     <string name="sync_in_corso">Sto leggendo la cartella…</string>
@@ -126,4 +126,31 @@
     <string name="diagnosi_conteggi">Spazi: %1$d, corrette: %2$d, senza parola vista: %3$d</string>
     <string name="diagnosi_ripara">Ripara la correzione</string>
     <string name="diagnosi_prova">Prova qui: scribere e spazio</string>
+    <string name="ortix_manca">Per tenere questi dati uguali sui tuoi dispositivi serve l\'app Ortix.</string>
+    <string name="ortix_muto">Ortix non risponde. Aprilo una volta e torna qui; se non basta, aggiornalo.</string>
+    <string name="ortix_fallita">Non sono riuscito ad aprire Ortix. Aprilo e riprova.</string>
+    <string name="ortix_usa">Usa la cartella di Ortix</string>
+    <string name="ortix_condividi">Condividi</string>
+    <string name="ortix_smetti">Smetti di condividere</string>
+    <string name="ortix_apri">Apri Ortix</string>
+    <string name="ortix_proposta">I dati della tastiera vanno nella cartella Ortix/Tastiera, da cui li puoi condividere con un altro telefono o una persona. Ortix ti chiede di confermare.</string>
+    <string name="ortix_assegnata">In Ortix la cartella della tastiera è %1$s.</string>
+    <string name="ortix_non_assegnata">Nessuna cartella</string>
+    <string name="ortix_non_collegata">Non collegata</string>
+    <string name="ortix_collegata">Condivisa · in attesa</string>
+    <string name="ortix_in_corso">Sincronizzazione in corso</string>
+    <string name="ortix_aggiornata">✓ Sincronizzata</string>
+    <string name="ortix_spento">Sincronizzazione spenta</string>
+    <string name="ortix_attesa">Sincronizzazione in attesa</string>
+    <string name="ortix_errore">Problema con la sincronizzazione</string>
+    <string name="ortix_ignorata">Esclusa dalla sincronizzazione</string>
+    <string name="ortix_sconosciuto">Stato non disponibile</string>
+    <string name="ortix_allineato">allineato adesso</string>
+    <string name="ortix_non_allineato">collegato, non ancora allineato</string>
+    <string name="ortix_non_collegato">non collegato</string>
+    <string name="ortix_non_copia">Non è una copia di sicurezza: quello che elimini qui sparisce anche di là.</string>
+    <plurals name="ortix_conflitti">
+        <item quantity="one">1 conflitto</item>
+        <item quantity="other">%1$d conflitti</item>
+    </plurals>
 </resources>

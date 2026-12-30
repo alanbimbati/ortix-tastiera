@@ -46,7 +46,23 @@ class Sincronizzatore(
         memoria = s
     }
 
-    @Synchronized fun collega(cartella: String?) = salva(stato.copy(cartella = cartella, problemi = emptyList(), altri = emptyList()))
+    /** Una cartella scelta a mano, o nessuna. */
+    @Synchronized fun collega(cartella: String?) = salva(
+        stato.copy(cartella = cartella, ortix = false, percorsoOrtix = null, problemi = emptyList(), altri = emptyList()),
+    )
+
+    /** La cartella assegnata da Ortix. Se è già quella in uso non si azzera niente. */
+    @Synchronized fun collegaOrtix(cartella: String, percorso: String?) {
+        val base = if (cartella == stato.cartella) stato else stato.copy(problemi = emptyList(), altri = emptyList())
+        salva(base.copy(cartella = cartella, ortix = true, ortixNo = false, percorsoOrtix = percorso))
+    }
+
+    @Synchronized fun riaccetta() = salva(stato.copy(ortixNo = false))
+
+    @Synchronized fun scollegaPerScelta() {
+        collega(null)
+        salva(stato.copy(ortixNo = true))
+    }
     @Synchronized fun rinomina(nome: String) = salva(stato.copy(io = stato.io.copy(nome = nome.trim().take(60).ifBlank { nomeDispositivo })))
     @Synchronized fun paroleApprese(si: Boolean) = salva(stato.copy(paroleApprese = si))
 

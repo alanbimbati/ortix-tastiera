@@ -1,12 +1,16 @@
 package it.ortix.tastiera.sync
 
 import android.annotation.SuppressLint
+import android.app.Activity
 import android.content.Context
 import android.net.Uri
+import android.os.Environment
+import android.provider.DocumentsContract
 import android.os.Build
 import android.os.Process
 import android.os.UserManager
 import android.util.Log
+import it.ortix.centro.CentroOrtix
 import com.google.gson.JsonElement
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -25,8 +29,25 @@ data class Vista(
     val copie: List<Copia>,
     val errore: Errore? = null,
     val inCorso: Boolean = false,
+    val ortix: VistaOrtix = VistaOrtix(installato = false),
 ) {
     enum class Errore { CARTELLA, INTERNO }
+}
+
+/** Ciò che Ortix dice della cartella della tastiera (contratto 2). */
+data class VistaOrtix(
+    val installato: Boolean,
+    /** 0: installato ma non risponde. */
+    val contratto: Int = 0,
+    val codice: String = "",
+    val spiegazione: String = "",
+    /** La cartella assegnata in Ortix, accorciata; nullo se non ce n'è. */
+    val assegnata: String? = null,
+    val dispositivi: List<Dispositivo> = emptyList(),
+    /** Coppie copia–originale. */
+    val conflitti: List<Pair<String, String>> = emptyList(),
+) {
+    data class Dispositivo(val nome: String, val collegato: Boolean, val aggiornato: Boolean)
 }
 
 /**
@@ -79,10 +100,95 @@ object OrtixSync {
     // ── Chiamate dalle schermate ───────────────────────────────────────────
 
     /** C'è una cartella con il permesso ancora valido? Una domanda al sistema, nessun file. */
-    fun haCartella(contesto: Context): Boolean = origine(contesto).scelta() != null
+    fun haCartella(contesto: Context): Boolean = origine(contesto).qualcuna()
 
     /** L'unico punto che dice da dove arrivano cartella e segnale. */
     private fun origine(contesto: Context): Origine = OrigineAndroid(contesto)
+
+    // ── Ortix ──────────────────────────────────────────────────────────────
+
+    /**
+     * Il tasto «Usa la cartella di Ortix»: se Ortix ne ha già assegnata una la si collega, altrimenti si
+     * apre la sua conferma proponendo la cartella in uso, o `Ortix/Tastiera`. [fatto] sul filo principale.
+     */
+    fun usaOrtix(attivita: Activity, fatto: (Boolean) -> Unit) = chiedi(attivita, fatto) { centro ->
+        val app = attivita.applicationContext
+        applico { motore(app).riaccetta() }
+        val s = centro.stato()
+        if (s.assegnata && collega(app, centro, s)) {
+            giro(app, manuale = true)
+            true
+        } else {
+            val memoria = Environment.getExternalStorageDirectory()
+            val mia = motore(app).stato.cartella?.let(::documento)
+                ?.takeIf { it.startsWith("primary:") }?.let { File(memoria, it.removePrefix("primary:")) }
+            centro.richiediCartella(attivita, (mia ?: File(memoria, SceltaOrtix.PROPRIA)).path)
+        }
+    }
+
+    fun condividi(attivita: Activity, fatto: (Boolean) -> Unit) = chiedi(attivita, fatto) { it.richiediCondivisione(attivita) }
+    fun smettiDiCondividere(attivita: Activity, fatto: (Boolean) -> Unit) = chiedi(attivita, fatto) { it.richiediRevoca(attivita) }
+
+    private fun chiedi(attivita: Activity, fatto: (Boolean) -> Unit, f: (CentroOrtix) -> Boolean) {
+        var ok = false
+        fai(attivita) { ok = f(CentroOrtix(it)) }
+        filo.execute { attivita.runOnUiThread { fatto(ok) } }
+    }
+
+    /** Collega la cartella che Ortix assegna, quando è il caso ([SceltaOrtix]). Va chiamato a ogni giro. */
+    private fun allinea(app: Context) {
+        val centro = CentroOrtix(app)
+        val s = centro.stato()
+        if (!s.disponibile || !s.assegnata) return
+        val stato = motore(app).stato
+        val assegnata = CentroOrtix.Percorsi.documento(s.percorso!!)
+        if (SceltaOrtix.prendere(stato, stato.cartella?.let(::documento), assegnata)) collega(app, centro, s)
+    }
+
+    private fun collega(app: Context, centro: CentroOrtix, s: CentroOrtix.Stato): Boolean {
+        val m = motore(app)
+        val attuale = m.stato.cartella
+        val origine = OrigineAndroid(app)
+        val uri = centro.accesso(s)?.uri
+        val cartella = when {
+            uri != null -> uri.toString().also { origine.tieni(uri) }
+            // Ortix non ha potuto dare l'accesso, ma è la cartella che l'utente ha già scelto.
+            attuale != null && s.percorso != null && documento(attuale) == CentroOrtix.Percorsi.documento(s.percorso!!) -> attuale
+            else -> return false
+        }
+        if (cartella != attuale) modificato = true
+        applico { m.collegaOrtix(cartella, s.percorso) }
+        return true
+    }
+
+    /** «primary:Documenti/Tastiera» per le cartelle della memoria del telefono, altrimenti nullo. */
+    private fun documento(cartella: String): String? = runCatching {
+        val u = Uri.parse(cartella)
+        if (u.authority == SegnaleSyncthing.MEMORIA) DocumentsContract.getTreeDocumentId(u) else null
+    }.getOrNull()
+
+    private fun vistaOrtix(app: Context): VistaOrtix {
+        val installato = CentroOrtix.impronta(app, CentroOrtix.PACCHETTO) != null
+        if (!installato) return VistaOrtix(installato = false)
+        val centro = CentroOrtix(app)
+        val contratto = centro.contratto()
+        if (contratto == 0) return VistaOrtix(installato = true)
+        val s = centro.stato()
+        return VistaOrtix(
+            installato = true,
+            contratto = contratto,
+            codice = s.codice,
+            spiegazione = s.spiegazione,
+            assegnata = s.percorso?.let(::breve),
+            dispositivi = if (s.assegnata) centro.dispositivi().map {
+                VistaOrtix.Dispositivo(it.nome, it.collegato, it.aggiornato)
+            } else emptyList(),
+            conflitti = if (s.conflitti > 0) centro.conflitti().map { it.copia to it.originale } else emptyList(),
+        )
+    }
+
+    private fun breve(percorso: String): String =
+        percorso.removePrefix(Environment.getExternalStorageDirectory().path + "/")
 
     fun aperturaApp(contesto: Context) = fai(contesto) { giro(it, manuale = false) }
     fun adesso(contesto: Context) = fai(contesto) { giro(it, manuale = true) }
@@ -94,8 +200,10 @@ object OrtixSync {
 
     /** Smette di leggere e scrivere nella cartella. I file restano dove sono, le impostazioni pure. */
     fun scollega(contesto: Context) {
-        OrigineAndroid(contesto).lascia()
-        fai(contesto) { motore(it).collega(null) }
+        fai(contesto) {
+            OrigineAndroid(it).lascia()
+            motore(it).scollegaPerScelta()
+        }
     }
 
     fun rinomina(contesto: Context, nome: String) = poiGiro(contesto) { it.rinomina(nome) }
@@ -116,7 +224,8 @@ object OrtixSync {
 
     private fun conCartella(contesto: Context, f: (Sincronizzatore, Cartella) -> Unit) = fai(contesto) { app ->
         val origine = origine(app)
-        val scelta = origine.scelta() ?: throw CartellaNonDisponibile("permesso revocato")
+        val scelta = motore(app).stato.cartella?.takeIf(origine::permessa)
+            ?: throw CartellaNonDisponibile("permesso revocato")
         applico { f(motore(app), origine.cartella(scelta)) }
         giro(app, manuale = true)
     }
@@ -140,17 +249,26 @@ object OrtixSync {
         if (aperta || !sbloccato(app)) return
         val fermo = System.currentTimeMillis() - ultimoGiro
         if (!modificato && fermo in 0 until RESPIRO_MS) return
-        if (origine(app).scelta() == null) return
+        if (motore(app).stato.cartella == null) {
+            // Nessuna cartella: si guarda solo se Ortix ne ha assegnata una.
+            protetto { allinea(app) }
+            if (motore(app).stato.cartella == null) {
+                modificato = false
+                ultimoGiro = System.currentTimeMillis()
+                return
+            }
+        }
         val errore = protetto { giro(app, manuale = false) }
         // Con la schermata aperta si aggiorna ciò che mostra; altrimenti si leggerà alla prossima apertura.
         if (_vista.value != null) pubblica(app, errore)
     }
 
     private fun giro(app: Context, manuale: Boolean) {
+        allinea(app)
         val m = motore(app)
         val scelta = m.stato.cartella ?: return
         val origine = origine(app)
-        if (origine.scelta() != scelta) throw CartellaNonDisponibile("permesso revocato")
+        if (!origine.permessa(scelta)) throw CartellaNonDisponibile("permesso revocato")
         modificato = false
         ultimoGiro = System.currentTimeMillis()
         try {
@@ -170,8 +288,9 @@ object OrtixSync {
         val scelta = m.stato.cartella
         _vista.value = Vista(
             stato = m.stato,
-            nomeCartella = scelta?.let(origine::nome),
-            segnale = scelta?.takeIf { errore != Vista.Errore.CARTELLA }?.let(origine::segnale),
+            nomeCartella = m.stato.percorsoOrtix?.let(::breve) ?: scelta?.let(origine::nome),
+            segnale = scelta?.takeIf { errore != Vista.Errore.CARTELLA && !m.stato.ortix }?.let(origine::segnale),
+            ortix = vistaOrtix(app),
             conflitti = m.conflitti(),
             daConfermare = m.daConfermare(),
             copie = m.copie(),

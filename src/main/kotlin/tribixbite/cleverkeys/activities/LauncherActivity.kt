@@ -37,6 +37,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.runtime.collectAsState
 import it.ortix.tastiera.sync.OrtixSync
 import it.ortix.tastiera.sync.SyncActivity
 import tribixbite.cleverkeys.theme.KeyboardTheme
@@ -94,12 +95,14 @@ class LauncherActivity : ComponentActivity() {
                 // look). Dark mode keeps the original deep-space palette byte-identical;
                 // light mode uses the light-adapted LauncherColors variant below.
                 KeyboardTheme {
+                    // La cartella di Ortix si collega da sola, poco dopo l'apertura.
+                    val vista by OrtixSync.vista.collectAsState()
                     LauncherScreen(
                         onEnableKeyboard = { launchKeyboardSettings() },
                         onSelectKeyboard = { launchInputMethodPicker() },
                         onOpenSync = { launchSync() },
                         onOpenSettings = { launchAppSettings() },
-                        isFolderChosen = folderChosen
+                        isFolderChosen = vista?.let { it.stato.cartella != null } ?: folderChosen
                     )
                 }
             }
@@ -111,6 +114,7 @@ class LauncherActivity : ComponentActivity() {
     override fun onResume() {
         super.onResume()
         folderChosen = OrtixSync.haCartella(this)
+        OrtixSync.aperturaApp(this)
         // I-7: remind (once per boot) when CleverKeys is enabled but another keyboard is the
         // default. Before it is enabled the setup cards already say what to do.
         if (isCleverKeysEnabled(this)) IMEStatusHelper.checkAndPromptFromApp(this)

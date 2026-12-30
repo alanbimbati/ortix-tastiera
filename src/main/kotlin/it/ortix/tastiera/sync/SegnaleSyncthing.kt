@@ -10,7 +10,7 @@ import java.io.File
 /** Cerca `.stfolder`, la cartellina che Syncthing mette in cima a ogni cartella condivisa. */
 object SegnaleSyncthing {
     const val NOME = ".stfolder"
-    private const val MEMORIA = "com.android.externalstorage.documents"
+    const val MEMORIA = "com.android.externalstorage.documents"
 
     fun cerca(resolver: ContentResolver, albero: Uri): Segnale {
         val id = DocumentsContract.getTreeDocumentId(albero)

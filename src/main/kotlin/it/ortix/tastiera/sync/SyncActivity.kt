@@ -1,5 +1,6 @@
 package it.ortix.tastiera.sync
 
+import android.app.Activity
 import android.content.Context
 import android.net.Uri
 import android.os.Bundle
@@ -46,6 +47,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
@@ -57,11 +59,14 @@ import tribixbite.cleverkeys.LanguagePrefs
 import tribixbite.cleverkeys.R
 import tribixbite.cleverkeys.ThemeSettingsActivity
 import tribixbite.cleverkeys.theme.KeyboardTheme
+import it.ortix.centro.CentroOrtix
 import java.text.DateFormat
 import java.util.Date
 
 /** Cartella, Syncthing, conflitti, dispositivi, copie di sicurezza: tutto in una pagina. */
 class SyncActivity : ComponentActivity() {
+    private var osservatore: Any? = null
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent {
@@ -75,6 +80,14 @@ class SyncActivity : ComponentActivity() {
     override fun onResume() {
         super.onResume()
         OrtixSync.aperturaApp(this)
+        // Cartella accettata, file arrivati, condivisione cambiata: si rilegge.
+        osservatore = CentroOrtix(this).osserva { OrtixSync.aperturaApp(this) }
+    }
+
+    override fun onPause() {
+        CentroOrtix(this).smetti(osservatore)
+        osservatore = null
+        super.onPause()
     }
 }
 
@@ -99,12 +112,13 @@ private fun Pagina(v: Vista?) {
             return@Column
         }
         val collegata = v.stato.cartella != null
+        Ortix(v)
         Collegamento(v, collegata) { scegli.launch(null) }
         if (v.stato.problemi.isNotEmpty() && collegata) Problemi(v.stato.problemi)
         if (v.conflitti.isNotEmpty()) Conflitti(v.conflitti)
         if (v.daConfermare.isNotEmpty()) Conferme(v.daConfermare)
         if (collegata) {
-            Syncthing(v)
+            if (!v.stato.ortix) Syncthing(v)
             Dispositivi(v)
             Apprese(v)
         }
@@ -139,6 +153,72 @@ private fun data(ms: Long): String = DateFormat.getDateTimeInstance(DateFormat.M
 
 // ── Riquadri ───────────────────────────────────────────────────────────────
 
+/** Stato, condivisione e inviti ad usare Ortix, con i testi del contratto 2. */
+@Composable
+private fun Ortix(v: Vista) {
+    val attivita = LocalContext.current as Activity
+    var fallita by remember { mutableStateOf(false) }
+    val chiesto: (Boolean) -> Unit = { fallita = !it }
+    val o = v.ortix
+    val collegata = v.stato.ortix && v.stato.cartella != null
+    Riquadro(null) {
+        when {
+            !o.installato -> Nota(stringResource(R.string.ortix_manca))
+            o.contratto == 0 -> Nota(stringResource(R.string.ortix_muto))
+            collegata -> {
+                val titolo = stringResource(titoloOrtix(o.codice))
+                Text(titolo, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                if (o.spiegazione.isNotEmpty() && o.spiegazione != titolo) Nota(o.spiegazione)
+                if (o.conflitti.isNotEmpty()) {
+                    Text(pluralStringResource(R.plurals.ortix_conflitti, o.conflitti.size, o.conflitti.size), color = MaterialTheme.colorScheme.error)
+                    o.conflitti.take(RIGHE).forEach { (copia, originale) -> Nota("$copia – $originale") }
+                }
+                o.dispositivi.forEach { d ->
+                    val come = when {
+                        d.aggiornato -> R.string.ortix_allineato
+                        d.collegato -> R.string.ortix_non_allineato
+                        else -> R.string.ortix_non_collegato
+                    }
+                    Nota("${d.nome}: ${stringResource(come)}")
+                }
+                Button(onClick = { OrtixSync.condividi(attivita, chiesto) }) { Text(stringResource(R.string.ortix_condividi)) }
+                // Senza una condivisione non c'è niente da smettere.
+                if (o.codice != CentroOrtix.Codici.NON_COLLEGATA && o.codice != CentroOrtix.Codici.NON_ASSEGNATA) {
+                    TextButton(onClick = { OrtixSync.smettiDiCondividere(attivita, chiesto) }) { Text(stringResource(R.string.ortix_smetti)) }
+                }
+                Nota(stringResource(R.string.ortix_non_copia))
+            }
+            else -> {
+                val assegnata = o.assegnata
+                Nota(
+                    if (assegnata != null) stringResource(R.string.ortix_assegnata, assegnata)
+                    else stringResource(R.string.ortix_proposta),
+                )
+                Button(onClick = { OrtixSync.usaOrtix(attivita, chiesto) }) { Text(stringResource(R.string.ortix_usa)) }
+            }
+        }
+        if (fallita) Text(stringResource(R.string.ortix_fallita), color = MaterialTheme.colorScheme.error)
+        if (o.installato && (o.contratto == 0 || collegata || fallita)) {
+            OutlinedButton(onClick = {
+                attivita.packageManager.getLaunchIntentForPackage(CentroOrtix.PACCHETTO)?.let(attivita::startActivity)
+            }) { Text(stringResource(R.string.ortix_apri)) }
+        }
+    }
+}
+
+private fun titoloOrtix(codice: String): Int = when (codice) {
+    CentroOrtix.Codici.NON_ASSEGNATA -> R.string.ortix_non_assegnata
+    CentroOrtix.Codici.NON_COLLEGATA -> R.string.ortix_non_collegata
+    CentroOrtix.Codici.COLLEGATA -> R.string.ortix_collegata
+    CentroOrtix.Codici.IN_CORSO -> R.string.ortix_in_corso
+    CentroOrtix.Codici.AGGIORNATA -> R.string.ortix_aggiornata
+    CentroOrtix.Codici.SPENTO -> R.string.ortix_spento
+    CentroOrtix.Codici.ATTESA -> R.string.ortix_attesa
+    CentroOrtix.Codici.ERRORE -> R.string.ortix_errore
+    CentroOrtix.Codici.IGNORATA -> R.string.ortix_ignorata
+    else -> R.string.ortix_sconosciuto
+}
+
 @Composable
 private fun Collegamento(v: Vista, collegata: Boolean, scegli: () -> Unit) {
     val c = LocalContext.current
@@ -147,7 +227,7 @@ private fun Collegamento(v: Vista, collegata: Boolean, scegli: () -> Unit) {
         if (!collegata) {
             Nota(stringResource(R.string.sync_intro))
             Nota(stringResource(R.string.sync_mai))
-            Button(onClick = scegli) { Text(stringResource(R.string.sync_scegli)) }
+            TextButton(onClick = scegli) { Text(stringResource(R.string.sync_scegli)) }
             return@Riquadro
         }
         Text(stringResource(R.string.sync_cartella, v.nomeCartella.orEmpty()), fontWeight = FontWeight.SemiBold)

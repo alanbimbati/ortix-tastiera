@@ -28,7 +28,10 @@ enum class Segnale { QUI, SOPRA, NON_TROVATO }
  */
 interface Origine {
     /** La cartella che si può usare adesso; nullo se non è scelta o il permesso non vale più. Nessun file letto. */
-    fun scelta(): String?
+    /** C'è ancora il permesso su [scelta]? */
+    fun permessa(scelta: String): Boolean
+    /** C'è una cartella con un permesso valido? */
+    fun qualcuna(): Boolean
     fun nome(scelta: String): String
     fun cartella(scelta: String): Cartella
     fun segnale(scelta: String): Segnale

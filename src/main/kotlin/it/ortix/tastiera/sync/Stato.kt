@@ -18,6 +18,12 @@ data class Problema(val file: String, val genere: Genere, val dettaglio: String 
 data class Stato(
     val io: Dispositivo,
     val cartella: String? = null,
+    /** La cartella è quella che Ortix ha assegnato alla tastiera. */
+    val ortix: Boolean = false,
+    /** L'utente ha scollegato: la cartella di Ortix non si ricollega da sola. */
+    val ortixNo: Boolean = false,
+    /** Il percorso detto da Ortix, per mostrarlo. */
+    val percorsoOrtix: String? = null,
     val paroleApprese: Boolean = false,
     val ultima: Long = 0L,
     val documenti: Map<Tipo, StatoDocumento> = emptyMap(),
@@ -32,6 +38,9 @@ data class Stato(
         addProperty("id", io.id)
         addProperty("nome", io.nome)
         cartella?.let { addProperty("cartella", it) }
+        addProperty("ortix", ortix)
+        addProperty("ortixNo", ortixNo)
+        percorsoOrtix?.let { addProperty("percorsoOrtix", it) }
         addProperty("paroleApprese", paroleApprese)
         addProperty("ultima", ultima)
         add("documenti", JsonObject().also { d ->
@@ -71,6 +80,10 @@ data class Stato(
                 Stato(
                     io = Dispositivo(o.get("id").asString.also { require(it.isNotBlank()) }, o.get("nome").asString),
                     cartella = (o.get("cartella") as? JsonPrimitive)?.asString,
+                    // Assenti negli stati scritti fino alla 0.1.6.
+                    ortix = (o.get("ortix") as? JsonPrimitive)?.asBoolean == true,
+                    ortixNo = (o.get("ortixNo") as? JsonPrimitive)?.asBoolean == true,
+                    percorsoOrtix = (o.get("percorsoOrtix") as? JsonPrimitive)?.asString,
                     paroleApprese = o.get("paroleApprese").asBoolean,
                     ultima = o.get("ultima").asLong,
                     documenti = o.getAsJsonObject("documenti").entrySet().mapNotNull { (k, v) ->

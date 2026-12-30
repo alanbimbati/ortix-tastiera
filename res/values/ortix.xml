@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Testi di Ortix Tastiera: italiano e inglese. Le altre lingue vedono l'inglese. -->
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
-    <string name="launcher_step_sync">Shared settings</string>
-    <string name="launcher_step_sync_desc">Optional: choose a Syncthing folder and find the same settings on your other phones.</string>
-    <string name="sync_titolo">Shared folder</string>
+    <string name="launcher_step_sync">Sync</string>
+    <string name="launcher_step_sync_desc">Your data in Ortix/Tastiera, to share with another phone. Tap to turn it on.</string>
+    <string name="sync_titolo">Sync</string>
     <string name="sync_voce_desc">The same settings on several phones, with Syncthing</string>
-    <string name="sync_intro">The keyboard writes settings, layouts, theme, personal dictionary and shortcuts into a folder you choose. Syncthing carries it to your other phones.</string>
+    <string name="sync_intro">You can also use a folder of your own: the keyboard writes settings, layouts, theme, personal dictionary and shortcuts into it, and Syncthing carries it to your other phones.</string>
     <string name="sync_mai">Never written to the folder: what you type, your clipboard, swipe traces and passwords.</string>
-    <string name="sync_scegli">Choose the folder</string>
+    <string name="sync_scegli">Choose another folder</string>
     <string name="sync_cambia">Change folder</string>
     <string name="sync_adesso">Sync now</string>
     <string name="sync_in_corso">Reading the folder…</string>
@@ -126,4 +126,31 @@
     <string name="diagnosi_conteggi">Spaces: %1$d, corrected: %2$d, with no word seen: %3$d</string>
     <string name="diagnosi_ripara">Repair autocorrect</string>
     <string name="diagnosi_prova">Try here: scribere and space</string>
+    <string name="ortix_manca">To keep this data the same on your devices you need the Ortix app.</string>
+    <string name="ortix_muto">Ortix is not answering. Open it once and come back; if that is not enough, update it.</string>
+    <string name="ortix_fallita">Ortix could not be opened. Open it and try again.</string>
+    <string name="ortix_usa">Use the Ortix folder</string>
+    <string name="ortix_condividi">Share</string>
+    <string name="ortix_smetti">Stop sharing</string>
+    <string name="ortix_apri">Open Ortix</string>
+    <string name="ortix_proposta">The keyboard data goes into the Ortix/Tastiera folder, from where you can share it with another phone or a person. Ortix asks you to confirm.</string>
+    <string name="ortix_assegnata">In Ortix the keyboard folder is %1$s.</string>
+    <string name="ortix_non_assegnata">No folder</string>
+    <string name="ortix_non_collegata">Not connected</string>
+    <string name="ortix_collegata">Shared · waiting</string>
+    <string name="ortix_in_corso">Syncing</string>
+    <string name="ortix_aggiornata">✓ Synced</string>
+    <string name="ortix_spento">Sync is off</string>
+    <string name="ortix_attesa">Sync is waiting</string>
+    <string name="ortix_errore">Sync problem</string>
+    <string name="ortix_ignorata">Excluded from sync</string>
+    <string name="ortix_sconosciuto">Status not available</string>
+    <string name="ortix_allineato">up to date now</string>
+    <string name="ortix_non_allineato">connected, not up to date yet</string>
+    <string name="ortix_non_collegato">not connected</string>
+    <string name="ortix_non_copia">This is not a backup: what you delete here disappears there too.</string>
+    <plurals name="ortix_conflitti">
+        <item quantity="one">1 conflict</item>
+        <item quantity="other">%1$d conflicts</item>
+    </plurals>
 </resources>

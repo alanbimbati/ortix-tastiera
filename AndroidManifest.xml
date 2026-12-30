@@ -235,5 +235,7 @@
     <intent>
       <action android:name="android.view.InputMethod" />
     </intent>
+    <!-- Ortix: cartella predefinita e condivisione (docs/cartella-ortix-017.md). Nessun permesso. -->
+    <package android:name="it.ortix.file" />
   </queries>
 </manifest>

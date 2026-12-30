@@ -154,8 +154,14 @@ Senza internet l'app non può interrogare Syncthing, quindi non chiede chiavi e 
 Dice solo ciò che vede: la cartella (o una superiore) contiene `.stfolder`, quindi è una cartella di Syncthing; quali
 dispositivi hanno scritto qui e quando. Se il segno non c'è, spiega passo passo come condividerla.
 
-Chi trova la cartella e il segnale sta dietro una piccola interfaccia, `Origine`. Oggi risponde Android; quando Ortix File
-offrirà cartella, stato e conflitti alle altre app, basterà una seconda risposta alla stessa interfaccia.
+Questo vale per una cartella scelta a mano. Con la cartella di Ortix lo stato lo dice Ortix (qui sotto).
+
+## Cartella di Ortix (dalla 0.1.7)
+
+La cartella predefinita è `Ortix/Tastiera`, chiesta a Ortix (contratto 2, `it/ortix/centro/CentroOrtix.kt` copiato
+com'è). Si collega la stessa sincronia di sempre all'Uri che Ortix autorizza. Quando: `SceltaOrtix`. Stato,
+condivisione e revoca si vedono in «Sincronizzazione»; la scelta di un'altra cartella resta. Criteri in
+`docs/cartella-ortix-017.md`.
 
 ## Quando si sincronizza
 
