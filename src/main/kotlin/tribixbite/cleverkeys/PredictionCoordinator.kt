@@ -94,6 +94,26 @@ class PredictionCoordinator(
     }
 
     /**
+     * Ortix: all'apertura di un campo, riprova ciò che all'avvio è fallito. Senza predittore o senza
+     * dizionario la correzione resta ferma per tutta la vita del processo. Il dizionario si
+     * ricarica una volta sola: se fallisce ancora, lo dice la diagnosi nelle impostazioni.
+     */
+    fun ensureReady() {
+        if (!isUserUnlocked()) return
+        val predictor = wordPredictor
+        if (predictor == null) {
+            initializePiiComponents()
+        } else if (!dictionaryRetried && !predictor.isLoading() &&
+            runCatching { (predictor as? WordPredictor)?.primaryFrequencies()?.isEmpty() }.getOrNull() == true
+        ) {
+            dictionaryRetried = true
+            reloadWordPredictorDictionary(config.primary_language)
+        }
+    }
+
+    private var dictionaryRetried = false
+
+    /**
      * Initialize PII components that require Credential Encrypted storage.
      * Called after user unlocks the device.
      */

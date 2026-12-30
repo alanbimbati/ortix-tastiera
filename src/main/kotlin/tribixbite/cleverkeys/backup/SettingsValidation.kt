@@ -58,6 +58,7 @@ object SettingsValidation {
         "lang_pref_migration_version",      // Language-prefs migration version
         "vibrate_custom_migration_v1",      // One-time #154 vibrate_custom cleanup marker
         "ortix_vibration_011",              // Ortix 0.1.1: la vibrazione è già stata spenta una volta
+        "ortix_correzione_015",             // Ortix 0.1.5: i suggerimenti sono già stati riaccesi una volta
         "selection_history_reset_pending",  // v4 learning-consent migration: one-time selection-history wipe request (device-bound, consumed by UserAdaptationManager)
         "voice_ime_known",                  // Runtime voice-IME state (per device)
         "voice_ime_last_used",              // Runtime voice-IME state (per device)

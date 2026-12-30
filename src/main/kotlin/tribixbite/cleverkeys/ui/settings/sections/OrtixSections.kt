@@ -10,6 +10,18 @@ import tribixbite.cleverkeys.ui.settings.io.getLanguageDisplayName
 import tribixbite.cleverkeys.ui.settings.io.rescanContractionCollisions
 import tribixbite.cleverkeys.ui.settings.saveSetting
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import it.ortix.tastiera.DiagnosiCorrezione
+import kotlinx.coroutines.delay
+import tribixbite.cleverkeys.LanguageDisplayNames
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -95,8 +107,14 @@ internal fun SettingsActivity.Essenziali() {
         onCheckedChange = {
             autoCorrectEnabled = it
             saveSetting("autocorrect_enabled", it)
+            // La correzione lavora solo con i suggerimenti accesi.
+            if (it) {
+                wordPredictionEnabled = true
+                saveSetting("word_prediction_enabled", true)
+            }
         }
     )
+    DiagnosiCorrezioneCard()
     SettingsSwitch(
         title = stringResource(R.string.ortix_symbol_hints),
         description = stringResource(R.string.ortix_symbol_hints_desc),
@@ -120,4 +138,107 @@ internal fun SettingsActivity.Essenziali() {
             Config.globalConfig().haptic_enabled = it
         }
     )
+}
+
+/** «Correzione: attiva / ferma perché …», con un campo in cui provare. */
+@Composable
+internal fun SettingsActivity.DiagnosiCorrezioneCard() = Card(Modifier.fillMaxWidth()) {
+    // La tastiera aggiorna la diagnosi mentre si scrive: la si rilegge ogni mezzo secondo.
+    var giro by remember { mutableIntStateOf(0) }
+    LaunchedEffect(Unit) {
+        while (true) {
+            delay(500)
+            giro++
+        }
+    }
+    var prova by remember { mutableStateOf("") }
+    Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        key(giro) {
+            val t = DiagnosiCorrezione.tastiera
+            val seconda = if (t != null) t.seconda else secondaryLanguage.takeIf { it != LanguageDisplayNames.NONE }
+            val blocchi = DiagnosiCorrezione.blocchi(
+                autoCorrectEnabled, wordPredictionEnabled, primaryLanguage, secondaryLanguage, t
+            )
+            val motivi = blocchi.map {
+                stringResource(
+                    when (it) {
+                        DiagnosiCorrezione.Blocco.INTERRUTTORE -> R.string.diagnosi_interruttore
+                        DiagnosiCorrezione.Blocco.SUGGERIMENTI -> R.string.diagnosi_suggerimenti
+                        DiagnosiCorrezione.Blocco.LINGUA -> R.string.diagnosi_lingua_non_italiana
+                        DiagnosiCorrezione.Blocco.DIZIONARIO -> R.string.diagnosi_dizionario_mancante
+                    }
+                )
+            }
+            Text(
+                if (motivi.isEmpty()) stringResource(R.string.diagnosi_attiva)
+                else stringResource(R.string.diagnosi_ferma, motivi.joinToString("; ")),
+                fontWeight = FontWeight.Bold,
+                color = if (motivi.isEmpty()) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.error,
+            )
+            Text(
+                when {
+                    t == null -> stringResource(R.string.diagnosi_non_aperta)
+                    t.caricamento -> stringResource(R.string.diagnosi_dizionario_caricamento)
+                    t.parole == 0 -> stringResource(R.string.diagnosi_dizionario_no)
+                    else -> stringResource(R.string.diagnosi_dizionario_si, t.parole)
+                },
+                fontSize = 12.sp,
+            )
+            Text(
+                stringResource(
+                    R.string.diagnosi_lingue,
+                    getLanguageDisplayName(t?.lingua ?: primaryLanguage),
+                    seconda?.let { getLanguageDisplayName(it) } ?: "-",
+                ),
+                fontSize = 12.sp,
+            )
+            val esito = stringResource(
+                when (DiagnosiCorrezione.ultimo) {
+                    DiagnosiCorrezione.Esito.NESSUNO -> R.string.diagnosi_esito_nessuno
+                    DiagnosiCorrezione.Esito.CORRETTA -> R.string.diagnosi_esito_corretta
+                    DiagnosiCorrezione.Esito.LASCIATA -> R.string.diagnosi_esito_lasciata
+                    DiagnosiCorrezione.Esito.SENZA_PAROLA -> R.string.diagnosi_esito_senza_parola
+                    DiagnosiCorrezione.Esito.RIPRESA -> R.string.diagnosi_esito_ripresa
+                    DiagnosiCorrezione.Esito.TERMINALE -> R.string.diagnosi_esito_terminale
+                    DiagnosiCorrezione.Esito.PASSWORD -> R.string.diagnosi_esito_password
+                    DiagnosiCorrezione.Esito.SUGGERIMENTI_SPENTI -> R.string.diagnosi_suggerimenti
+                    DiagnosiCorrezione.Esito.NON_PRONTA -> R.string.diagnosi_esito_non_pronta
+                }
+            )
+            Text(stringResource(R.string.diagnosi_ultimo, esito), fontSize = 12.sp)
+            Text(
+                stringResource(
+                    R.string.diagnosi_conteggi,
+                    DiagnosiCorrezione.spazi, DiagnosiCorrezione.corrette, DiagnosiCorrezione.senzaParola
+                ),
+                fontSize = 12.sp,
+            )
+            if (blocchi.isNotEmpty()) {
+                OutlinedButton(onClick = { riparaCorrezione() }, modifier = Modifier.fillMaxWidth()) {
+                    Text(stringResource(R.string.diagnosi_ripara))
+                }
+            }
+        }
+        OutlinedTextField(
+            value = prova,
+            onValueChange = { prova = it },
+            label = { Text(stringResource(R.string.diagnosi_prova)) },
+            modifier = Modifier.fillMaxWidth(),
+        )
+    }
+}
+
+private fun SettingsActivity.riparaCorrezione() {
+    autoCorrectEnabled = true
+    saveSetting("autocorrect_enabled", true)
+    wordPredictionEnabled = true
+    saveSetting("word_prediction_enabled", true)
+    if (primaryLanguage != DiagnosiCorrezione.ITALIANO && secondaryLanguage != DiagnosiCorrezione.ITALIANO) {
+        val prima = primaryLanguage
+        primaryLanguage = DiagnosiCorrezione.ITALIANO
+        saveSetting(LanguagePrefs.PRIMARY, primaryLanguage)
+        secondaryLanguage = prima
+        saveSetting(LanguagePrefs.SECONDARY, prima)
+        rescanContractionCollisions()
+    }
 }

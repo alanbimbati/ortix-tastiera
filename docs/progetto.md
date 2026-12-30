@@ -213,6 +213,20 @@ Nel layout il simbolo è l'attributo `hint` del tasto, non uno scorrimento: i ge
 dei gesti sono identiche alla 0.1.2. L'interruttore «Simboli sui tasti» (`symbol_hints`, acceso in partenza) lo spegne.
 Confronto con Gboard, fonti e posizioni non verificate: `docs/simboli.md`.
 
+## Correzioni italiane allo spazio (dalla 0.1.4)
+
+Dopo la correzione normale, premendo lo spazio, `it.ortix.tastiera.CorrezioniItaliane` rimette lo spazio mancante fra due parole
+comuni, corregge più tasti vicini sbagliati nelle parole lunghe e mette accenti e apostrofi nei casi sicuri («così», «un po'»,
+«c'è un», «non è», «lui è qui»). Vale solo con l'italiano fra le lingue e dove la correzione è ammessa; il tasto indietro
+subito dopo annulla. Criteri, scelte e limiti: `docs/correzione-014.md`. Il dizionario è annotato in `docs/DIPENDENZE.md`.
+
+## Diagnosi della correzione (dalla 0.1.5)
+
+La correzione lavora solo con i suggerimenti di parole accesi. Le impostazioni principali mostrano «Correzione: attiva» o
+perché è ferma, con dizionario, lingua, esito dell'ultimo spazio, un campo di prova e il tasto «Ripara la correzione»
+(`it.ortix.tastiera.DiagnosiCorrezione`, solo conteggi e motivi). Il primo avvio della 0.1.5 riaccende i suggerimenti a chi ha
+Correzione accesa. Ritrovamenti e criteri: `docs/correzione-015.md`.
+
 ## Cose che l'app non fa
 
 - Non sa se Syncthing funziona, né se gli altri dispositivi hanno ricevuto i file.

@@ -1470,6 +1470,9 @@ class WordPredictor : Predictor {
      * @param word The word to check (case-insensitive)
      * @return true if word is in dictionary, false otherwise
      */
+    /** Ortix: le parole del dizionario principale con la frequenza, in sola lettura. */
+    internal fun primaryFrequencies(): Map<String, Int> = dictionary.get()
+
     override fun isInDictionary(word: String): Boolean =
         isInDictionary(word, fieldAllowsPersonalizedLearning = true)
 

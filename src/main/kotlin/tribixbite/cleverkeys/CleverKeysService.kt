@@ -1102,6 +1102,9 @@ class CleverKeysService : InputMethodService(),
         _viewEditor = editorRefOf(info)
         _keyboardView.cancelContinuousSwipe()
         _suggestionHandler.onEditorSessionChanged()
+        // Ortix: predittore o dizionario mancanti fermano la correzione senza dirlo.
+        if (_config?.word_prediction_enabled == true) _predictionCoordinator?.ensureReady()
+        _suggestionHandler.pubblicaDiagnosi()
         // Only a new field resets the detected next-word language (not a restart or a re-show).
         _suggestionHandler.onInputFieldStarted(info, restarting, currentInputConnection)
         // A confirmation ("Added “X” to dictionary") belongs to the field it was shown in. The bar

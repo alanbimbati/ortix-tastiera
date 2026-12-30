@@ -6,6 +6,7 @@ import android.os.Build
 import android.os.Handler
 import android.os.Looper
 import android.util.Log
+import it.ortix.tastiera.DiagnosiCorrezione
 import android.view.KeyEvent
 import android.text.InputType
 import android.view.inputmethod.EditorInfo
@@ -960,6 +961,56 @@ class SuggestionHandler(
         predictor.correctionStateToken(),
         previousWord,
     )
+
+    /** Ortix: dice alle impostazioni quale lingua e quale dizionario la tastiera sta usando. */
+    fun pubblicaDiagnosi() = runCatching {
+        // La diagnosi non deve mai fermare la scrittura.
+        val predictor = predictionCoordinator.getWordPredictor()
+        DiagnosiCorrezione.stato(
+            DiagnosiCorrezione.Tastiera(
+                // Il tipo nullo è per le configurazioni finte delle prove.
+                lingua = (config.primary_language as String?).orEmpty(),
+                seconda = config.active_secondary_language,
+                parole = (predictor as? WordPredictor)?.primaryFrequencies()?.size ?: 0,
+                caricamento = predictor?.isLoading() == true,
+            )
+        )
+    }.let { }
+
+    /**
+     * Ortix: la riscrittura italiana da applicare allo spazio dopo [word], o null. [corrected] è ciò
+     * che scriverebbe la correzione normale. Legge il campo una volta: vale solo se finisce davvero
+     * con la parola scritta e uno spazio.
+     */
+    private fun italianRewrite(
+        word: String,
+        corrected: String,
+        ic: InputConnection?,
+        editorInfo: EditorInfo?,
+        isNonProse: () -> Boolean,
+    ): it.ortix.tastiera.CorrezioniItaliane.Riscrittura? {
+        if (!config.autocorrect_enabled || ic == null) return null
+        if (isPasswordMode || SuggestionBar.isPasswordField(editorInfo)) return null
+        if (TerminalUtils.editorKind(editorInfo, config.custom_terminal_packages) != TerminalUtils.EditorKind.TEXT) return null
+        val predictor = predictionCoordinator.getWordPredictor() ?: return null
+        if ("it" !in predictor.correctionLanguages()) return null
+        val before = ic.getTextBeforeCursor(72, 0)?.toString() ?: return null
+        if (!before.endsWith("$word ")) return null
+        val words = before.dropLast(word.length + 1)
+        // Only words separated by one plain space may be rewritten together.
+        val two = Regex("(?:(\\p{L}+) )?(\\p{L}+) $").find(words)
+        val previous = two?.groupValues?.get(2).orEmpty()
+        val user = predictionCoordinator.getDictionaryManager()
+        if (user?.isUserWordIgnoringCase(word) == true) return null
+        val rewrite = it.ortix.tastiera.CorrezioniItaliane.let { rules ->
+            val beforeE = two?.groupValues?.get(1).orEmpty()
+            (if (previous == "e" && beforeE.isNotEmpty()) rules.eVerbo(beforeE, word) else null)
+                ?: rules.alloSpazio(previous, word, corrected, (predictor as? WordPredictor)?.primaryFrequencies().orEmpty()) { w ->
+                    predictor.isInDictionary(w) || predictor.isInCombinedDictionary(w)
+                }
+        } ?: return null
+        return rewrite.takeUnless { isNonProse() }
+    }
 
     /**
      * The previous word autocorrect may use for [word], or null for none: only where a correction
@@ -3958,6 +4009,7 @@ class SuggestionHandler(
      * at the caret keeps the prompt ([syncedWordIsThePromptsWord]).
      */
     private fun offerAddAfterAutocorrectUndo(word: String, editorInfo: EditorInfo?, ic: InputConnection?) {
+        if (' ' in word) return  // Ortix: un'annullata di più parole non è una parola da aggiungere
         // (D3: nor in a URI or e-mail address field, [fieldOffersDictionaryAdds].)
         val passwordField = isPasswordMode || SuggestionBar.isPasswordField(editorInfo)
         if (isTerminalEditor(editorInfo) || passwordField || !fieldOffersDictionaryAdds(editorInfo)) {
@@ -4814,11 +4866,19 @@ class SuggestionHandler(
 
         // Handle password mode: update password display, skip predictions
         if (isPasswordMode) {
+            if (text == " ") DiagnosiCorrezione.spazio(DiagnosiCorrezione.Esito.PASSWORD)
             handlePasswordText(text)
             return
         }
 
         if (!config.word_prediction_enabled || predictionCoordinator.getWordPredictor() == null || suggestionBar == null) {
+            if (text == " ") {
+                pubblicaDiagnosi()
+                DiagnosiCorrezione.spazio(
+                    if (!config.word_prediction_enabled) DiagnosiCorrezione.Esito.SUGGERIMENTI_SPENTI
+                    else DiagnosiCorrezione.Esito.NON_PRONTA
+                )
+            }
             return
         }
 
@@ -4925,6 +4985,10 @@ class SuggestionHandler(
                     }
                 }
 
+                if (text == " " && contextTracker.getCurrentWordLength() == 0) {
+                    DiagnosiCorrezione.spazio(DiagnosiCorrezione.Esito.SENZA_PAROLA)
+                }
+
                 // If we had a word being typed, add it to context before clearing
                 if (contextTracker.getCurrentWordLength() > 0) {
                     val completedWord = contextTracker.getCurrentWord()
@@ -5001,9 +5065,31 @@ class SuggestionHandler(
                         }
                     }
 
-                    if (spaceCommit.kind == SpaceCommit.Kind.AUTOCORRECT) {
+                    // Ortix: le correzioni italiane che guardano oltre la parola (spazio mancante, «è»,
+                    // «un po'»). Stesse condizioni della correzione normale.
+                    val italiana = if (text == " " && typedThisSession && !stemUnmerged) {
+                        italianRewrite(completedWord, spaceCommit.commit, ic, editorInfo) { inNonProseToken }
+                    } else {
+                        null
+                    }
+
+                    if (text == " ") {
+                        pubblicaDiagnosi()
+                        DiagnosiCorrezione.spazio(
+                            when {
+                                spaceCommit.kind != SpaceCommit.Kind.KEEP || italiana != null -> DiagnosiCorrezione.Esito.CORRETTA
+                                !typedThisSession -> DiagnosiCorrezione.Esito.RIPRESA
+                                inTermuxApp -> DiagnosiCorrezione.Esito.TERMINALE
+                                else -> DiagnosiCorrezione.Esito.LASCIATA
+                            }
+                        )
+                    }
+
+                    if (spaceCommit.kind == SpaceCommit.Kind.AUTOCORRECT || italiana != null) {
                         // Capitalization pattern and I-word casing already applied by the resolver.
-                        val correctedWord = spaceCommit.commit
+                        val correctedWord = italiana?.dopo ?: spaceCommit.commit
+                        // What is in the editor and comes back on undo: the word, or two or three of them.
+                        val originalText = italiana?.prima ?: completedWord
                         ic?.let { inputConnection ->
                             // At this point:
                             // - The typed word "thid" has been committed via KeyEventHandler.send_text()
@@ -5012,20 +5098,20 @@ class SuggestionHandler(
                             // - We need to delete both the word AND the space, then insert corrected word + space
 
                             // Delete the typed word + space (already committed)
-                            inputConnection.deleteSurroundingText(completedWord.length + 1, 0)
+                            inputConnection.deleteSurroundingText(originalText.length + 1, 0)
 
                             // Insert the corrected word WITH trailing space (normal apps only), the
                             // typed word offered back through the editor's Replace popup.
                             inputConnection.commitText(
                                 withSuggestionSpan(
-                                    "$correctedWord ", correctedWord, listOf(completedWord), editorInfo,
+                                    "$correctedWord ", correctedWord, listOf(originalText), editorInfo,
                                     excluded = isPasswordMode || SuggestionBar.isPasswordField(editorInfo),
                                 ),
                                 1,
                             )
 
                             // Update context with corrected word (learn-once: typed words only)
-                            if (typedThisSession) updateContext(correctedWord, inputConnection)
+                            if (typedThisSession) updateContext(correctedWord.substringAfterLast(' '), inputConnection)
                             // Swipe corrections: the committed word is autocorrect's, not the
                             // user's — it cannot answer a swipe undo. (A kept re-swipe settles;
                             // the bar is about to show the autocorrect undo, so its offer waits.)
@@ -5038,9 +5124,9 @@ class SuggestionHandler(
                             // When user taps original word in suggestions, we can detect and replace
                             contextTracker.setLastAutoInsertedWord(correctedWord)
                             contextTracker.setLastCommitSource(PredictionSource.AUTOCORRECT)
-                            contextTracker.setLastAutocorrectOriginalWord(completedWord)
+                            contextTracker.setLastAutocorrectOriginalWord(originalText)
 
-                            vlog { "AUTOCORRECT: '$completedWord' → '$correctedWord' (tracking for undo)" }
+                            vlog { "AUTOCORRECT: '$originalText' → '$correctedWord' (tracking for undo)" }
 
                             // v1.2.6 FIX: Cancel pending prediction task and set flag to prevent overwriting
                             predictionTasks.cancelCurrent()
@@ -5048,7 +5134,7 @@ class SuggestionHandler(
 
                             // Show original word as first suggestion for easy undo
                             suggestionBar?.setSuggestionsWithScores(
-                                listOf(completedWord, correctedWord), // Original word first for undo
+                                listOf(originalText, correctedWord), // Original word first for undo
                                 listOf(0, 0),
                                 listOf(
                                     SuggestionMeta(
@@ -5057,7 +5143,7 @@ class SuggestionHandler(
                                     ),
                                     SuggestionMeta(
                                         SuggestionOrigin.AUTOCORRECT,
-                                        note = ProvenanceNote.AutocorrectedFrom(completedWord)
+                                        note = ProvenanceNote.AutocorrectedFrom(originalText)
                                     )
                                 )
                             )

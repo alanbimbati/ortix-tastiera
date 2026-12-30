@@ -92,6 +92,7 @@ object DirectBootAwarePreferences {
     private fun checkNeedMigration(appContext: Context, protectedPrefs: SharedPreferences): Boolean {
         if (!protectedPrefs.getBoolean("need_migration", true)) {
             migrateVibration(protectedPrefs)
+            migrateCorrection(protectedPrefs)
             return true
         }
         val prefs = try {
@@ -103,6 +104,7 @@ object DirectBootAwarePreferences {
         prefs.edit().putBoolean("need_migration", false).apply()
         copySharedPreferences(prefs, protectedPrefs)
         migrateVibration(protectedPrefs)
+        migrateCorrection(protectedPrefs)
         return true
     }
 
@@ -112,6 +114,18 @@ object DirectBootAwarePreferences {
         if (!prefs.contains("ortix_vibration_011")) {
             prefs.edit().remove("vibration_enabled").putBoolean("ortix_vibration_011", true).apply()
         }
+    }
+
+    // 0.1.5: la correzione lavora solo con i suggerimenti accesi. Chi ha Correzione accesa e i
+    // suggerimenti spenti non veniva corretto: una volta sola, li riaccende.
+    @Synchronized
+    private fun migrateCorrection(prefs: SharedPreferences) {
+        if (prefs.contains("ortix_correzione_015")) return
+        val editor = prefs.edit().putBoolean("ortix_correzione_015", true)
+        val correzione = runCatching { prefs.getBoolean("autocorrect_enabled", true) }.getOrDefault(true)
+        val suggerimenti = runCatching { prefs.getBoolean("word_prediction_enabled", true) }.getOrDefault(true)
+        if (correzione && !suggerimenti) editor.putBoolean("word_prediction_enabled", true)
+        editor.apply()
     }
 
     private fun copySharedPreferences(src: SharedPreferences, dst: SharedPreferences) {

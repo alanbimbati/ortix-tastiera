@@ -103,4 +103,27 @@
     <string name="riquadro_assegna_desc">Mostra un + nelle caselle vuote per assegnare una funzione; fermandosi 3 secondi su un segno lo si cambia.</string>
     <string name="ortix_symbol_hints">Simboli sui tasti</string>
     <string name="ortix_symbol_hints_desc">Piccoli simboli sulle lettere: tieni premuto il tasto per scriverli.</string>
+    <string name="diagnosi_attiva">Correzione: attiva</string>
+    <string name="diagnosi_ferma">Correzione: ferma perché %1$s</string>
+    <string name="diagnosi_interruttore">l\'interruttore è spento</string>
+    <string name="diagnosi_suggerimenti">i suggerimenti di parole sono spenti</string>
+    <string name="diagnosi_lingua_non_italiana">l\'italiano non è fra le lingue</string>
+    <string name="diagnosi_dizionario_mancante">il dizionario non si è caricato</string>
+    <string name="diagnosi_non_aperta">Dizionario: scrivi nel campo qui sotto per controllare</string>
+    <string name="diagnosi_dizionario_caricamento">Dizionario: in caricamento</string>
+    <string name="diagnosi_dizionario_no">Dizionario caricato: no</string>
+    <string name="diagnosi_dizionario_si">Dizionario caricato: sì, %1$d parole</string>
+    <string name="diagnosi_lingue">Lingua: %1$s, seconda: %2$s</string>
+    <string name="diagnosi_ultimo">Ultimo spazio: %1$s</string>
+    <string name="diagnosi_esito_nessuno">ancora nessuno</string>
+    <string name="diagnosi_esito_corretta">parola corretta</string>
+    <string name="diagnosi_esito_lasciata">parola lasciata com\'era</string>
+    <string name="diagnosi_esito_senza_parola">nessuna parola vista prima dello spazio</string>
+    <string name="diagnosi_esito_ripresa">parola ripresa dal testo, non scritta: lasciata</string>
+    <string name="diagnosi_esito_terminale">campo di terminale, niente correzione</string>
+    <string name="diagnosi_esito_password">campo password, niente correzione</string>
+    <string name="diagnosi_esito_non_pronta">tastiera non pronta</string>
+    <string name="diagnosi_conteggi">Spazi: %1$d, corrette: %2$d, senza parola vista: %3$d</string>
+    <string name="diagnosi_ripara">Ripara la correzione</string>
+    <string name="diagnosi_prova">Prova qui: scribere e spazio</string>
 </resources>

@@ -103,4 +103,27 @@
     <string name="riquadro_assegna_desc">Shows a + on empty cells to assign a function, and resting on a sign for 3 seconds changes it.</string>
     <string name="ortix_symbol_hints">Symbols on keys</string>
     <string name="ortix_symbol_hints_desc">Small symbols on the letter keys; hold a key to type it.</string>
+    <string name="diagnosi_attiva">Autocorrect: on</string>
+    <string name="diagnosi_ferma">Autocorrect: stopped because %1$s</string>
+    <string name="diagnosi_interruttore">the switch is off</string>
+    <string name="diagnosi_suggerimenti">word suggestions are off</string>
+    <string name="diagnosi_lingua_non_italiana">Italian is not one of the languages</string>
+    <string name="diagnosi_dizionario_mancante">the dictionary did not load</string>
+    <string name="diagnosi_non_aperta">Dictionary: type in the field below to check</string>
+    <string name="diagnosi_dizionario_caricamento">Dictionary: loading</string>
+    <string name="diagnosi_dizionario_no">Dictionary loaded: no</string>
+    <string name="diagnosi_dizionario_si">Dictionary loaded: yes, %1$d words</string>
+    <string name="diagnosi_lingue">Language: %1$s, second: %2$s</string>
+    <string name="diagnosi_ultimo">Last space: %1$s</string>
+    <string name="diagnosi_esito_nessuno">none yet</string>
+    <string name="diagnosi_esito_corretta">word corrected</string>
+    <string name="diagnosi_esito_lasciata">word left as typed</string>
+    <string name="diagnosi_esito_senza_parola">no word seen before the space</string>
+    <string name="diagnosi_esito_ripresa">word taken from the text, not typed: left as is</string>
+    <string name="diagnosi_esito_terminale">terminal field, no autocorrect</string>
+    <string name="diagnosi_esito_password">password field, no autocorrect</string>
+    <string name="diagnosi_esito_non_pronta">keyboard not ready</string>
+    <string name="diagnosi_conteggi">Spaces: %1$d, corrected: %2$d, with no word seen: %3$d</string>
+    <string name="diagnosi_ripara">Repair autocorrect</string>
+    <string name="diagnosi_prova">Try here: scribere and space</string>
 </resources>
