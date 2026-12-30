@@ -227,6 +227,12 @@ perché è ferma, con dizionario, lingua, esito dell'ultimo spazio, un campo di 
 (`it.ortix.tastiera.DiagnosiCorrezione`, solo conteggi e motivi). Il primo avvio della 0.1.5 riaccende i suggerimenti a chi ha
 Correzione accesa. Ritrovamenti e criteri: `docs/correzione-015.md`.
 
+## Parole italiane da non toccare (dalla 0.1.6)
+
+Il dizionario non ha molte forme coniugate né i verbi con il pronome attaccato: `it.ortix.tastiera.FormeItaliane` le riconosce
+e il correttore le lascia, come le parole con la maiuscola a metà frase. Lo spazio battuto dopo un annullamento con cancella
+non si raddoppia. Criteri e misure: `docs/correzione-016.md`.
+
 ## Cose che l'app non fa
 
 - Non sa se Syncthing funziona, né se gli altri dispositivi hanno ricevuto i file.

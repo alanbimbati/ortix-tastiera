@@ -322,6 +322,41 @@ class KeyEventHandlerLearningHooksTest {
         verify(exactly = 0) { hooks.onSwipeWordUndone(any(), any()) }
     }
 
+    /** Ortix 0.1.6: the restored word already has its space; the space tapped next is that one. */
+    @Test
+    fun theSpaceAfterAnAutocorrectUndoIsNotDoubled() {
+        every { recv.getLastAutocorrectOriginalWord() } returns "teh"
+        every { recv.getLastAutoInsertedWord() } returns "the"
+        every { conn.getTextBeforeCursor(any(), any()) } returns "the "
+        release("backspace")
+        every { recv.getLastAutocorrectOriginalWord() } returns null
+        every { recv.getLastAutoInsertedWord() } returns null
+        every { conn.getTextBeforeCursor(any(), any()) } returns "teh "
+
+        release("space")
+        verify(exactly = 0) { conn.commitText(" ", 1) }
+        verify(exactly = 0) { conn.commitText(". ", 1) }
+
+        // Only the first one: a second space is the user's.
+        release("space")
+        verify(exactly = 1) { conn.commitText(or(" ", ". "), 1) }
+    }
+
+    @Test
+    fun aLetterAfterAnAutocorrectUndoEndsTheSwallow() {
+        every { recv.getLastAutocorrectOriginalWord() } returns "teh"
+        every { recv.getLastAutoInsertedWord() } returns "the"
+        every { conn.getTextBeforeCursor(any(), any()) } returns "the "
+        release("backspace")
+        every { recv.getLastAutocorrectOriginalWord() } returns null
+        every { recv.getLastAutoInsertedWord() } returns null
+        every { conn.getTextBeforeCursor(any(), any()) } returns "teh "
+
+        release("a")
+        release("space")
+        verify(exactly = 1) { conn.commitText(" ", 1) }
+    }
+
     @Test
     fun anAutocorrectUndoWithoutTrailingSpaceReportsAnOpenWord() {
         every { recv.getLastAutocorrectOriginalWord() } returns "teh"

@@ -51,6 +51,37 @@ class CorrezioniItalianeTest {
     }
 
     @Test
+    fun ceDiventaCeConLApostrofoQuandoIlContestoLoRichiede() {
+        for ((scritta, voluta) in listOf(
+            "un" to "c'è un", "il" to "c'è il", "nessuno" to "c'è nessuno", "posto" to "c'è posto", "tempo" to "c'è tempo",
+            "bisogno" to "c'è bisogno", "ancora" to "c'è ancora", "qualcosa" to "c'è qualcosa", "più" to "c'è più",
+        )) assertEquals(voluta, prova("ce", scritta))
+    }
+
+    @Test
+    fun cePronomeResta() {
+        // «ce l'ho», «ce ne», «ce la faccio», «ce lo dici», «ce li hai», «ce le porta»
+        for (w in listOf("l", "ne", "la", "lo", "li", "le", "i", "gli", "metto", "fai", "ho")) assertNull(w, prova("ce", w))
+    }
+
+    @Test
+    fun laDivisioneNonScavalcaUnaCorrezioneSemplice() {
+        assertNull(prova("", "orami", "ormai"))
+        assertNull(prova("", "alora", "allora"))
+        assertNull(prova("", "persto", "presto"))
+        assertNull(prova("", "fati", "fatti"))
+        assertNull(prova("", "alal", "alla"))
+    }
+
+    @Test
+    fun erroriComuni() {
+        assertEquals("soprattutto", prova("", "sopratutto"))
+        assertEquals("d'accordo", prova("", "daccordo"))
+        assertEquals("Va bene", prova("", "Vabene"))
+        assertEquals("po'", prova("", "pò"))
+    }
+
+    @Test
     fun eVerbo() {
         assertEquals("lui è qui", CorrezioniItaliane.eVerbo("lui", "qui")?.dopo)
         assertEquals("questa è una", CorrezioniItaliane.eVerbo("questa", "una")?.dopo)
@@ -62,18 +93,22 @@ class CorrezioniItalianeTest {
     @Test
     fun leParoleGiusteRestano() {
         for (w in listOf(
-            "casa", "comunque", "perciò", "sopratutto", "buongiorno", "nonostante", "davanti", "invece", "lavoro", "domani",
+            "casa", "comunque", "perciò", "buongiorno", "nonostante", "davanti", "invece", "lavoro", "domani",
             "settimana", "computer", "telefono", "messaggio", "tastiera", "correzione", "domenica", "pomeriggio", "appuntamento",
         )) assertNull(w, prova("la", w))
         assertNull(prova("di", "po"))
         assertNull(prova("la", "faccio"))
         assertNull(prova("ce", "la"))
+        assertNull(prova("", "Sara"))
         assertNull(prova("", "NONLO"))
     }
 
     @Test
     fun nessunaParolaDelDizionarioVieneSpezzata() {
-        val toccate = frequenza.keys.filter { it !in setOf("cosi", "pero", "cioe", "cè", "nè") && prova("", it) != null }
+        val toccate = frequenza.keys.filter {
+            it !in setOf("cosi", "pero", "cioe", "cè", "nè", "sopratutto", "daccordo", "bongiorno", "nonce", "pò", "sè", "quì",
+                "quà", "stà", "fà", "qualè", "perchè") && prova("", it) != null
+        }
         assertEquals(emptyList<String>(), toccate.take(20))
     }
 }

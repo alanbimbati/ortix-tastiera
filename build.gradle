@@ -148,7 +148,7 @@ dependencies {
 // UPDATE ONLY THESE THREE VALUES FOR A NEW RELEASE:
 ext.VERSION_MAJOR = 0
 ext.VERSION_MINOR = 1
-ext.VERSION_PATCH = 5
+ext.VERSION_PATCH = 6
 // =============================================================================
 // DERIVED VALUES (auto-calculated, do not edit):
 // - versionCode = MAJOR*10000 + MINOR*100 + PATCH
@@ -733,6 +733,7 @@ tasks.register('runPureTests', JavaExec) {
     'it.ortix.tastiera.RiservatezzaTest',
     'it.ortix.tastiera.CorrezioniItalianeTest',
     'it.ortix.tastiera.DiagnosiCorrezioneTest',
+    'it.ortix.tastiera.FormeItalianeTest',
     // 2026-12-03 (audit H10): the runner of both tiers prints the skip count and the skipped tests.
     'tribixbite.cleverkeys.testsupport.SkipReportingRunnerTest',
     // 2026-12-03: on CI, ONNX Runtime must load, or the CTC swipe replay tests skip silently.

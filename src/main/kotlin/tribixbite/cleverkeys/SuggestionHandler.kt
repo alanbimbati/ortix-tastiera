@@ -7,6 +7,7 @@ import android.os.Handler
 import android.os.Looper
 import android.util.Log
 import it.ortix.tastiera.DiagnosiCorrezione
+import it.ortix.tastiera.FormeItaliane
 import android.view.KeyEvent
 import android.text.InputType
 import android.view.inputmethod.EditorInfo
@@ -1006,7 +1007,7 @@ class SuggestionHandler(
             val beforeE = two?.groupValues?.get(1).orEmpty()
             (if (previous == "e" && beforeE.isNotEmpty()) rules.eVerbo(beforeE, word) else null)
                 ?: rules.alloSpazio(previous, word, corrected, (predictor as? WordPredictor)?.primaryFrequencies().orEmpty()) { w ->
-                    predictor.isInDictionary(w) || predictor.isInCombinedDictionary(w)
+                    predictor.isInDictionary(w) || predictor.isInCombinedDictionary(w) || formaDaTenere(predictor, w)
                 }
         } ?: return null
         return rewrite.takeUnless { isNonProse() }
@@ -1064,7 +1065,10 @@ class SuggestionHandler(
             capitalizeI = ::capitalizeIWord,
             isKnownContraction = ::isTypedKnownContraction,
             isNonProse = isNonProse,
-            autoCorrect = { w -> memoizedAutoCorrect(predictor, w, previousWord) },
+            // Ortix: una forma italiana giusta che il dizionario non ha non si tocca.
+            autoCorrect = { w ->
+                if (formaDaTenere(predictor, w)) w else memoizedAutoCorrect(predictor, w, previousWord)
+            },
             // English `'s`: the same gate as the possessive suggestions. In any other typing
             // language a typed `she's` / `geht's` is not a possessive whose base may be corrected.
             possessiveLanguage = shouldAugmentPossessives(
@@ -1096,6 +1100,19 @@ class SuggestionHandler(
         else autocorrectMemo.get(word, predictor, autocorrectSettings(predictor, previousWord)) {
             if (previousWord == null) predictor.autoCorrect(it) else predictor.autoCorrectAfter(it, previousWord)
         }
+
+    private fun formaDaTenere(predictor: Predictor?, word: String): Boolean =
+        predictor != null && "it" in predictor.correctionLanguages() &&
+            FormeItaliane.daTenere(word) { predictor.isInDictionary(it) || predictor.isInCombinedDictionary(it) }
+
+    /** Ortix: [word], appena seguita da uno spazio nel campo, è un nome scritto apposta con la maiuscola. */
+    private fun nomeAMetaFrase(word: String, ic: InputConnection?): Boolean {
+        if (word.firstOrNull()?.isUpperCase() != true) return false
+        val predictor = predictionCoordinator.getWordPredictor() ?: return false
+        if ("it" !in predictor.correctionLanguages()) return false
+        val before = ic?.getTextBeforeCursor(word.length + 8, 0)?.toString() ?: return false
+        return before.endsWith("$word ") && FormeItaliane.nomeAMetaFrase(word, before.dropLast(word.length + 1))
+    }
 
     /** W7: [word] is only the tail after a held joiner stem ("don'" + "t"), not a whole word. */
     private fun isStemUnmerged(word: String): Boolean =
@@ -5041,7 +5058,7 @@ class SuggestionHandler(
                         resolveSpaceCommit(
                             completedWord, inTermuxApp, stemUnmerged, resumed = !typedThisSession,
                             previousWord = previousWordForAutocorrect(completedWord, ic, editorInfo),
-                        ) { inNonProseToken }
+                        ) { inNonProseToken || nomeAMetaFrase(completedWord, ic) }
                     } else {
                         SpaceCommit(SpaceCommit.Kind.KEEP, completedWord)
                     }
@@ -5068,7 +5085,9 @@ class SuggestionHandler(
                     // Ortix: le correzioni italiane che guardano oltre la parola (spazio mancante, «è»,
                     // «un po'»). Stesse condizioni della correzione normale.
                     val italiana = if (text == " " && typedThisSession && !stemUnmerged) {
-                        italianRewrite(completedWord, spaceCommit.commit, ic, editorInfo) { inNonProseToken }
+                        italianRewrite(completedWord, spaceCommit.commit, ic, editorInfo) {
+                            inNonProseToken || nomeAMetaFrase(completedWord, ic)
+                        }
                     } else {
                         null
                     }

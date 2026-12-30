@@ -75,6 +75,11 @@ class KeyEventHandler(
     /** Track last typed character and timestamp for double-space-to-period feature */
     private var lastTypedChar: Char = '\u0000'
     private var lastTypedTimestamp: Long = 0L
+    /**
+     * Ortix: la parola con il suo spazio che Cancella ha appena rimesso al posto di una correzione. Lo spazio battuto subito
+     * dopo è quello: non se ne aggiunge un secondo. Vale fino al tasto successivo.
+     */
+    private var restoredWithSpace: String? = null
     // Use configurable threshold from settings
     private val doubleSpaceThresholdMs: Long
         get() = Config.globalConfig().double_space_threshold
@@ -594,6 +599,16 @@ class KeyEventHandler(
         // single char earns the repair (below); any other keystroke just cleared it.
         val owedTrailingSpaceWord = recv.takeOwedTrailingSpace()
 
+        val restored = restoredWithSpace
+        restoredWithSpace = null
+        if (restored != null && !isKeyRepeat && text.length == 1 && text[0] == ' ' &&
+            conn.getTextBeforeCursor(restored.length, 0)?.toString() == restored
+        ) {
+            // Nor may a second space turn the first into a full stop.
+            lastTypedChar = '\u0000'
+            return
+        }
+
         // Double-space-to-period: If typing space after space within threshold, replace with ". "
         // Skip if: feature disabled, key repeat (long press), or previous char wasn't alphanumeric
         val currentTime = System.currentTimeMillis()
@@ -1062,6 +1077,7 @@ class KeyEventHandler(
         deleteBeforeCursor(conn, charsToDelete)
         val replacement = if (charsToDelete > correctedWord.length) "$originalWord " else originalWord
         conn.commitText(replacement, 1)
+        restoredWithSpace = replacement.takeIf { it.endsWith(' ') }
 
         // Clear all undo state to prevent double-undo
         // SAS-1: text was rewritten by the undo — invalidate the pending auto-space

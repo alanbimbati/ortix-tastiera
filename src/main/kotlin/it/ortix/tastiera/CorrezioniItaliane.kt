@@ -36,6 +36,8 @@ object CorrezioniItaliane {
         if (corretta.lowercase() != w && corretta.any { it == '\'' || it !in 'a'..'z' && it !in 'A'..'Z' }) return null
 
         val invariata = corretta.equals(scritta, ignoreCase = true)
+        // Due lettere scambiate o una doppia mancante: il correttore normale ha già la parola giusta («orami» → «ormai»).
+        if (!invariata && refusoSemplice(w, corretta.lowercase())) return null
         dividi(w, frequenza, if (invariata) COMUNE else MOLTO_COMUNE)
             ?.let { return Riscrittura(scritta, maiuscole(scritta, it)) }
         if (invariata) {
@@ -47,16 +49,27 @@ object CorrezioniItaliane {
     private val FISSE = mapOf(
         "cosi" to "così", "pero" to "però", "cioe" to "cioè", "cè" to "c'è", "nè" to "né", "perchè" to "perché",
         "poiche" to "poiché", "affinche" to "affinché", "nonce" to "non c'è",
+        // Il dizionario li contiene (o il correttore li manca): sono errori comuni di chi scrive veloce.
+        "sopratutto" to "soprattutto", "daccordo" to "d'accordo", "avolte" to "a volte", "vabene" to "va bene",
+        "lultimo" to "l'ultimo", "qualcunaltro" to "qualcun altro", "bongiorno" to "buongiorno", "nno" to "non",
+        "bunagiornata" to "buona giornata", "buonagiornata" to "buona giornata", "pò" to "po'", "sè" to "sé",
+        "qualè" to "qual è", "quì" to "qui", "quà" to "qua", "stà" to "sta", "fà" to "fa",
     )
 
-    private val DOPO_CE = setOf("un", "una", "uno", "qualcosa", "qualcuno", "bisogno", "stato", "stata", "posto")
+    /** Parole che il pronome «ce» (ce l'ho, ce ne, ce la) non può precedere: lì si voleva «c'è». */
+    private val DOPO_CE = setOf(
+        "un", "una", "uno", "il", "qualcosa", "qualcuno", "qualche", "nessuno", "niente", "nulla", "bisogno", "stato", "stata",
+        "posto", "tempo", "spazio", "problema", "anche", "ancora", "sempre", "solo", "pure", "già", "più", "poco", "molto",
+        "troppo", "tanto", "tutto", "altro", "da", "di", "in", "qui", "qua", "oggi", "domani", "mica", "poi",
+    )
     private val PRIMA_DI_E = setOf("non", "dov", "com", "cos")
     private val SOGGETTI = setOf(
         "che", "lui", "lei", "questo", "questa", "quello", "quella", "tutto", "cosa", "come", "dove", "chi", "non",
     )
     private val DOPO_E = setOf(
         "qui", "qua", "lì", "là", "vero", "così", "stato", "stata", "molto", "troppo", "possibile", "impossibile",
-        "importante", "meglio", "giusto", "chiaro", "finito", "finita", "pronto", "pronta",
+        "importante", "meglio", "giusto", "chiaro", "finito", "finita", "pronto", "pronta", "bello", "bella", "buono", "buona",
+        "tardi", "presto", "sicuro", "normale", "arrivato", "arrivata", "andato", "andata", "tornato", "tornata", "successo",
     )
     private val DIMOSTRATIVI = setOf("questo", "questa", "quello", "quella")
     private val ARTICOLI = setOf("un", "una", "uno", "il", "la")
@@ -156,6 +169,17 @@ object CorrezioniItaliane {
             if (n < errori || n == errori && f > peso) { scelta = parola; errori = n; peso = f }
         }
         return scelta
+    }
+
+    /** [b] è [a] con due lettere vicine scambiate o con una lettera raddoppiata. */
+    private fun refusoSemplice(a: String, b: String): Boolean {
+        if (a.length == b.length) {
+            val i = a.indices.firstOrNull { a[it] != b[it] } ?: return false
+            return i + 1 < a.length && a[i] == b[i + 1] && a[i + 1] == b[i] && a.substring(i + 2) == b.substring(i + 2)
+        }
+        if (b.length != a.length + 1) return false
+        val i = a.indices.firstOrNull { a[it] != b[it] } ?: a.length
+        return i > 0 && b[i] == b[i - 1] && a.substring(i) == b.substring(i + 1)
     }
 
     private fun maiuscole(prima: String, dopo: String): String =
